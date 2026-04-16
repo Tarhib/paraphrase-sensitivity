@@ -1,0 +1,122 @@
+[
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "The beau and I stopped by on a whim whilest exploring our new city and it's probably the best find so far. \\n\\nWalking in for a late dinner we were happily greeted and easily seated. Service was prompt and pleasant. We ordered some garlic naan, chicken tikka masala and chicken vidaloo. All came out within 10 minutes and boy was it amazing! The tikka masala was creamy and fresh. My beau ordered his vidaloo spicy, and it was the perfect amount of spicy.  We've been back at least 8x since and always end up happily full. (ITIS!)\\n\\nI can't wait to try the lunch buffet!",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "The food is good, service is fine , but the way the owner treats his employees makes it so uncomfortable, dont think I will ever go back.  To bad, we really enjoyed our neighborhood pizza place.  But when I saw one of the owners berate his poor employee in front of customers, well I felt like if I gave them anymore of my money, I would be condoning this behavior.  It is sad because the poor girl probably needs the job so bad she is willing to take the abuse.  It would be great if the all walked off the job and watch the owner try and do it himself.",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "Friendly staff.  Exteremly helpful!  All craft stores (AHEM MICHAELS @ TMP), should have employees like this place does!  \\n\\nLeft with everything I needed for my baby shower favors, AND beading materials to fix my two lanyards.",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "As good as this place is, it seems like once in a blue moon that i have talk to someone who has actually heard about River Moon Cafe.  What is also curious is the place is always packed, maybe its the same people always going just wearing different clothes or maybe my mind was waning.  The first time i went the Tex Mex rolls were recommended.  I have never tried such a concept so i gave it a whirl.  It wasn't the greatest appetizer ever but it was something different and worth the gamble as i left other desiring appetizers in my hand.   For entree, the fillet and the crab cakes were both winners.   On the dark side i wasn't crazy about the wasabi mashed potatoes.   Now I am a big fan of wasabi and mashed potatoes and was eager to try them, but was overwhelmed by the root.   Not sure why chefs try to mess with mashed potatoes so much, just like hamburger helper they do just fine by themselves.   Here are more reasons to grab an arm and head out for a moondance, BYOB, everything is made fresh to order, chef comes out often to check on customers, and they have prefix menu specials during the week.",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "I don't know why people think the food here is good. It wasn't.\\n\\nHad the white pizza and the giant meatball spaghetti. Also ordered the nacho appetizer and artichoke crab dip appetizer.\\n\\nFood was below average, in my opinion. It was also very, very slow. Waitress was EXTREMELY forgetful when we asked her for stuff(although, conveniently, the check came like a lightning bolt).\\n\\nHowever, it's ONE redeeming quality, was the frozen hot chocolate. Oh, my, gosh. Deliciousssssss. I would have it over, and over, and over again!",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "Yay, finally remembered to come back! this place is so close to work it is a shame I had forgotten about it.\\nVery friendly service, and... I went for a Gyro Pita, with salad. It was very tasty, lots of meat. I even had some left overs for a late snack at work.\\n\\nHubby got the Gyro Pita too, with fries. Really good too. Looking forward to go back, hopefully soon : )",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "Don't get me wrong , I understand that a good hair cut takes time but this place is crazy sometimes It took me 3 hours to be seen and it was totally not necessary , all they do is talk to each nd stay on there phones",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "I was really looking forward to Fleming's for a long time.  I love me some USDA Prime steak and, that's something Fleming's boasts about.  When we arrived in the parking lot there was valet service similar to Del Frisco's but, quite unneccessary and a bit tacky since there's ample parking close to the entrance.  The decor was classy, cozy, and inviting with upper-crust steakhouse decor (wooden and leather accents).  Despite the ambiance, the food was a mediocre and, so was the service.  We dined there either on a Tuesday or Wednesday evening and the servers seemed a bit overwhelmed/understaffed.  Foodwise, there was absolutely NO wow factor for a $230 meal (tip inclusive).\\n\\nWinos, perhaps...?  Todd (hubby) orders a glass of Conundrum, and I order a glass of Riff pinot grigio.  Wine arrives in timely manner, yay!  Appetizers...yes/no?  The hubby ordered the crab cakes and said, they \\\"\"taste like they were frozen.\\\"\"  As most of you Yelpers know, I do NOT eat anything that swims, so I'm just reiterating my husband's rant.  I wanted to order the french onion soup and/or the Fleming's Salad but, saw/heard they were nothing spectacular, so I refrained and stuffed myself with bread.  The bread was pretty good with the sundried tomato butter and the feta cheese butter!  In fact, I ate so much bread before my steak that one of the server's assistants came around two times to brush off the bread crumbs...embarassing, I think so.  \\n\\nHubby and I are having good conversation after his crab cakes/before our entrees that we only have about 1/3 of our wine left.  His wine has stuff floating in it.  Let me redefine \\\"\"stuff.\\\"\"  \\\"\"Stuff\\\"\" is looking like dandruff, plankton, particles floating in his wine.  We usually do drink wine with our meals but, NEVER had \\\"\"stuff\\\"\" floating in our wines.  It's possible breading from the crab cakes or crumbs from the bread could've stuck to his lips and floated into his glass but, this would've happened at other restaurants as well.  Todd inquires about the \\\"\"stuff\\\"\".  Our server said it was \\\"\"residual sugar\\\"\" but doesn't offer to replace the REMAINDER of his wine.  Not very classy/service-oriented for a steakhouse or that of any kind of restaurant.  Really, our server just lost mad brownie points with me because, the \\\"\"stuff\\\"\" that was floating in his wine was repulsive.  My wine was \\\"\"stuff\\\"\" free.  Relentless, dumb, hard headed, persistent, winos, we order two more glasses which were \\\"\"stuff\\\"\" free.\\n\\nOur entrees took a little longer than anticipated to come out, hence all of the bread I ate.  I ordered the \\\"\"Main Filet Mignon\\\"\" (cooked medium) with a side of Cabernet reduction and Todd ordered the \\\"\"North Atlantic Lobster Tails.\\\"\"  For sides, \\\"\"Fleming's Potatoes\\\"\" and \\\"\"Creamed Sweet Corn.\\\"\"  As soon as I saw my steak, it looked less than impressive.  Yes, looks are deceiving but, not in this case.  My steak was overcooked (seemed like medium well--not much pink) and lacked taste.  I have never eaten such a poor USDA Prime filet until now; in fact, I have had way better USDA Choice filets.  I was so hungry, hence stuffing myself with the bread, that I just sucked it up and ate the steak.  Todd liked his lobster tails and said they were cooked perfectly but, also noted it's not rocket science to steam two 8oz. lobster tails.  Our sides were good and the portions were ample for 2-4 people. \\n\\nTo be honest with you, we probably would've ordered at least one dessert and more wine but, we were so underwhelmed with our food and service that we just wanted to get the experience over with.  He hoped, we tried, they failed.  Way better steakhouses in Vegas.  Hopefully, Fleming's can use this information to tighten up their ship.",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "The pollo fundido always seems to be the special when I go in. Always great. Lunch time is crazy so be prepaired but what great restraunt isnt.",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "Great, great location but still working out the kinks. \\n\\nAs with any new restaurant, my experience was that of an establishment still trying to establish itself. Besides the longer-than-expected wait times for food and food items never arriving, what did end up in front of me was UN-BELIEVABLE! \\n\\nI'm a vegetarian with a long history of being underwhelmed by veggie sandwiches. In fact, you'll rarely catch me ordering one because of the blandness that so often accompanies the traditional \\\"\"salad-on-a-sandwich\\\"\" that is usually served to me. I decided to go against my gut and order the veggie sandwich and was so happy I did. What ended up in my belly was the most flavorful, rich sandwich I've ever tasted. It was amazing that they could cram so much flavor into this thing. It was truly amazing. \\n\\nAlong with my sandwich I also ordered their Cactus Cooler adult beverage. Absolut Pears, ginger syrup and muddled serrano peppers... yes, peppers! Let me just say, that drink burned so good. \\n\\nAll in all I will definitely be back!",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "We went to ride the High Roller on Tuesday, June 17th at around 11 pm. We were stuck in the pod for about 20 minutes because the entire attraction stopped working. We were 2 pods away from the very top. Instead of doing a full rotation we had to go down the same way we went up. Apparently this was the first time the high roller had stopped working. The views were amazing, but the experience was not the best. When we went to the customer service desk they asked if we wanted a ticket for another day or a refund. Of course we chose the refund of $72+ for two people.",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "I love this place. As a college student who just came back from Paris, France. It brings back good memories! \\n\\nDont forget to try the Laprima coffee!",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "Ive been going to Hodori since theyve opened. They use to be amazing at the beginning, but then after it changed owners, it started to go down hill. It was getting progressively worse for awhile, but lately things have changed. Foods been tastier, service is good, and they are always busy. I usually always only get the Beef and Mushroom tofu stew. It usually hits the spot!",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "i've been to Ra a few times in Arizona and California. the chain is generally located in major strip malls so it's one of those places i repeatedly stumble on while shopping or trying to kill time before a late movie. \\n\\ni think Ra wants to be known as a late night hot spot as opposed to a place you can find good sushi. there's always a great patio to socialize and people watch. the service is slow and confusing because you seem to end up with about 2 or 3 different people waiting on you. the last time i was here, waitress #2 poured our sake to the point where it overflowed. unless licking sake off the table is an ancient Japanese tradition i don't know about, that's pretty crap service. as for the sushi, it doesn't stand out at all. maybe the music made it so i couldn't taste my food. yeah, it's loud to the point where both your eardrums and your taste buds are numb.\\n\\nlike everyone else says, go for the Happy Hour and hanging out. but take only those friends who have perfect hearing and really loud voices.",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "Fast, affordable, and yummy. Gave it a 4 because I'm curious about how long the food rotates. If your looking for good fish don't come here.",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "Beso is located in Crystals shopping mall next to Aria. First of all, good service. We were seated promptly and immediately given the wine list and everything came out very quickly. Surprisingly quick. Beso ranges in the upper $20s to $50s for entrees so with tip and tax you'll be paying about $75 a person if you want drinks and sides.\\n\\nWe ordered the oyster shooters (they're not alcoholic) and there were very good. I preferred the tomato gazpacho oyster shooter. \\n\\nFor entrees we had both the tuna and the salmon. Both were wonderfully prepared and the portions were not small. You have to order sides separately, but they are very large sharing portions. The wild mushrooms side was $11 and way too large for two people to consume. \\n\\nSomehow we had room for dessert after seeing the dessert menu. The churros were simply amazing with a caramel sauce and creme. I still don't know how we managed to eat all six of them.\\n\\nThe bathroom is upstairs are requires taking an elevator and walking through the night club. There's an outside patio seating area as well as a dining room. The dining room is not too large and the booths are comfortable. Our table had a nice view of the Aria's fountain and even New York, New York's fake Empire State Building, so if I squinted just right I felt like I was back home eating at the W's Zylo Steakhouse.",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "Pros:\\n- Tons of parking\\n- Friendly service\\n- Large portions\\n- $\\n- Chicken steak, hash browns, eggs, pancakes are all decent\\n- Check in to receive a free beverage\\n\\nCons:\\n- Large parties must beware of a 20 - 30 minute wait minimum during Sunday breakfast/brunch/lunch hour",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "I dont like to give five stars anymore, but this place deserves it. \\n\\nSo soming from CA, our idea of business dress is fairly casual.  I mean, if you happen to go to Saddleback Chuhrch in Mission Viejo, Pastor Rick Warren wears Hawaiian shirts and loafers with no socks on a constant basis.  Of course, the congregation does the copycat thing and follows suit.  \\n\\nSo I had a presentation at the regional hospital headquarters in Phoenix and I thought, \\\"\"Hey! If Pastor Rick Warren of Saddleback Church does this thing, I can too!\\\"\".  Nope.  \\n\\nAll the big MDs were from the east coast and they are old-school proper.  I am just a small fish MD from CA, who does not understand this dynamic.  My first meeting with these guys didnt work out well.  I was considerably under-dressed.  \\n\\nSo Mens Apparel Club came to my rescue.  Suit fitted and tailored  in 10 hours.   I looked so good, all the nurses at the hospital came up to me and wanted my phone number so we could possibly hook up later.  \\n\\nThen I woke up...\\n\\nThanks Mens Apperal Club.",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "Great food. Seems authentic. All the people seemed native.",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "Still haven't heard back from Louis after more than a month. Perhaps the customers aren't as much of a priority as they would like you to believe.",
+    "targets": "NEGATIVE"
+  }
+]

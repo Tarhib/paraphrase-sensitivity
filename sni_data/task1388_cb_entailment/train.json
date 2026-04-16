@@ -1,0 +1,122 @@
+[
+  {
+    "task_name": "task1388_cb_entailment",
+    "task_definition": "In this task, you will be presented with a premise and a hypothesis sentence. Determine whether the hypothesis sentence entails (implies), contradicts (opposes), or is neutral with respect to the given premise. Please answer with \"Contradiction\", \"Neutral\", or \"Entailment\".",
+    "inputs": "Premise: A: Boy that's scary, isn't it. B: Oh, can you imagine, because it happens in the middle of the night, so you know, these parents didn't know the kid was gone until the kid is knocking on the door screaming, let me in. <sep> Hypothesis: the kid was gone",
+    "targets": "Entailment"
+  },
+  {
+    "task_name": "task1388_cb_entailment",
+    "task_definition": "In this task, you will be presented with a premise and a hypothesis sentence. Determine whether the hypothesis sentence entails (implies), contradicts (opposes), or is neutral with respect to the given premise. Please answer with \"Contradiction\", \"Neutral\", or \"Entailment\".",
+    "inputs": "Premise: Like now. The Community in Knockglen would defend Eve vociferously. Even some of the Sisters here in Dublin might see that the girl had a point. <sep> Hypothesis: the girl had a point",
+    "targets": "Entailment"
+  },
+  {
+    "task_name": "task1388_cb_entailment",
+    "task_definition": "In this task, you will be presented with a premise and a hypothesis sentence. Determine whether the hypothesis sentence entails (implies), contradicts (opposes), or is neutral with respect to the given premise. Please answer with \"Contradiction\", \"Neutral\", or \"Entailment\".",
+    "inputs": "Premise: B: Well, you've got, well, any of the big cities you've got the different rival gangs and they're having their little turf wars over their little drug kingdoms and such, A: Uh-huh. B: And they get out their little Mac tens, they get out their little uzis and they're going to fight with them. And it doesn't matter what restrictions you put on that type of weapon or a class three firearm. If they want it they'll get it. I don't care if they've got to go down into New Mexico to get it they'll get it and they'll get across the border. Now my position, although, I have absolutely no use for a fully automatic weapon, anyway. A: Uh-huh. B: Since I am a law-abiding citizen and I have never had a felony, if I wanted to buy one, I don't think there should be that big of a restriction on it. <sep> Hypothesis: there should be that big of a restriction on it",
+    "targets": "Contradiction"
+  },
+  {
+    "task_name": "task1388_cb_entailment",
+    "task_definition": "In this task, you will be presented with a premise and a hypothesis sentence. Determine whether the hypothesis sentence entails (implies), contradicts (opposes), or is neutral with respect to the given premise. Please answer with \"Contradiction\", \"Neutral\", or \"Entailment\".",
+    "inputs": "Premise: You really don't know anything about me, do you, despite all that wallowing in my mind? As it happens I don't think I'm the right person to lead humanity into the future no. <sep> Hypothesis: she is the right person to lead humanity into the future",
+    "targets": "Contradiction"
+  },
+  {
+    "task_name": "task1388_cb_entailment",
+    "task_definition": "In this task, you will be presented with a premise and a hypothesis sentence. Determine whether the hypothesis sentence entails (implies), contradicts (opposes), or is neutral with respect to the given premise. Please answer with \"Contradiction\", \"Neutral\", or \"Entailment\".",
+    "inputs": "Premise: ``They have to be crushed, Bobkins!'' So saying, she marched off down the gravel path, making the kind of crunching noise Robert had thought could only be produced by the BBC sound-effects department. As they rounded the edge of the building he could see that behind the house was a vast garden. <sep> Hypothesis: behind the house was a vast garden",
+    "targets": "Entailment"
+  },
+  {
+    "task_name": "task1388_cb_entailment",
+    "task_definition": "In this task, you will be presented with a premise and a hypothesis sentence. Determine whether the hypothesis sentence entails (implies), contradicts (opposes), or is neutral with respect to the given premise. Please answer with \"Contradiction\", \"Neutral\", or \"Entailment\".",
+    "inputs": "Premise: A: I do too, so she couldn't possibly turn them out like some of these popular writers, B: Huh-uh. A: but oh, her books are just incredible. I don't think they've ever made a movie, do you? <sep> Hypothesis: they've ever made a movie",
+    "targets": "Contradiction"
+  },
+  {
+    "task_name": "task1388_cb_entailment",
+    "task_definition": "In this task, you will be presented with a premise and a hypothesis sentence. Determine whether the hypothesis sentence entails (implies), contradicts (opposes), or is neutral with respect to the given premise. Please answer with \"Contradiction\", \"Neutral\", or \"Entailment\".",
+    "inputs": "Premise: ``But my father always taught me never to be afraid of pointing out the obvious. I'm sure you have noticed the implication of the letter, that the writer has in fact observed Jenny undressing for bed?'' I just wondered if you also knew as I'm sure you do that her bedroom's at the rear of the house? <sep> Hypothesis: Jenny's bedroom's at the rear of the house",
+    "targets": "Entailment"
+  },
+  {
+    "task_name": "task1388_cb_entailment",
+    "task_definition": "In this task, you will be presented with a premise and a hypothesis sentence. Determine whether the hypothesis sentence entails (implies), contradicts (opposes), or is neutral with respect to the given premise. Please answer with \"Contradiction\", \"Neutral\", or \"Entailment\".",
+    "inputs": "Premise: B: Uh-huh. It, I mean, I don't know, I don't think George Bush will make the American people happy with ninety-seven cents a week. A: No, no, not at all. B: I just don't think it was a well thought out incentive. <sep> Hypothesis: it was a well thought out incentive",
+    "targets": "Contradiction"
+  },
+  {
+    "task_name": "task1388_cb_entailment",
+    "task_definition": "In this task, you will be presented with a premise and a hypothesis sentence. Determine whether the hypothesis sentence entails (implies), contradicts (opposes), or is neutral with respect to the given premise. Please answer with \"Contradiction\", \"Neutral\", or \"Entailment\".",
+    "inputs": "Premise: A: And I haven't quite figured that out, if they figure they have got it won or if there's no real hurry because the first three quarters or, uh, uh, if something happens that that adrenalin starts flowing. They say, hey, we got to do something now. And then start playing the game the way the game should be played toward the last few minutes. B: Yeah. A: So, I don't know I'm looking for a good year. I guess we're always looking for a good year. B: So, obviously though, do you think they're going to do anything in the playoffs to make it to the Super Bowl this year <sep> Hypothesis: they're going to do anything in the playoffs to make it to the Super Bowl this year",
+    "targets": "Neutral"
+  },
+  {
+    "task_name": "task1388_cb_entailment",
+    "task_definition": "In this task, you will be presented with a premise and a hypothesis sentence. Determine whether the hypothesis sentence entails (implies), contradicts (opposes), or is neutral with respect to the given premise. Please answer with \"Contradiction\", \"Neutral\", or \"Entailment\".",
+    "inputs": "Premise: But there was little chance of discovering who had killed him without help. Kelly decided that she had to talk to Annie, even if there was a risk that she would tell her husband. Bill would have a fit if he knew his apprentice was turning supersleuth. <sep> Hypothesis: Bill's apprentice was turning supersleuth",
+    "targets": "Entailment"
+  },
+  {
+    "task_name": "task1388_cb_entailment",
+    "task_definition": "In this task, you will be presented with a premise and a hypothesis sentence. Determine whether the hypothesis sentence entails (implies), contradicts (opposes), or is neutral with respect to the given premise. Please answer with \"Contradiction\", \"Neutral\", or \"Entailment\".",
+    "inputs": "Premise: Yet what good came from knowing that a woman had killed herself? The children who had suffered a trauma would survive the experience, scarred by it and a little flawed by it. They would never forget that for a week they had imagined the act of murder had been committed. <sep> Hypothesis: for a week the children had imagined the act of murder had been committed",
+    "targets": "Entailment"
+  },
+  {
+    "task_name": "task1388_cb_entailment",
+    "task_definition": "In this task, you will be presented with a premise and a hypothesis sentence. Determine whether the hypothesis sentence entails (implies), contradicts (opposes), or is neutral with respect to the given premise. Please answer with \"Contradiction\", \"Neutral\", or \"Entailment\".",
+    "inputs": "Premise: A: They might be, but not at the human factors level. they're, B: Well, I heard it on the news today, I could swear it was IBM. <sep> Hypothesis: it was IBM",
+    "targets": "Entailment"
+  },
+  {
+    "task_name": "task1388_cb_entailment",
+    "task_definition": "In this task, you will be presented with a premise and a hypothesis sentence. Determine whether the hypothesis sentence entails (implies), contradicts (opposes), or is neutral with respect to the given premise. Please answer with \"Contradiction\", \"Neutral\", or \"Entailment\".",
+    "inputs": "Premise: Only she herself knew the evil thoughts she had and how effortlessly they could be translated into action. ``I 'll make a cup of tea.'' No she would not tell Peter that the person he loved most in the world was dead. <sep> Hypothesis: the person Peter loved most in the world was dead",
+    "targets": "Entailment"
+  },
+  {
+    "task_name": "task1388_cb_entailment",
+    "task_definition": "In this task, you will be presented with a premise and a hypothesis sentence. Determine whether the hypothesis sentence entails (implies), contradicts (opposes), or is neutral with respect to the given premise. Please answer with \"Contradiction\", \"Neutral\", or \"Entailment\".",
+    "inputs": "Premise: A: Oh, oh yeah, and every time you see one hit on the side of the road you say is that my cat. B: Uh-huh. A: And you go crazy thinking it might be yours. B: Right, well I didn't realize my husband was such a sucker for animals until I brought one home one night. <sep> Hypothesis: her husband was such a sucker for animals",
+    "targets": "Entailment"
+  },
+  {
+    "task_name": "task1388_cb_entailment",
+    "task_definition": "In this task, you will be presented with a premise and a hypothesis sentence. Determine whether the hypothesis sentence entails (implies), contradicts (opposes), or is neutral with respect to the given premise. Please answer with \"Contradiction\", \"Neutral\", or \"Entailment\".",
+    "inputs": "Premise: The South Korean government is signing a protocol today establishing formal diplomatic relations with Poland. The two are also signing a trade agreement. South Korean government officials said they don't expect that Seoul can loan money to Warsaw, but it can ``offer experience.'' <sep> Hypothesis: Seoul can loan money to Warsaw",
+    "targets": "Contradiction"
+  },
+  {
+    "task_name": "task1388_cb_entailment",
+    "task_definition": "In this task, you will be presented with a premise and a hypothesis sentence. Determine whether the hypothesis sentence entails (implies), contradicts (opposes), or is neutral with respect to the given premise. Please answer with \"Contradiction\", \"Neutral\", or \"Entailment\".",
+    "inputs": "Premise: ``Oh, very well,'' he said wearily. He might have known that it was useless to argue with McAllister - her tongue was as long as her will was strong. <sep> Hypothesis: it was useless to argue with McAllister",
+    "targets": "Entailment"
+  },
+  {
+    "task_name": "task1388_cb_entailment",
+    "task_definition": "In this task, you will be presented with a premise and a hypothesis sentence. Determine whether the hypothesis sentence entails (implies), contradicts (opposes), or is neutral with respect to the given premise. Please answer with \"Contradiction\", \"Neutral\", or \"Entailment\".",
+    "inputs": "Premise: A: Sometimes you hear things on the radio that, you know, could be true or couldn't be. B: Uh-huh. A: Uh, do you feel like this is, I guess they're spending a billion or so a year on this AIDS research. B: Uh-huh. A: Do you think they should spend more? <sep> Hypothesis: they should spend more",
+    "targets": "Neutral"
+  },
+  {
+    "task_name": "task1388_cb_entailment",
+    "task_definition": "In this task, you will be presented with a premise and a hypothesis sentence. Determine whether the hypothesis sentence entails (implies), contradicts (opposes), or is neutral with respect to the given premise. Please answer with \"Contradiction\", \"Neutral\", or \"Entailment\".",
+    "inputs": "Premise: A: They have to for international trade. B: Yeah. A: But, I guess it's easier to switch back and forth than it used to be, uh, because uh, of computers coming into everything. B: Uh-huh. Yeah, I don't think switching back and forth is that big a deal. <sep> Hypothesis: switching back and forth is that big a deal",
+    "targets": "Contradiction"
+  },
+  {
+    "task_name": "task1388_cb_entailment",
+    "task_definition": "In this task, you will be presented with a premise and a hypothesis sentence. Determine whether the hypothesis sentence entails (implies), contradicts (opposes), or is neutral with respect to the given premise. Please answer with \"Contradiction\", \"Neutral\", or \"Entailment\".",
+    "inputs": "Premise: Jim waited. He waited a long time, and when the young doctor finally came out, it was almost dark. Jim could nonetheless tell by his anxious face that something was wrong. <sep> Hypothesis: something was wrong",
+    "targets": "Entailment"
+  },
+  {
+    "task_name": "task1388_cb_entailment",
+    "task_definition": "In this task, you will be presented with a premise and a hypothesis sentence. Determine whether the hypothesis sentence entails (implies), contradicts (opposes), or is neutral with respect to the given premise. Please answer with \"Contradiction\", \"Neutral\", or \"Entailment\".",
+    "inputs": "Premise: B: Uh, I have, uh, I guess a lot of thoughts about the Vietnam War, um, I guess I feel like I was pretty young while it was going on and so there's probably a lot of things I remember and a lot of things that I really didn't have a clue as to what was happening. B: Yeah. A: Um, looking back, like maybe some of the things that I know now, I'm not sure I do believe it was worth the cost in dollars and lives. That was one of the questions that she asked us to think about, because we never went to war. I don't think we were committed to winning it and getting out <sep> Hypothesis: they were committed to winning the Vietnam War and getting out",
+    "targets": "Contradiction"
+  }
+]

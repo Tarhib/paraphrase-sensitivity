@@ -1,0 +1,122 @@
+[
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should legalize cannabis<sep>Argument: Recreational weed will increase dui incidents<sep>Keypoint: Cannabis increases lack-of-judgement/accidents",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: Assisted suicide should be a criminal offence<sep>Argument: People should have the right to die. some people who are severely suffering without hope should be able to end their lives. sometimes this cannot be done without assistance.<sep>Keypoint: Assisted suicide gives dignity to the person that wants to commit it",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should close Guantanamo Bay detention camp<sep>Argument: It is illegal to detain prisoners indefinitely without bringing them to trial.<sep>Keypoint: Detainees have the right to trial in us courts",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should ban the use of child actors<sep>Argument: We should not ban the use of child actors because the entertainment industry would no longer be able to produce many popular shows resulting in huge joblosses.<sep>Keypoint: Child performers are necessary for roles",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should introduce compulsory voting<sep>Argument: Compulsory voting greatly increases voter turnout<sep>Keypoint: Compulsory voting increases representation",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should legalize sex selection<sep>Argument: If all families decide to only select one sex then there will be an imbalance between the sexes<sep>Keypoint: Sex selection can lead to gender imbalance",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should ban human cloning<sep>Argument: Human cloning could help scientists find cures for diseases and epidemics.<sep>Keypoint: Cloning can be used for organ replication",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should abolish intellectual property rights<sep>Argument: Without these protections innovation would decrease. no one would be willing to out in the time, effort and money into something that someone else could immediately rip off.<sep>Keypoint: Intellectual property rights protect against stealing",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: Homeschooling should be banned<sep>Argument: Homeschooling absolutely should not be banned because parents have the freedom to raise their kids as they see fit. if they think they can do a better job teaching their children, they have every right to.<sep>Keypoint: Parents should be permitted to choose the education of their children",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should close Guantanamo Bay detention camp<sep>Argument: Guantanamo bay houses some of the worlds most dangerous terrorists and in order to keep people safe it must stay open.<sep>Keypoint: Closing the guantanamo bay detention camp would harm national security",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should ban private military companies<sep>Argument: They are regulated differently and might not act according to standard rules<sep>Keypoint: Private military companies are not professional",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should prohibit women in combat<sep>Argument: Women have fought for the right to serve. there is no prohibiting of women on combat, they earned the right to fight and die.<sep>Keypoint: Women are an asset in combat",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should prohibit flag burning<sep>Argument: Flag burning is disrespect to the country and to the men and women that have served it, so flag burning should be prohibited<sep>Keypoint: Flags are important symbols that should be respected",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should legalize cannabis<sep>Argument: Alcohol and tobacco cause way more damage to society than cannabis does, yet they are still legal.<sep>Keypoint: Alcohol and tobacco are more harmful drugs yet remain legal",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should abandon marriage<sep>Argument: Marriage is no longer necessary to obtain the benefits that have traditionally been associated with it<sep>Keypoint: Marriage preserves norms that are harmful for women",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: Homeschooling should be banned<sep>Argument: Homeschooling allows the child to get more direct instruction and can be completed at their speed and not someone else's.<sep>Keypoint: Homeschooling is often the best option for catering for the needs of exceptional/religious/ill/disabled students.",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: Assisted suicide should be a criminal offence<sep>Argument: Assisted suicide should not be a criminal offence because if someone doesn't want to live they shouldn't be forced to<sep>Keypoint: Assisted suicide gives dignity to the person that wants to commit it",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should prohibit women in combat<sep>Argument: We should not prohibit women in combat because women can be perform just as well as men can.<sep>Keypoint: Women can overcome differences and be just as capable in combat",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should subsidize journalism<sep>Argument: Subsidising journalism would enable more people to broadcast their viewpoint and include more opinions in mainstream journalism.<sep>Keypoint: A subsidy is important to make journalism viable",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should adopt atheism<sep>Argument: Atheists have much lower stress levels because they do not constantly feel guilty about not living up to religious standards<sep>Keypoint: Atheism is beneficial to the person that adopts it",
+    "targets": "True"
+  }
+]

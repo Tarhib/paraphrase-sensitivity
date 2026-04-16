@@ -1,0 +1,122 @@
+[
+  {
+    "task_name": "task050_multirc_answerability",
+    "task_definition": "You are given a sentence and a question in the input. If the information provided in the sentence is enough to answer the question, label \"Yes\", otherwise label \"No\". Do not use any facts other than those provided in the sentence while labeling \"Yes\" or \"No\". There are only two types of valid responses: Yes and No.",
+    "inputs": "Sentence: The pumpkin asked the fox to cut the vine so the pumpkin could leave the garden. \nQuestion: Why was the pumpkin sad?",
+    "targets": "Yes."
+  },
+  {
+    "task_name": "task050_multirc_answerability",
+    "task_definition": "You are given a sentence and a question in the input. If the information provided in the sentence is enough to answer the question, label \"Yes\", otherwise label \"No\". Do not use any facts other than those provided in the sentence while labeling \"Yes\" or \"No\". There are only two types of valid responses: Yes and No.",
+    "inputs": "Sentence: I ask. \nQuestion: Which food was not eaten at dinner?",
+    "targets": "No."
+  },
+  {
+    "task_name": "task050_multirc_answerability",
+    "task_definition": "You are given a sentence and a question in the input. If the information provided in the sentence is enough to answer the question, label \"Yes\", otherwise label \"No\". Do not use any facts other than those provided in the sentence while labeling \"Yes\" or \"No\". There are only two types of valid responses: Yes and No.",
+    "inputs": "Sentence: However, a significant part of the temple was destroyed by Mughal invaders in the 14th century and little or nothing remains of the original 5th-century temple exterior. \nQuestion: When was the Pashupatinath Temple built?",
+    "targets": "Yes."
+  },
+  {
+    "task_name": "task050_multirc_answerability",
+    "task_definition": "You are given a sentence and a question in the input. If the information provided in the sentence is enough to answer the question, label \"Yes\", otherwise label \"No\". Do not use any facts other than those provided in the sentence while labeling \"Yes\" or \"No\". There are only two types of valid responses: Yes and No.",
+    "inputs": "Sentence: Tim and his mom and his two little sisters hopped into the van. \nQuestion: What was the water like when the family reached the beach?",
+    "targets": "No."
+  },
+  {
+    "task_name": "task050_multirc_answerability",
+    "task_definition": "You are given a sentence and a question in the input. If the information provided in the sentence is enough to answer the question, label \"Yes\", otherwise label \"No\". Do not use any facts other than those provided in the sentence while labeling \"Yes\" or \"No\". There are only two types of valid responses: Yes and No.",
+    "inputs": "Sentence: Billy's father called him to come and enjoy some ice cream with them but Billy said no, he'd rather get Juno's bath time over with and then he could enjoy his ice cream. \nQuestion: What is the dog's name?",
+    "targets": "Yes."
+  },
+  {
+    "task_name": "task050_multirc_answerability",
+    "task_definition": "You are given a sentence and a question in the input. If the information provided in the sentence is enough to answer the question, label \"Yes\", otherwise label \"No\". Do not use any facts other than those provided in the sentence while labeling \"Yes\" or \"No\". There are only two types of valid responses: Yes and No.",
+    "inputs": "Sentence: She needed to tell someone, but Julie wasn't around. \nQuestion: What did Samantha do after Jane dropped her?",
+    "targets": "No."
+  },
+  {
+    "task_name": "task050_multirc_answerability",
+    "task_definition": "You are given a sentence and a question in the input. If the information provided in the sentence is enough to answer the question, label \"Yes\", otherwise label \"No\". Do not use any facts other than those provided in the sentence while labeling \"Yes\" or \"No\". There are only two types of valid responses: Yes and No.",
+    "inputs": "Sentence: The Tribhuvan Museum contains artifacts related to the King Tribhuvan (1906\u20131955). \nQuestion: When did Tribhuvan die?",
+    "targets": "Yes."
+  },
+  {
+    "task_name": "task050_multirc_answerability",
+    "task_definition": "You are given a sentence and a question in the input. If the information provided in the sentence is enough to answer the question, label \"Yes\", otherwise label \"No\". Do not use any facts other than those provided in the sentence while labeling \"Yes\" or \"No\". There are only two types of valid responses: Yes and No.",
+    "inputs": "Sentence: The lion went to talk to his family. \nQuestion: Who did the lion first go talk to?",
+    "targets": "Yes."
+  },
+  {
+    "task_name": "task050_multirc_answerability",
+    "task_definition": "You are given a sentence and a question in the input. If the information provided in the sentence is enough to answer the question, label \"Yes\", otherwise label \"No\". Do not use any facts other than those provided in the sentence while labeling \"Yes\" or \"No\". There are only two types of valid responses: Yes and No.",
+    "inputs": "Sentence: Mrs. Tomly, Johnny said. \nQuestion: Why did Sparky steal the sock?",
+    "targets": "No."
+  },
+  {
+    "task_name": "task050_multirc_answerability",
+    "task_definition": "You are given a sentence and a question in the input. If the information provided in the sentence is enough to answer the question, label \"Yes\", otherwise label \"No\". Do not use any facts other than those provided in the sentence while labeling \"Yes\" or \"No\". There are only two types of valid responses: Yes and No.",
+    "inputs": "Sentence: Her brother kept stealing it. \nQuestion: Why did Lucy cry?",
+    "targets": "Yes."
+  },
+  {
+    "task_name": "task050_multirc_answerability",
+    "task_definition": "You are given a sentence and a question in the input. If the information provided in the sentence is enough to answer the question, label \"Yes\", otherwise label \"No\". Do not use any facts other than those provided in the sentence while labeling \"Yes\" or \"No\". There are only two types of valid responses: Yes and No.",
+    "inputs": "Sentence: They snuck into Hannah's mother's closet to try on her shoes, but Hannah's mother caught them. \nQuestion: What did Hannah and Mary see on their way to the park?",
+    "targets": "No."
+  },
+  {
+    "task_name": "task050_multirc_answerability",
+    "task_definition": "You are given a sentence and a question in the input. If the information provided in the sentence is enough to answer the question, label \"Yes\", otherwise label \"No\". Do not use any facts other than those provided in the sentence while labeling \"Yes\" or \"No\". There are only two types of valid responses: Yes and No.",
+    "inputs": "Sentence: The Boudhanath, (also written Bouddhanath, Bodhnath, Baudhanath or the Kh\u0101sa Chaitya), is one of the holiest Buddhist sites in Nepal, along with Swayambhu. \nQuestion: What do the Newars call Boudhanath?",
+    "targets": "No."
+  },
+  {
+    "task_name": "task050_multirc_answerability",
+    "task_definition": "You are given a sentence and a question in the input. If the information provided in the sentence is enough to answer the question, label \"Yes\", otherwise label \"No\". Do not use any facts other than those provided in the sentence while labeling \"Yes\" or \"No\". There are only two types of valid responses: Yes and No.",
+    "inputs": "Sentence: There is often some of us who even have red ribbons with stripes on them. \nQuestion: Who was Anne's best friend?",
+    "targets": "No."
+  },
+  {
+    "task_name": "task050_multirc_answerability",
+    "task_definition": "You are given a sentence and a question in the input. If the information provided in the sentence is enough to answer the question, label \"Yes\", otherwise label \"No\". Do not use any facts other than those provided in the sentence while labeling \"Yes\" or \"No\". There are only two types of valid responses: Yes and No.",
+    "inputs": "Sentence: The kitty also scratched the finger of one of the nice people. \nQuestion: Why did the nice person get their finger cut?",
+    "targets": "Yes."
+  },
+  {
+    "task_name": "task050_multirc_answerability",
+    "task_definition": "You are given a sentence and a question in the input. If the information provided in the sentence is enough to answer the question, label \"Yes\", otherwise label \"No\". Do not use any facts other than those provided in the sentence while labeling \"Yes\" or \"No\". There are only two types of valid responses: Yes and No.",
+    "inputs": "Sentence: Day after day, Puddles would have to eat cat food and do cat things in order to fit in with the rest of his group. \nQuestion: What does Puddles choose to do?",
+    "targets": "Yes."
+  },
+  {
+    "task_name": "task050_multirc_answerability",
+    "task_definition": "You are given a sentence and a question in the input. If the information provided in the sentence is enough to answer the question, label \"Yes\", otherwise label \"No\". Do not use any facts other than those provided in the sentence while labeling \"Yes\" or \"No\". There are only two types of valid responses: Yes and No.",
+    "inputs": "Sentence: She said it was green and squishy so she needed a towel to wipe her face after she was done eating. \nQuestion: What did Sarah say about the pears after she ate one?",
+    "targets": "No."
+  },
+  {
+    "task_name": "task050_multirc_answerability",
+    "task_definition": "You are given a sentence and a question in the input. If the information provided in the sentence is enough to answer the question, label \"Yes\", otherwise label \"No\". Do not use any facts other than those provided in the sentence while labeling \"Yes\" or \"No\". There are only two types of valid responses: Yes and No.",
+    "inputs": "Sentence: She reached into her desk to pull out some tissues. \nQuestion: What did Mary find in her desk?",
+    "targets": "Yes."
+  },
+  {
+    "task_name": "task050_multirc_answerability",
+    "task_definition": "You are given a sentence and a question in the input. If the information provided in the sentence is enough to answer the question, label \"Yes\", otherwise label \"No\". Do not use any facts other than those provided in the sentence while labeling \"Yes\" or \"No\". There are only two types of valid responses: Yes and No.",
+    "inputs": "Sentence: Angela had some chores to do first. \nQuestion: what day was Angela making salad for lunch?",
+    "targets": "No."
+  },
+  {
+    "task_name": "task050_multirc_answerability",
+    "task_definition": "You are given a sentence and a question in the input. If the information provided in the sentence is enough to answer the question, label \"Yes\", otherwise label \"No\". Do not use any facts other than those provided in the sentence while labeling \"Yes\" or \"No\". There are only two types of valid responses: Yes and No.",
+    "inputs": "Sentence: After he ate dinner, Joe's mom took him to the mall. \nQuestion: When did Joe's mom take him to the mall?",
+    "targets": "Yes."
+  },
+  {
+    "task_name": "task050_multirc_answerability",
+    "task_definition": "You are given a sentence and a question in the input. If the information provided in the sentence is enough to answer the question, label \"Yes\", otherwise label \"No\". Do not use any facts other than those provided in the sentence while labeling \"Yes\" or \"No\". There are only two types of valid responses: Yes and No.",
+    "inputs": "Sentence: However, a significant part of the temple was destroyed by Mughal invaders in the 14th century and little or nothing remains of the original 5th-century temple exterior. \nQuestion: Who damaged the Pashupatinath Temple in the 14th century?",
+    "targets": "Yes."
+  }
+]

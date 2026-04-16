@@ -1,0 +1,602 @@
+[
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: At Kingsbridge, Jack meets with a ruined and repentant Waleran, now living as a monk in the priory, to learn why his father was framed. The former bishop explains that a group of barons had arranged the sinking of the White Ship in order to kill the king's son and heir, with the belief that they would be able to influence the succession and gain more independence from the crown as a result. After they learned that Jacques Cherbourg had survived the sinking, the barons had him imprisoned in England to prevent him from exposing their conspiracy. While initially content to leave him there, they eventually chose to have him killed after he learned English and started attracting unwanted attention, hiring Waleran, Percy and James for this end. Finally understanding the truth behind his father's death, Jack is able to put it behind him. Elsewhere, the Pope forces King Henry's public repentance and symbolic subjugation of the crown to the church, in which Philip, now Bishop of Kingsbridge, participates.\n question: does jack die in pillars of the earth?",
+    "targets": "No"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: India first participated at the Olympic Games in 1900, with a lone athlete (Norman Pritchard) winning two medals- both silver- in athletics. The nation first sent a team to the Summer Olympic Games in 1920, and has participated in every Summer Games since then. India has also competed at several Winter Olympic Games beginning in 1964. Indian athletes have won a total of 28 medals so far, all at the Summer Games. For a period of time, India national field hockey team was dominant in Olympic competition, winning eleven medals in twelve Olympics between 1920 and 1980. The run included 8 gold medals total and six successive gold medals from 1928--1956\n question: has the indian hockey team won any medal at the olympic games?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: War is a card game typically involving two players. It uses a standard French playing card deck. The value of each card in decreasing order is: AKQJT 9 8 7 6 5 4 3 2. Due to its simplicity, it is played most often by children.\n question: does a jack beat a king in war?",
+    "targets": "No"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Burnham-on-Sea closed when regular passenger services were curtailed at Highbridge on 28 October 1951. Excursion traffic continued until 1962, and the goods depot remained open until 1963.\n question: is there a train station in burnham-on-sea?",
+    "targets": "No"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: The geography of New York City is characterized by its coastal position at the meeting of the Hudson River and the Atlantic Ocean in a naturally sheltered harbor. The city's geography, with its scarce availability of land, is a contributing factor in making it one of the most densely populated cities in the United States. Environmental issues are chiefly concerned with managing this density, which also explains why New York is among the most energy efficient and least automobile-dependent cities in the United States. The city's climate is temperate.\n question: can you see the ocean from new york city?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Arm span or reach (sometimes referred to as wingspan) is the physical measurement of the length from one end of an individual's arms (measured at the fingertips) to the other when raised parallel to the ground at shoulder height at a 90\u00b0 angle. The average reach correlates to the person's height. Age and sex have to be taken into account to best predict height from arm span.\n question: is your arm width the same as your height?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Both the United States and New Zealand share some common ancestry and history (having both been British colonies). Both countries had native peoples who were at times dispossessed of their land by the process of colonization. Both states have also been part of a Western alliance of states in various wars. Together with three other Anglophone countries, they comprise the Five Eyes espionage and intelligence alliance.\n question: is new zealand part of the united states?",
+    "targets": "No"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: State law requires that bars be closed between 2:00 a.m. and 6:00 a.m. Monday through Friday and between 2:30 a.m. and 6:00 a.m. on Saturday and Sunday. Exceptions are made on New Year's Eve, when no closing is required, and for changes in Daylight Saving Time. State law does not permit municipalities to further restrict when bars must be closed. Municipalities may elect, however, to prohibit the issuance of liquor licenses, making the municipality effectively dry.\n question: can you buy alcohol in wisconsin on sunday?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Green is used as a backdrop for TV and electronic cinematography more than any other colour because television weathermen tended to wear blue suits. When chroma keying first came into use in television production, the blue screen that was then the norm in the movie industry was used out of habit, until other practical considerations caused the television industry to move from blue to green screens. Broadcast quality color television cameras use separate red, green and blue image sensors, and early analog TV chroma keyers required RGB component video to work reliably. From a technological perspective it was equally possible to use the blue or green channel, but because blue clothing was an ongoing challenge, the green screen came into common use. Newscasters sometimes forget the chroma key dress code, and when the key is applied to clothing of the same color as the background, the person would seem to disappear into the key. Because green clothing is less common than blue, it soon became apparent that it was easier to use a green matte screen than it was to constantly police the clothing choices of on-air talent. Also, because the human eye is more sensitive to green wavelengths, which lie in the middle of the visible light spectrum, the green analog video channel typically carried more signal strength, giving a better signal to noise ratio compared to the other component video channels, so green screen keys could produce the cleanest key. In the digital television and cinema age, much of the tweaking that was required to make a good quality key has been automated. However, the one constant that remains is some level of color coordination to keep foreground subjects from being keyed out.\n question: can you wear blue on a green screen?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: The Seattle Mariners and the Washington Nationals (formerly Montreal Expos) are the only current Major League Baseball franchises to have never appeared in a World Series; the San Diego Padres, Colorado Rockies, Texas Rangers (formerly the 1961--1971 version of the Washington Senators), Tampa Bay Rays, and Milwaukee Brewers (formerly Seattle Pilots) have all played in the Series but have never won. The Toronto Blue Jays are the only franchise from outside the United States to appear in a World Series, winning in 1992 and 1993. The current World Series champions are the Houston Astros.\n question: have the rangers ever won the world series?",
+    "targets": "No"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: The Kingdom of Italy (Latin: Regnum Italiae or Regnum Italicum, Italian: Regno d'Italia) was one of the constituent kingdoms of the Holy Roman Empire, along with the kingdoms of Germany, Bohemia, and Burgundy. It comprised northern and central Italy, but excluded the Republic of Venice. Its original capital was Pavia until the 11th century.\n question: was italy part of the holy roman empire?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: We Are Your Friends is a 2015 drama film directed by Max Joseph (in his directorial debut) and written by Joseph and Meaghan Oppenheimer, from a story by Richard Silverman. The film stars Zac Efron, Emily Ratajkowski and Wes Bentley, and follows a young Los Angeles DJ trying to make it in the music industry and figure out life with his friends.\n question: is we are your friends a true story?",
+    "targets": "No"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Pepsi Zero Sugar (known as Diet Pepsi Max until early 2009 and Pepsi Max until August 2016), is a zero-calorie, sugar-free, carbohydrate-free, ginseng-infused cola sweetened with aspartame, marketed by PepsiCo. It has nearly twice the caffeine of Pepsi's other cola beverages. Pepsi used airtime during Super Bowl XLII to advertise the beverage; the commercial featured the song ``What Is Love'' by Haddaway, and showed people sleeping in inappropriate places and at inappropriate times, while bobbing their heads to the rhythm of the song. Pepsi Max's current slogan in the US is ``Maximum taste. Zero calories.'' In July 2010, Pepsi Max had a commercial remake from the 1995 diner commercial. The commercial includes the song ``Why Can't We Be Friends?'' by War. In 2011, Snoop Dogg was featured in an ad campaign around the time of Super Bowl XLV.\n question: is pepsi max the same as pepsi zero?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Birmingham has generally been regarded as the second city of the United Kingdom in terms of populace and GDP while Edinburgh has been promoted as the second city by virtue as the capital of Scotland. Less authoratitive claims have been made on behalf of Cardiff and Belfast due to their status as the respective capital cities of Wales and Northern Ireland. Furthermore, a number of opinion polls have been conducted since 2000 and complicate the issue further, with public response showing a consistent view amongst the British population that Manchester is the second city. It should be noted that Birmingham is technically the United Kingdom's most populous city; the City of London has fewer than 10,000 inhabitants, and Greater London is not recognized as a city.\n question: is birmingham the 2nd largest city in uk?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: The All-American Girls Professional Baseball League (AAGPBL) was a women's professional baseball league founded by Philip K. Wrigley which existed from 1943 to 1954. The AAGPBL is the forerunner of women's professional league sports in the United States. Over 600 women played in the league. In 1948, league attendance peaked at over 900,000 spectators. The most successful team, the Rockford Peaches, won a league-best four championships. The 1992 motion picture A League of Their Own is a mostly fictionalized account of the early days of the league and its stars.\n question: was there ever a women's baseball league?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: James Dornan (born 1 May 1982) is an actor, model, and musician from Northern Ireland. He played Sheriff Graham Humbert in the ABC series Once Upon a Time (2011--2013), and serial killer Paul Spector in the BBC Two and RT\u00c9 One crime drama series The Fall (2013--2016), the latter of which was nominated for British Academy Television Award for Best Actor. In film, he portrayed Axel von Fersen in Sofia Coppola's Marie Antoinette (2006), Christian Grey in the Fifty Shades franchise (2015--2018), and Jan Kubi\u0161 in Anthropoid (2016).\n question: is christian grey played by the same actor?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: 211 is a 2018 American action film directed by York Shackleton and written by York Shackleton and John Rebus. The film stars Nicolas Cage, Cory Hardrict, Michael Rainey Jr., Ori Pfeffer and Weston Cage. The film was released on June 8, 2018, by Momentum Pictures. It is based on the 1997 North Hollywood shootout.\n question: is movie 211 based on a true story?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: The practice of naming a designated survivor originated during the Cold War with its risk of nuclear attack. In 1947, the Presidential Succession Act established the line of succession and led to the continuity of government plan. In one special case the Housing and Urban Development Secretary Shaun Donovan was designated survivor for the 2010 State of the Union Address given by Barack Obama. At the same time Secretary of State Hillary Clinton was also absent from the address. However, Secret Service rules prevented Clinton from being named the designated survivor since it was public knowledge that she was at a conference in London during the event. Had a calamity occurred only in Washington and Clinton remained unharmed, she instead of Donovan would have become Acting President, as the Secretary of State is higher in the line of succession than the Housing and Urban Development Secretary.\n question: does the us really have a designated survivor?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Pen-type readers consist of a light source and photodiode that are placed next to each other in the tip of a pen or wand. To read a bar code, the person holding the pen must move the tip of it across the bars at a relatively uniform speed. The photodiode measures the intensity of the light reflected back from the light source as the tip crosses each bar and space in the printed code. The photodiode generates a waveform that is used to measure the widths of the bars and spaces in the bar code. Dark bars in the bar code absorb light and white spaces reflect light so that the voltage waveform generated by the photodiode is a representation of the bar and space pattern in the bar code. This waveform is decoded by the scanner in a manner similar to the way Morse code dots and dashes are decoded.\n question: do they scan the white part of the barcode?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: In March 2010, Valve announced that it would be bringing the Steam content platform to Mac OS X computers; along with it, Steam will be providing native versions of existing Valve games including Left 4 Dead 2 and its predecessor. The games will support cross-platform play, allowing Mac players to play alongside PC players on the same servers, and will also be part of its Steam Play cross-compatible and Steam Cloud titles, allowing a player who has purchased the game on one platform to download and play it on the other platform for free. The Mac OS X client was released on October 5, 2010.\n question: can you play left 4 dead 2 cross platform?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Marvel's The Avengers (classified under the name Marvel Avengers Assemble in the United Kingdom and Ireland), or simply The Avengers, is a 2012 American superhero film based on the Marvel Comics superhero team of the same name, produced by Marvel Studios and distributed by Walt Disney Studios Motion Pictures. It is the sixth film in the Marvel Cinematic Universe (MCU). The film was written and directed by Joss Whedon and features an ensemble cast that includes Robert Downey Jr., Chris Evans, Mark Ruffalo, Chris Hemsworth, Scarlett Johansson, and Jeremy Renner as the titular Avengers team, alongside Tom Hiddleston, Clark Gregg, Cobie Smulders, Stellan Skarsg\u00e5rd, and Samuel L. Jackson. In the film, Nick Fury, director of the spy agency S.H.I.E.L.D., recruits Tony Stark, Captain America, the Hulk, and Thor to form a team that must stop Thor's brother Loki from subjugating Earth.\n question: is the avengers the same as avengers assemble?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: The season is set for release in 2019.\n question: is there going to be a punisher season 2?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Puget Sound /\u02c8pju\u02d0d\u0292\u026at/ is a sound along the northwestern coast of the U.S. state of Washington, an inlet of the Pacific Ocean, and part of the Salish Sea. It is a complex estuarine system of interconnected marine waterways and basins, with one major and two minor connections to the open Pacific Ocean via the Strait of Juan de Fuca--Admiralty Inlet being the major connection and Deception Pass and Swinomish Channel being the minor.\n question: is puget sound part of the pacific ocean?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: The North American market model arrived in 2006 as a 2007 model year, as Suzuki's entry level AWD vehicle. Differences from the European model are the offering of AWD as standard (2WD Version available in Canada, Europe, Israel, and China while AWD is optional in Canada) and only with the 2.0 litre J20A 143 hp (107 kW; 145 PS) inline-4 gasoline engine with timing chain instead of timing belt.\n question: does the suzuki sx4 have a timing belt?",
+    "targets": "No"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: The Messengers is an American television series that aired on The CW during the 2014--15 season. The series was officially picked up on May 8, 2014, and premiered on April 17, 2015. The series was cancelled by the CW on May 7, 2015, but aired all of its episodes, and concluded on July 24, 2015.\n question: is there going to be the messengers season 2?",
+    "targets": "No"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Realizing that game discs for original Xbox consoles could be scarce, Spencer said that plans were in place to make compatible Xbox games available digitally. Spencer also said that such games may also be incorporated into the Xbox Game Pass subscription service. In a later interview, Spencer indicated that the potential library of Xbox titles being playable on Xbox One will be smaller than that currently available from the Xbox 360 library. Spencer noted two reasons for the more limited library were the availability of content rights for the games and the technical difficulties related to the conversion.\n question: are all xbox games compatible with xbox one?",
+    "targets": "No"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Chinese languages and dialects vary by not only pronunciation, but also, to a lesser extent, vocabulary and grammar. Modern written Chinese, which replaced Classical Chinese as the written standard as an indirect result of the May Fourth Movement of 1919, is not technically bound to any single variety; however, it most nearly represents the vocabulary and syntax of Mandarin, by far the most widespread Chinese dialectal family in terms of both geographical area and number of speakers. This version of written Chinese is called Vernacular Chinese, or \u767d\u8a71/\u767d\u8bdd b\u00e1ihu\u00e0 (literally, ``plain speech''). Despite its ties to the dominant Mandarin language, Vernacular Chinese also permits some communication between people of different dialects, limited by the fact that Vernacular Chinese expressions are often ungrammatical or unidiomatic in non-Mandarin dialects. This role may not differ substantially from the role of other linguae francae, such as Latin: For those trained in written Chinese, it serves as a common medium; for those untrained in it, the graphic nature of the characters is in general no aid to common understanding (characters such as ``one'' notwithstanding). In this regard, Chinese characters may be considered a large and inefficient phonetic script. However, Ghil'ad Zuckermann's exploration of phono-semantic matching in Standard Chinese concludes that the Chinese writing system is multifunctional, conveying both semantic and phonetic content.\n question: do all chinese dialects use the same characters?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: The growing desire for Irish self-governance led to the Irish War of Independence after the First World War, which resulted in most of Ireland seceding from the Union and forming the Irish Free State in 1922. Northern Ireland remained part of the United Kingdom, and the state was consequently renamed the ``United Kingdom of Great Britain and Northern Ireland''.\n question: was ireland ever part of the united kingdom?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: The Battle of New Orleans was fought on Sunday, January 8, 1815, between the British Army under Major General Sir Edward Pakenham, and the United States Army under Brevet Major General Andrew Jackson. It took place approximately 5 miles (8.0 kilometres) south of the city of New Orleans, close to the present-day town of Chalmette, Louisiana, and was an American victory. The battle effectively marked the end of the War of 1812.\n question: was the battle of new orleans fought after the war of 1812?",
+    "targets": "No"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Renunciation of U.S. citizenship was free until July 2010, at which time a fee of $450 was established. An increase to $2,350, effective September 12, 2014, was justified as ``reflective of the true cost'' of processing. This followed a fee increase of approximately 220% in 2013. The increase took effect in January 2015.\n question: does it cost money to renounce us citizenship?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Family Guy is an American animated sitcom that features five main voice actors, and numerous regular cast and recurring guest stars. The principal voice cast consists of show creator Seth MacFarlane, Alex Borstein, Mila Kunis (who replaced Lacey Chabert after the first season (her last episode is ``Holy Crap,'' now marketed as the second episode of season two)), Seth Green, and Mike Henry. Recurring voice actors include Patrick Warburton, Adam West, John G. Brennan, Nicole Sullivan and Jennifer Tilly, and repeat guest stars include Phyllis Diller, Charles Durning, Rush Limbaugh, James Woods and Phil LaMarr.\n question: does seth macfarlane voice all family guy characters?",
+    "targets": "No"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: The Better Business Bureau (BBB), founded in 1912, is a private, nonprofit organization whose self-described mission is to focus on advancing marketplace trust, consisting of 106 independently incorporated local BBB organizations in the United States and Canada, coordinated under the Council of Better Business Bureaus (CBBB) in Arlington, Virginia.\n question: is the better business bureau part of the government?",
+    "targets": "No"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: The ``flavourings'' are believed to include cloves, soy sauce, lemons, pickles and peppers.\n question: is soy sauce and worcester sauce the same?",
+    "targets": "No"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Ethanol fuel is ethyl alcohol, the same type of alcohol found in alcoholic beverages, used as fuel. It is most often used as a motor fuel, mainly as a biofuel additive for gasoline. The first production car running entirely on ethanol was the Fiat 147, introduced in 1978 in Brazil by Fiat. Ethanol is commonly made from biomass such as corn or sugarcane. World ethanol production for transport fuel tripled between 2000 and 2007 from 17\u00d710 liters (4.5\u00d710 U.S. gal; 3.7\u00d710 imp gal) to more than 52\u00d710 liters (1.4\u00d710 U.S. gal; 1.1\u00d710 imp gal). From 2007 to 2008, the share of ethanol in global gasoline type fuel use increased from 3.7% to 5.4%. In 2011 worldwide ethanol fuel production reached 8.46\u00d710 liters (2.23\u00d710 U.S. gal; 1.86\u00d710 imp gal) with the United States of America and Brazil being the top producers, accounting for 62.2% and 25% of global production, respectively. US ethanol production reached 57.54\u00d710 liters (1.520\u00d710 U.S. gal; 1.266\u00d710 imp gal) in 2017-04.\n question: is ethanol a good source of fuel for automobiles?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Cambodia is a constitutional monarchy, i.e. the King reigns but does not rule, in similar fashion to Queen Elizabeth II of the United Kingdom. The King is officially the Head of State and is the symbol of unity and ``perpetuity'' of the nation, as defined by Cambodia's constitution.\n question: does the king of cambodia have any power?",
+    "targets": "No"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: For symmetry with respect to rotations about a point we can take that point as origin. These rotations form the special orthogonal group SO(m), the group of m\u00d7m orthogonal matrices with determinant 1. For m = 3 this is the rotation group SO(3).\n question: is point symmetry a special type of rotational symmetry?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Second only to members of the family Proteaceae, melaleucas are an important food source for nectarivorous insects, birds, and mammals. Many are popular garden plants, either for their attractive flowers or as dense screens; and a few have economic value for producing fencing and oils such as ``tea tree'' oil. Most melaleucas are endemic to Australia, with a few also occurring in Malesia. Seven are endemic to New Caledonia, and one is found only on (Australia's) Lord Howe Island. Melaleucas are found in a wide variety of habitats. Many are adapted for life in swamps and boggy places, while others thrive in the poorest of sandy soils or on the edge of saltpans. Some have a wide distribution and are common, whilst others are rare and endangered. Land clearing, exotic myrtle rust, and especially draining and clearing of swamps threaten many species.\n question: is tea tree oil and melaluca the same?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: A rooster, also known as a gamecock, cockerel or cock, is an adult male gallinaceous bird, usually a male chicken (Gallus gallus domesticus).\n question: is there a difference between a chicken and a rooster?",
+    "targets": "No"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Points are also awarded to assess standings (or rankings). For winning a game, a team always earns two points in the standings whether they win in regulation or overtime. When a team ties, they earn one point. Often, there are no ties (in the NHL as a result of many rule changes after the 2004--05 NHL lockout). However, a rule that was instituted in the 1999--2000 NHL season makes it so that when a team loses in overtime, they shall earn one point for making it to overtime. This rule includes shootouts, which were instituted after the aforementioned lockout. Teams that win in overtime or a shootout receive a bonus point together with the point they received for the initial draw.\n question: do you get a point in overtime nhl?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Costner developed the film with an initial budget of $15 million. Dances with Wolves had high production values and won seven Academy Awards including Best Picture and the Golden Globe Award for Best Motion Picture -- Drama. Much of the dialogue is spoken in Lakota with English subtitles. It was shot in South Dakota and Wyoming, and translated by Albert White Hat, the chair of the Lakota Studies Department at Sinte Gleska University.\n question: is dances with wolves supposed to have subtitles?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: In Texas, for example, blue laws prohibited selling housewares such as pots, pans, and washing machines on Sunday until 1985. In Colorado, Illinois, Indiana, Iowa, Louisiana, Maine, Minnesota, Missouri, Oklahoma, New Jersey, North Dakota, Pennsylvania, and Wisconsin, car dealerships continue to operate under blue-law prohibitions in which an automobile may not be purchased or traded on a Sunday. Maryland permits Sunday automobile sales only in the counties of Charles, Prince George's, Montgomery, and Howard; similarly, Michigan restricts Sunday sales to only those counties with a population of less than 130,000. Texas and Utah prohibit car dealerships from operating over consecutive weekend days. In some cases these laws were created or retained with the support of those whom they affected, to allow them a day off each week without fear of their competitors still being open.\n question: can you buy a car in wisconsin on sunday?",
+    "targets": "No"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Mat Franco (born May 10, 1988) is an American magician and the winner of the ninth season of America's Got Talent. Franco rose above hundreds of thousands of acts to become the first magician in history to win, including the $1 million prize. Best known for his personality-driven, sleight-of-hand style of magic, Mat Franco's TV specials marked the first time NBC produced a spin-off show around their AGT winner. Franco is currently headlining in at The LINQ Hotel and Casino at the Mat Franco Theater in Las Vegas.\n question: has a magician ever won america's got talent?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Mal de debarquement (or mal de d\u00e9barquement) syndrome (MdDS, or common name disembarkment syndrome) is a neurological condition usually occurring after a cruise, aircraft flight, or other sustained motion event. The phrase ``mal de d\u00e9barquement'' is French and translates to ``illness of disembarkation''. MdDS is typically diagnosed by a neurologist or an ear nose & throat specialist when a person reports a persistent rocking, swaying, or bobbing feeling (though they are not necessarily rocking). This usually follows a cruise or other motion experience. Because most vestibular testing proves to be negative, doctors may be baffled as they attempt to diagnose the syndrome. A major diagnostic indicator is that most patients feel better while driving or riding in a car, i.e.: while in passive motion. MdDS is unexplained by structural brain or inner ear pathology and most often corresponds with a motion trigger, although it can occur spontaneously. This differs from the very common condition of ``land sickness'' that most people feel for a short time after a motion event such as a boat cruise, aircraft ride, or even a treadmill routine which may only last minutes to a few hours. The syndrome has recently received increased attention due to the number of people presenting with the condition and more scientific research has commenced to determine what triggers MdDS and how to cure it.\n question: can your equilibrium be off after a cruise?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: On 12 September 2013, Warner Bros. and Rowling announced they would be producing a film inspired by the book, being the first in a series of five such films. Rowling herself was the screenwriter. She came up with a plan for a movie after Warner Bros. suggested the idea. The story features Newt Scamander as a main character and is set in New York City, 70 years before Harry's story started. The film was released on 18 November 2016.\n question: is fantastic beasts movie based on a book?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: On April 11, 2014, Summit Entertainment announced that a two-part film based on the final book in the Divergent trilogy, Allegiant, would be made. The first part, The Divergent Series: Allegiant, will be released on March 18, 2016, while the second part, The Divergent Series: Ascendant, on June 9, 2017. Shailene Woodley, Theo James, and Naomi Watts will reprise their roles. On December 5, 2014, it was announced that Robert Schwentke will return to direct Part 1. Principal photography for Allegiant began in Atlanta on May 18, 2015, and concluded on August 23, 2015. On September 10, 2015, it was announced that the two films would be re-titled, with Part 1 being renamed as The Divergent Series: Allegiant and Part 2 as The Divergent Series: Ascendant. Lee Toland Krieger will serve as the director for Ascendant. Ascendant is currently on hold due to Lionsgate's decision to release it as a TV movie, mainly due to the third movie Allegiant underperforming.\n question: is there a sequel to the movie divergent?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: The principal bridesmaid, if one is so designated, may be called the chief bridesmaid or maid of honor if she is unmarried, or the matron of honor if she is married. A junior bridesmaid is a girl who is clearly too young to be married, but who is included as an honorary bridesmaid. In the United States, typically only the maid/matron of honor and the best man are the official witnesses for the wedding license.\n question: do you have to call a married woman matron of honor?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: The Kentucky coffeetree, Gymnocladus dioicus, is a tree in the subfamily Caesalpinioideae of the pea family Fabaceae, native to the Midwest and Upper South of North America. The seed may be roasted and used as a substitute for coffee beans; however, unroasted pods and seeds are toxic. The wood from the tree is used by cabinetmakers and carpenters.\n question: can you make coffee from a kentucky coffee tree?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Arm span or reach (sometimes referred to as wingspan) is the physical measurement of the length from one end of an individual's arms (measured at the fingertips) to the other when raised parallel to the ground at shoulder height at a 90\u00b0 angle. The average reach correlates to the person's height. Age and sex have to be taken into account to best predict height from arm span.\n question: is your height the same as your wingspan?",
+    "targets": "No"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Anatomically speaking, the hanger steak is the crura, or legs, of the diaphragm. The steak is said to ``hang'' from the diaphragm of the heifer or steer. The diaphragm is one muscle, commonly cut into two separate cuts of meat: the hanger steak, traditionally considered more flavorful, and the outer skirt steak, composed of tougher muscle from the dome of the diaphragm. The hanger is attached to the last rib and to the front of several of the lumbar vertebrae. The right side is larger and stronger than the left.\n question: is hanger steak and skirt steak the same?",
+    "targets": "No"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: The gameplay is vastly different from the previous installments, as it was rebuilt from the ground up. Although the previous main installment, Ascension (2013), introduced multiplayer to the series, this installment is single-player-only. The game features a third-person, over-the-shoulder free camera, a departure from the previous installments, which featured a third-person, fixed cinematic camera (with the exception of 2007's 2D side-scroller Betrayal). Cinematographically, the game is presented in a continuous shot, with no camera cuts. The game is open, but it is not open-world. Due to it being open, players can fast travel to different locations. As the ability to swim was cut from the game, players instead use a boat to traverse bodies of water. Just like previous entries, there are puzzles for players to solve to progress through parts of the game. Enemies in the game stem from Norse mythology, such as variants of trolls, ogres, dark elves and their king, wolves, wulvers, nightmares, draugrs, tatzelwurms, as well as Gullveig and the revenants, beings warped by sei\u00f0r magic, among other original creatures. Valkyries appear as optional boss battles, and players can free the dragons F\u00e1fnir, Otr, and Reginn--dwarfs that were turned into dragons--in addition to battling a dragon called Hr\u00e6zlyr.\n question: is the new god of war 2 players?",
+    "targets": "No"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Shark finning is the act of removing fins from sharks, often while the shark is alive. The sharks are sometimes discarded back to the ocean, still alive but without their fins. Unable to swim effectively, they sink to the bottom of the ocean and die of suffocation or are eaten by other predators. Shark finning at sea enables fishing vessels to increase profitability and increase the number of sharks harvested, as they only have to store and transport the fins, by far the most profitable part of the shark; the shark meat is bulky to transport. Some countries have banned this practice and require the whole shark to be brought back to port before removing the fins.\n question: do sharks die if their fins are cut off?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: In most prisons, inmates are forbidden from possessing mobile phones due to their ability to communicate with the outside world and other security issues. Mobile phones are one of the most smuggled items into prisons. They provide inmates the ability to make and receive unauthorized phone calls, send email and text messages, use social media, and follow news pertaining to their case, among other forbidden uses.\n question: are you allowed to have your cell phone in jail?",
+    "targets": "No"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: On June 5, 2015, Puerto Rico played a friendly against Bermuda their last friendly before the World Cup qualifiers for the 2018 FIFA World Cup ending in a 1--1 draw. After losing to Grenada 2--1 in the 2018 World Cup Qualifiers round 2 Puerto Rico's Interim coach Jose 'Cukito' Martinez resigned and a few days later the Uruguayan Carlos Avedissian solved his visa problems and could finally arrive as the head coach of the national team. On December 11, 2015, Puerto Rico played a friendly against MLS team New York City FC losing 2--1.\n question: does puerto rico have a soccer team in the world cup?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Today, like the currency of most nations, the dollar is fiat money, unbacked by any physical asset. A holder of a federal reserve note has no right to demand an asset such as gold or silver from the government in exchange for a note. Consequently, some proponents of the intrinsic theory of value believe that the near-zero marginal cost of production of the current fiat dollar detracts from its attractiveness as a medium of exchange and store of value because a fiat currency without a marginal cost of production is easier to debase via overproduction and the subsequent inflation of the money supply.\n question: is the united states currency backed by gold?",
+    "targets": "No"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: The 2006 film She's the Man modernises the story as a contemporary teenage comedy (as 10 Things I Hate About You did with The Taming of the Shrew). It is set in a prep school named Illyria and incorporates the names of the play's major characters. For example, Orsino, Duke of Illyria becomes simply Duke Orsino (``Duke'' being his forename). The story was changed to revolve around the idea of soccer rivalry but the twisted character romance remained the same as the original. Viola, the main character, pretends to be her brother Sebastian, and a girl named Olivia falls in love with Viola as Sebastian. She also goes to a restaurant named ``Cesario's''. Two of Duke's Illyria soccer teammates are named Andrew and Toby. A nod is given to the omitted subplot by naming a briefly-onscreen tarantula Malvolio. Sebastian's ex-girlfriend Monique was given the surname Valentine, and the meddling Malcolm was given the surname Festes.\n question: was she the man based on twelfth night?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Ronnie soon hears the rumor that her father burned down the church from some locals. Distraught, she goes to Will and laments about the situation. Will, knowing that it was actually his friend Scott who while playing around set fire to the church, is overcome by guilt and goes to Steve to apologize. When Ronnie comes in hearing this, she walks out and Will follows where they have an argument and break up. Will leaves. Fall arrives and Jonah returns to New York for the school year. Ronnie stays behind to take care of their father, who revealed to Ronnie & Jonah during the summer that he is terminally ill. Leading a slow life, she tries to make up for the time with her father that she's lost. She continues work on a composition he had been writing (titled ``For Ronnie''), after losing the steadiness of his hands due to his illness. He dies just as she finishes it.\n question: does her dad die in the last song?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: If a player has three cards of the same suit in a sequence (called a sequence or a run), they may meld by laying these cards, face up, in front of them. If they have at least three cards of the same value, they may meld a group (also called a set or a book). Aces can be played as high or low but not both, for example Q\u2660 K\u2660 A\u2660 and A\u2660 2\u2660 3\u2660 are legal, but not K\u2660 A\u2660 2\u2660 (some variations allow this type of run). Melding is optional. A player may choose, for reasons of strategy, not to meld on a particular turn. The most important reason is to be able to declare ``Rummy'' later in the game.If a run lays in the discard pile, ex: 2,3,and 4, you cannot call rummy without taking all cards below the top card of said run.\n question: can you play ace 2 3 in rummy?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: The Marine Corps has been a component of the U.S. Department of the Navy since 30 June 1834, working closely with naval forces. The USMC operates installations on land and aboard sea-going amphibious warfare ships around the world. Additionally, several of the Marines' tactical aviation squadrons, primarily Marine Fighter Attack squadrons, are also embedded in Navy carrier air wings and operate from the aircraft carriers.\n question: are the marines still a department of the navy?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Eventually, Eli and Solara investigate an isolated house. They fall into a trap, but manage to allay the suspicions of the residents, George (Michael Gambon) and Martha (Frances de la Tour), who invite them in for tea. When Eli realizes that the couple are cannibals, they attempt to leave just as Carnegie and his henchmen arrive. In the ensuing shootout, George, Martha and many of Carnegie's men are killed. While Eli and Solara are captured, Carnegie threatens to kill Solara unless Eli surrenders the Bible. With the Bible now in his possession, Carnegie shoots Eli, leaving him for dead. Solara escapes and drives back to help Eli. Rather than chase her, Carnegie returns to the town, since his sole remaining vehicle is running low on fuel. Solara finds Eli, and they drive until they reach the Golden Gate Bridge, and then row to Alcatraz Island, where they find a group intent on preserving what they can of literature and music. Eli tells the guards that he has a copy of the King James Version of the Bible. Once inside, Eli, revealed to be blind, begins to dictate the Bible from memory to Lombardi (Malcolm McDowell), the leader of the group.\n question: was he blind in the book of eli movie?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Nationals of any country may visit Montenegro without a visa for up to 30 days if they hold a passport with visas issued by Ireland, a Schengen Area member state, the United Kingdom or the United States or if they are permanent residents of those countries. Residents of the United Arab Emirates do not require a visa for up to 10 days, if they hold a return ticket and proof of accommodation.\n question: can i go to montenegro with a schengen visa?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: The leek is a vegetable, a cultivar of Allium ampeloprasum, the broadleaf wild leek. The edible part of the plant is a bundle of leaf sheaths that is sometimes erroneously called a stem or stalk. The genus Allium also contains the onion, garlic, shallot, scallion, chive, and Chinese onion.\n question: are leeks and onions in the same family?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: The film's final version, though getting many of the facts of the book presented onto film, is not entirely a historically accurate portrayal of the battle, nor is it entirely faithful to the book. For instance, the film depicts a heroic charge under the command of Lt. Col. Hal Moore at the end of the battle that destroys the Vietnamese reserve, ending the battle in an American victory (a fact that director Randall Wallace noted in the DVD commentary); in fact, there was no heroic final charge in the book, nor were the North Vietnamese forces destroyed, though the American commander Moore reported 834 enemy bodies and 1215 estimated KIA (one-third of the enemy force) while the US forces were reduced by 72 out of 395, with 18% fatal casualties. Lt. Col. Nguyen Huu An, the Vietnamese commander, did not see the conclusion at LZ X-Ray as the end of combat, and the Battle of Ia Drang continued the next day with combat action at LZ Albany where the 2/7th, with A Company 1/5th, found themselves in a fight for their lives against Lt. Col. Nguyen Huu An's reserve.\n question: is we were soldiers based on a true story?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Capital punishment is a legal penalty in the U.S. state of Florida.\n question: can you get a death sentence in florida?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: It is possible to score direct from a corner kick if sufficient swerve is given to the kick, and/or there is a strong enough wind blowing in the goalward direction. This type of goal is called an Olympic goal (Spanish and Portuguese: gol ol\u00edmpico) in Latin America. The name dates from 2 October 1924, a few months after IFAB had legalised such goals, when Argentina's Ces\u00e1reo Onzari scored against Uruguay, who had just won the 1924 Olympic title. The expression ``Olympic goal'' is uncommon in English-speaking countries, but has some use in the United States, for example by Max Bretos on Fox Soccer Channel, reflecting Latino influence on the sport's culture there. The goalkeeper is usually considered at fault if a goal is scored from a corner.\n question: is it legal to score off a corner kick?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Fans would only have to wait another year for Cowboys--Steelers III in the Super Bowl, as both teams advanced to Super Bowl XXX. Like the previous two matchups, the game was close, but this time favored the Cowboys, who won 27--17 after Steelers quarterback Neil O'Donnell threw two interceptions to Cowboys cornerback Larry Brown, who would be named Super Bowl MVP for his efforts.\n question: have the cowboys ever beat the steelers in a superbowl?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: The musicians of the RMS Titanic all perished when the ship sank in 1912. They played music, intending to calm the passengers, for as long as they possibly could, and all went down with the ship. All were recognized for their heroism.\n question: did any of the band survived the titanic?",
+    "targets": "No"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Spaceship Earth is a geodesic sphere that serves as the symbolic structure of Epcot, at the Walt Disney World Resort. One of the most recognizable structures of any theme park, it is also the name of the dark ride attraction that is housed within the sphere that takes guests on a time machine-themed experience using the Omnimover system.\n question: can you go inside the ball at epcot?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: The film is set one year after the events of Avengers: Age of Ultron. Captain America: Civil War introduces Tom Holland as Peter Parker / Spider-Man and Chadwick Boseman as T'Challa / Black Panther to the MCU, who appear in solo films in 2017 and 2018, respectively. William Hurt reprises his role as Thunderbolt Ross from The Incredible Hulk, and is now the US Secretary of State. For the mid-credits scene, in which Black Panther offers Captain America and Bucky Barnes asylum in Wakanda, Joe and Anthony Russo received input from Black Panther director Ryan Coogler on the look and design of Wakanda.\n question: did civil war come out before age of ultron?",
+    "targets": "No"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Air pistols generating more than 6 ft lbf (8.1 J) and air rifles generating more than 12 ft lbf (16.2 J) of muzzle energy are legally termed ``specifically dangerous firearms''. As a result, ownership of these air rifles requires the possession of a Firearm Certificate (FAC); however, ownership of such air pistols is prohibited as they are defined as ``Prohibited Weapons'' under Section 5 of the Firearms Act 1968. (Section 5 Authority is usually only granted to members of the Gun Trade.)\n question: do u need a licence for an air rifle in uk?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: The NFL's cap is a hard cap that the teams have to stay under at all times, and the salary floor is also a hard floor. Penalties for violating or circumventing the cap regulations include fines of up to $5 million for each violation, cancellation of contracts and/or loss of draft picks. Violating the salary floor regulations does not result in any fines or competitive penalties; instead, deficiencies are placed into a pool and distributed among all players who were on the regular roster of the offending team during a four-year floor cycle, prorated according to time on the roster in said period.\n question: does each nfl team have the same salary cap?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: The eighth and final season of the fantasy drama television series Game of Thrones was announced by HBO in July 2016. Unlike the first six seasons that each had ten episodes and the seventh that had seven episodes, the eighth season will have only six episodes. Like the previous season, it will largely consist of original content not found currently in George R.R. Martin's A Song of Ice and Fire series and will instead adapt material Martin has revealed to showrunners about the upcoming novels in the series, The Winds of Winter and A Dream of Spring.\n question: is there a season 8 of game of thrones?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: In South Africa, the Firearms Control Act 60 of 2000 regulates the ownership of firearms by civilians. Ownership of a firearm is conditional on a competency test and several other factors, including background checking of the applicant, inspection of an owner's premises, and licensing of the weapon by the police introduced in July 2004. The process is currently undergoing review, as the police are at present, not able to adequately or within reasonable time, process either competency certification, new licences or renewal of existing licences. Minimum waiting period used to exceed 2 years from date of application. The Central Firearms Registry implemented a turnaround strategy that has significantly improved the processing period of new licences. The maximum time allowed to process a licence application is now 90 days.\n question: is it legal to own a gun in south africa?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: This article lists albatrosses that have been scored in important golf tournaments. An albatross, also called a double eagle, is a score of three-under-par on a single hole. This is most commonly achieved with two shots on a par-5, but can be done with a hole-in-one on a par-4 or three shots on a par-6.\n question: has anyone ever got an albatross in golf?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Filmed at Pinewood Studios and the surrounding areas in Buckinghamshire, England, The Watcher in the Woods was one of several live-action films produced by Walt Disney Productions in the 1980s, when the studio was targeting young adult audiences. The film suffered from various production problems and was pulled from theatres after its initial release in 1980. It was re-released in 1981 after being re-edited and a revised ending added.\n question: is watcher in the woods a disney movie?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Ian McKellen was offered the role, but he turned it down, having played the similar character Gandalf in The Lord of the Rings trilogy, as well as feeling it would have been inappropriate to take Harris's role, as Harris had called McKellen a ``dreadful'' actor. Harris's family had expressed an interest in seeing Peter O'Toole being chosen as his replacement.\n question: did the actor who played gandalf play dumbledore?",
+    "targets": "No"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: A king can move one square in any direction (horizontally, vertically, or diagonally) unless the square is already occupied by a friendly piece or the move would place the king in check. As a result, the opposing kings may never occupy adjacent squares (see opposition), but the king can give discovered check by unmasking a bishop, rook, or queen. The king is also involved in the special move of castling.\n question: can a king move without check in chess?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Black Ops III takes place in 2065, 40 years after the events of Black Ops II, in a world facing upheaval from climate change and new technologies. Similar to its predecessors, the story follows a group of black ops soldiers. The game's campaign is designed to support 4-player cooperative gameplay, allowing for bigger, more open level design and less corridor shooting. As the player character is cybernetically enhanced, players have access to various special activities. The game also features a standalone Zombies mode, and a ``Nightmares'' mode which replaces all enemies as zombies.\n question: does cod black ops 3 have a campaign?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Acetone is miscible with water and serves as an important solvent in its own right, typically for cleaning purposes in laboratories. About 6.7 million tonnes were produced worldwide in 2010, mainly for use as a solvent and production of methyl methacrylate and bisphenol A. It is a common building block in organic chemistry. Familiar household uses of acetone are as the active ingredient in nail polish remover, and as paint thinner.\n question: is nail acetone the same as paint acetone?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: The liger can grow to be much larger than its parent species, the lion and tiger. In particular, a liger called 'Nook' is reported to have weighed over 550 kg (1,210 lb).\n question: are tigers the biggest cat in the world?",
+    "targets": "No"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Dr. Meredith Grey's (Ellen Pompeo) love interest Dr. Finn Dandrige (Chris O'Donnell), the vet of Doc--the dog she shares with Shepherd--informs her that Doc has had several seizures due to his bone cancer and that she and Shepherd have to make a decision. Webber interrogates the interns individually about Duquette's LVAD wire, but only learns about their personal problems instead. Dr. Izzie Stevens (Katherine Heigl) finally accepts Duquette's marriage proposal. At Dandridge's office, Grey and Shepherd, joined by Dr. Addison Montgomery-Shepherd (Kate Walsh), decide to put Doc to sleep.\n question: does the dog die in grey's anatomy?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: The Pan-American Highway passes through many diverse climates and ecological types, from dense jungles, to arid deserts, to barren tundra, some of which are passable only during the dry season, and in many regions driving is occasionally hazardous. The Pan-American Highway system is physically mostly complete and extends in de facto terms from Prudhoe Bay, Alaska, in North America to the lower reaches of South America. Several southern highway termini are claimed to exist, including the cities of Puerto Montt and Quell\u00f3n in Chile and Ushuaia in Argentina. West and north of the Darien Gap, it is also known as the Inter-American Highway through Central America and Mexico where it splits into several spurs leading to the Mexico--US border.\n question: is it possible to drive from alaska to chile?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Bernhardt ``Bernie'' Tiede II (/\u02c8ti\u02d0d/; born August 2, 1958) is an American mortician and convicted murderer. Tiede confessed to the shooting of a wealthy 81-year-old widow, Marjorie ``Marge'' Nugent, in Carthage, Texas on November 19, 1996. The murder is the subject of the 2011 film Bernie, directed by Richard Linklater and starring Jack Black as Tiede.\n question: is movie bernie based on a true story?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Birthright citizenship in the United States is acquired by virtue of the circumstances of birth. It contrasts with citizenship acquired in other ways, for example by naturalization. Birthright citizenship may be conferred by jus soli or jus sanguinis. Under United States law, U.S. citizenship is automatically granted to any person born within and subject to the jurisdiction of the United States. This includes the territories of Puerto Rico, the Marianas (Guam and the Northern Mariana Islands), and the U.S. Virgin Islands, and also applies to children born elsewhere in the world to U.S. citizens (with certain exceptions).\n question: are you automatically a us citizen if you are born here?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: A chlorine bomb is a small explosive device which uses the pressure of chemically produced chlorine gas or other chlorine-containing gases such as hydrogen chloride to produce an explosion. It is made with an airtight container part-filled with different types of chlorine tablet and other reagents. The reaction produces an expansive increase in pressure, eventually rupturing the container. Usually, such a device is not made on a large scale, often being manufactured from common house objects.\n question: is there such a thing as a chlorine bomb?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Mandalay Bay is a 43-story luxury resort and casino on the Las Vegas Strip in Paradise, Nevada. It is owned and operated by MGM Resorts International. One of the property's towers operates as the Delano; the Four Seasons Hotel is independently operated within the Mandalay Bay tower, occupying 5 floors (35--39).\n question: is four seasons las vegas part of mandalay bay?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Guardians of the Galaxy Vol. 2 is a 2017 American superhero film based on the Marvel Comics superhero team Guardians of the Galaxy, produced by Marvel Studios and distributed by Walt Disney Studios Motion Pictures. It is the sequel to 2014's Guardians of the Galaxy and the fifteenth film in the Marvel Cinematic Universe (MCU). Written and directed by James Gunn, the film stars an ensemble cast featuring Chris Pratt, Zoe Saldana, Dave Bautista, Vin Diesel, Bradley Cooper, Michael Rooker, Karen Gillan, Pom Klementieff, Elizabeth Debicki, Chris Sullivan, Sean Gunn, Sylvester Stallone, and Kurt Russell. In Guardians of the Galaxy Vol. 2, the Guardians travel throughout the cosmos as they help Peter Quill learn more about his mysterious parentage.\n question: is there a sequel to the guardians of the galaxy?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: The return address is not required on postal mail. However, lack of a return address prevents the postal service from being able to return the item if it proves undeliverable; such as from damage, postage due, or invalid destination. Such mail may otherwise become dead letter mail.\n question: do i have to put my name on the return address?",
+    "targets": "No"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: The most popular kie\u0142basa is also called ``Kie\u0142basa Polska'' (``Polish Sausage'') or ``Kie\u0142basa Starowiejska'' (``Old Countryside Sausage''). This one comes closest to what is generally known in America as ``kie\u0142basa'' (a Polish sausage). Nowadays, many major meat packers across America offer a product called ``kie\u0142basa,'' usually somewhat different from the original.\n question: is polska kielbasa the same thing as polish sausage?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: An extensive White House set, of both the East and West Wings, was built on the Castle Rock Entertainment lot in Culver City. The set's Oval Office was later reused for the films Nixon and Independence Day.\n question: was the american president filmed in the white house?",
+    "targets": "No"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: When President Bush came to the end of his second term in 2009, a VC-25 was used to transport him to Texas. For this purpose the aircraft call sign was Special Air Mission 28000, as the aircraft did not carry the current President of the United States. Similar arrangements were made for former Presidents Ronald Reagan, Bill Clinton, and Barack Obama.\n question: do ex presidents fly on air force one?",
+    "targets": "No"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Incandescent light bulbs use a tungsten filament heated to high temperature to produce visible light and, necessarily, even more infrared radiation. Round bulbs, often tinted red to reduce visible light, provide infrared radiant heat suitable for warming of people or animals, but the power density available is low. The development of quartz halogen linear lamps allowed much higher power density up to 200 watts/inch of lamp (8 w/mm), useful for industrial heating, drying and processing applications. By adjusting the voltage applied to incandescent lamps, the spectrum of the radiated energy can be made to reduce visible light and emphasize infrared energy production. Different wavelengths of infrared radiation are differently absorbed by different materials.\n question: is a lamp a source of infrared radiation?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: The fluid ounce is distinct from the ounce as a unit of weight or mass, although it is sometimes referred to simply as an ``ounce'' where context makes the meaning clear, such as ounces in a bottle.\n question: is an oz and a fl oz the same?",
+    "targets": "No"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Straight Talk is another operator, through a partnership between TracFone and Walmart, offering several different rate plans; a $30 limited plan, $35, $45, and $55 30-day unlimited plans and a $60 unlimited international calling plan. Discounts are available for purchasing multiple months of the unlimited plan. Straight Talk is a Mobile Virtual Network operator (MVNO) offering both CDMA and GSM support. The CDMA network uses Verizon's or Sprint's CDMA 1xRTT wireless networks and the GSM side makes use of either T-Mobile's or AT&T's GSM networks.\n question: can i use a tracfone on straight talk?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Phone hacking, being a form of surveillance, is illegal in many countries unless it is carried out as lawful interception by a government agency. In the News International phone hacking scandal, private investigator Glenn Mulcaire was found to have violated the Regulation of Investigatory Powers Act 2000. He was sentenced to six months in prison in January 2007. Renewed controversy over the phone hacking claims led to the closure of the News of the World in July 2011.\n question: is it illegal to hack into someones phone?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: The Mets--Yankees rivalry refers to the latest incarnation of the Subway Series, which is the interleague rivalry between New York City's Major League Baseball (MLB) teams: the New York Mets and the New York Yankees. The Mets are a member club of MLB's National League (NL) East division, and the Yankees are a member club of MLB's American League (AL) East division.\n question: are the mets and the yankees in the same league?",
+    "targets": "No"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Emotional intelligence (EI), also known as Emotional quotient (EQ) and Emotional Intelligence Quotient (EIQ), is the capability of individuals to recognize their own emotions and those of others, discern between different feelings and label them appropriately, use emotional information to guide thinking and behavior, and manage and/or adjust emotions to adapt to environments or achieve one's goal(s).\n question: is emotional quotient the same as emotional intelligence?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: The tonne (/t\u028cn/ ( listen)) (non-preferred SI derived unit; SI symbol: t), commonly referred to as the metric ton in the United States, is a non-SI metric unit of mass equal to 1,000 kilograms; or one megagram (Mg); it is equivalent to approximately 2,204.6 pounds, 1.102 short tons (US) or 0.984 long tons (imperial). Although not part of the SI per se, the tonne is ``accepted for use with'' SI units and prefixes by the International Committee for Weights and Measures, along with several other units like the bar, litre and day.\n question: is a metric ton the same as a ton?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: A ``false positive'' or ``false alarm'' is when antivirus software identifies a non-malicious file as malware. When this happens, it can cause serious problems. For example, if an antivirus program is configured to immediately delete or quarantine infected files, as is common on Microsoft Windows antivirus applications, a false positive in an essential file can render the Windows operating system or some applications unusable. Recovering from such damage to critical software infrastructure incurs technical support costs and businesses can be forced to close whilst remedial action is undertaken. For example, in May 2007 a faulty virus signature issued by Symantec mistakenly removed essential operating system files, leaving thousands of PCs unable to boot.\n question: antivirus software is considered a form of application software?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: The Atlantic Portuguese man o' war (Physalia physalis), also known as the man-of-war, is a marine hydrozoan of the family Physaliidae found in the Atlantic, Indian and Pacific Oceans. Its long tentacles deliver a painful sting, which is venomous and powerful enough to kill fish or (rarely) humans. Despite its appearance, the Portuguese man o' war is not a true jellyfish but a siphonophore, which is not actually a single multicellular organism (true jellyfish are single organisms), but a colonial organism made up of specialized individual animals (of the same species) called zooids or polyps. These polyps are attached to one another and physiologically integrated, to the extent that they cannot survive independently, creating a symbiotic relationship, requiring each polyp to work together and function like an individual animal.\n question: can you survive a man of war sting?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Joffrey sets aside his earlier betrothal to Sansa Stark in favor of Margaery Tyrell, cementing an alliance between the Lannisters and House Tyrell. At Tyrion and Sansa's wedding, he humiliates his uncle and is outraged when his uncle threatens him after he commands him to consummate their marriage. Tyrion only avoids punishment when his father Tywin assures Joffrey that his uncle was drunk and had no intention of threatening the king. Later after the events of the ``Red Wedding'', Joffrey gleefully plans on serving Sansa her recently deceased brother's head, when Tyrion and Tywin are outraged. Tyrion threatens Joffrey once again, and later Joffrey turns on Tywin, who responds by commanding Joffrey to be sent to his room, much to Joffrey's chagrin. During his wedding feast in the throne room, he presents an extremely offensive play of ``The War of the Five Kings, '' with each of the kings played by dwarves, to humiliate his uncle. He also repeatedly torments Tyrion and Sansa, forcing the former to be his cupbearer. At the conclusion of the dinner, however, Joffrey's wine is poisoned, and he dies in an event known as ``The Purple Wedding,'' in which Tyrion is falsely accused and arrested by Cersei in A Storm of Swords (2000). It is later revealed that Lady Olenna Tyrell and Lord Petyr Baelish were the true perpetrators, with assistance from royal fool Ser Dontos Hollard, who successfully smuggles Tyrion's wife Sansa out of King's Landing before either of them can be caught and tried for Joffrey's murder.\n question: does the prince die in game of thrones?",
+    "targets": "Yes"
+  }
+]

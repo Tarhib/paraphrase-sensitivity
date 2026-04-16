@@ -1,0 +1,602 @@
+[
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "The Lounge was very nice, we were here for March Madness and they had giant projection TVs with the games on. Drinks were about avg price for bars in Vegas, Food was a little pricey but good. Next time I am in Vegas I do plan on stopping by here. Very clean, nice and luxurious",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "if you're going out to vietnamese for the food, go here. if you're going out for the ambiance, go somewhere else. when you walk into tram's, you'll be seated and handed menus and approximately 45 seconds later be asked if you're ready to order yet. the staff is pretty get-in-get-out-get-going style. it is byob though, which is pretty cool too.\\ni ordered the beef pho soup. i really enjoyed it. like i said, if you're going for the food itself, you should definitely check this place out, it's pretty damn good.",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "This place is awesome!  I wouldn't have thought this was owned by the same company that owns the run down, horrible Copp's by where I live on Shopko Road on the east side. \\n\\nThe store is very visually appealing. Love that they have an ice cream station a sushi bar and other cool things like where they will cook whatever meat you buy. \\n\\nI'd gladly spend a little more to shop at Metro Market if they would put one in place of the nasty Copps on the east side.",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "I am no longer a client of aloha animal hospital. I have found them to be over priced, understaffed, and unprofessional. Additionally, based on the unprofessional nature of the current employees, I worry about the safety of my dog in their care. I have changed vets and will never return to aloha.",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "I tried a slice of lemon cake; it tasted very artificial...kind of pinesol-ish. Definitely not homemade. I also tried a few cookies that were OK, nothing to get too excited about.",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "Recently stayed at the Monte Carlo with my sister for Spring Break/Bachelorette. We arrived around 9pm and checked in quickly. Our room was the very last room on the 8th floor. View of parking garage. There was some long black curtains with a stand hanging in front of the door to the room across from us and it looked like they just needed a place to stick it and decided next to our room! Also, there was a tray of beer and old food that looked like it had been sitting there for days. We had to walk around it each time we went to our room. \\n\\nThe room: BLAH. The floor was stained (looked like many people had thrown up on it over the years...) there was candy on the floor from the previous guests. Other than that it seemed clean enough. Nothing special at all, no fridge, no wifi, and all the outlets but one were taken so no charging your phone next to the bed! The safe didn't work, it was open and wouldn't shut. I called the front desk and they sent up security who demanded my ID like a criminal. They said any time they open the safe they have to check ID. I proceeded to tell him the safe was OPEN and nothing was in it so why do I need to show ID? He snapped at me that if I had a problem with their policies to take it up with the front desk. I did and they gave me a $50 credit. They also had to send up 2 more people before the safe got fixed. Also complained about the food sitting outside of our room for over a day and they finally came and picked it up. \\n\\nWent to the pool the next day. It was good enough but I've been to better in Vegas. Also the wave pool was dirty lots of \\\"\"debris\\\"\" in it. Came back to the room and it had only been halfway cleaned. Again called to the front desk and they offered to send someone up but at that point we were trying to get ready for a night out so we declined. On our way out we heard someone else on our floor say their room was only halfway cleaned too. The next day we had a housekeeping supervisor come to our room and tell us she thoroughly cleaned our room. Parts of the room looked spotless and then parts were still not done like the day before. \\n\\nLast day for check out I wanted to just do express checkout, reviewed my bill and the $50 credit was not applied. Had to wait in a very long line to speak with someone to get it applied. Overall I was dissatisfied with our trip and I will not be staying here again. They put us in the farthest room, looked like they were using our hallway as a storage area, and a trash area for room service. Not happy at all.",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "The beauty and splendor of this church will knock you over when you enter.  I've been all over Europe, and this rivals or exceeds every other cathedral I've visited.  Pay your $5.  It's more than worth it.",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "At the end of 2009's \\\"\"SBC Goes to Vegas\\\"\" epic comedy/tragedy, JMC, Cobber, and I spent one last day in Vegas, the start of which JMC led us to this spot overlooking the Venetian Canal. We imbibed carafe after carafe of a delicious sangria. I took note.\\n\\nThis year, at the end of a traditional/annual BFF/coworker trip, Sarah E, Sarah M, KarKar, and I spent an extra day in Vegas, the start of which led us to this same spot for lunch, touting it's sangria. It did not disappoint my hazy recollection.\\n\\nWe were quickly seated by the hostess, the restaurant/\\\"\"patio\\\"\" on the waterfront being sparsely occupied on a Tuesday afternoon. Julio, our server - an elder but spirited gentleman - came over with menus, introduced himself, and immediately prompted us for drinks to start...\\n\\\"\"A pitcher of sangria, please?\\\"\"\\n\\\"\"Excellente. Four glasses?\\n\\\"\"Yes, please. Thank you.\\\"\"\\n\\nWith drinks on their way and requisite chips & salsa on the table, lunch/sustenance was in order. Both Sarahs ordered the Tres Tacos plates while KarKar went with lighter fare, having a bowl of the Corn & Green Chile Soup. I ordered the smoked chicken quesadilla, thinking it would be like... um, one big quesadilla, but they (3) were [pleasantly] more akin to grill flattened/pressed tacos.\\n\\nThe Corn & Green Chile soup was flavorful! A bit of sweet from the corn, heat from the green chile, a hearty fullness of potato, and depth/salt from smoked bacon.\\n\\nThe taco combination platters and the smoked chicken quesadilla plate satisfying and freshly flavored. Each taco was dressed with toppings complimentary to their filling - shredded chicken salpicon, mushrooms with queso blanco/fresco, and [grilled] fish with a pineapple salsa. The three palm-sized smoked chicken quesadillas are heavy with chicken and cheese. Both platters come garnished with a sharp and tangy serano slaw, black beans, and fresh flavorful cilantro rice.\\n\\nBack to what brought us here... the Sangria.\\n\\nNow its hard to tell (especially in Vegas) just how good/effective a sangria can be. It's *meant* to creep, right? (JM, Cobes, and I went 2-3 carafes not realizing the fade!) But I must say, the sangria here is good. Not too tart, not too sweet. Retains the silken feel of red wine and the warm flush of brandy is subtle. It's a slow ride into troubled waters. What a perfect way to ease into the crazy. Gimme more!\\n\\nSafe to say, for casual dining, good people watching, and a creeper of a drink, I'd gladly add Canonita to the yearly tradition.\\n_________________________________________________\\nNo, really. I have a note to myself on my phone from last year...\\n \\\"\"Must do Sangria again!\\\"\"\\nI don't remember writing it.",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "Delicious and cheap! They're super understanding and nice.. I'm new to poke, but they explained each category and gave free samples, even though it was close to closing time. I'm not even Hawaiian, I just have a raw fish addiction.",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "This mall is ok.  It is close to my house, so it is where I shop most of the time. It has some nice stores like Macy's and Dillard's. both those stores need a remodel though, they are starting to show their age. What I really hate it walking on the ground floor. Every little kiosk is trying to get your attention and bothering you while you walk. It feels like Tijuana there. I hate it and it makes me want to leave the mall quickly. \\n\\nThere are some good food court places like chipotle and paradise. You can also eat at Chevys and have a nice margarita. \\n\\nIt is a pretty crowded mall especially on the weekend. \\n\\nOverall this mall is ok, it has what I need but isn't the greatest shopping experience.",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "The only reason this place gets 2 stars instead of 1 is because I didn't have any problems with my car. My problem is with their shady business practices. Basically they offer you a bunch of extras without mentioning that you will be charged for them. I was in a hurry and I was definitely a little naive (since I never rented a car before) and they took full advantage of those facts. When I made the reservation online, my total was $140, but when the bill was printed, the total had ballooned to $343! The extras I was charged for: \\n\\nExtra driver - $11/day per driver, so for 2 extra drivers for 3 days, this came out to an extra $66. \\n\\n\\\"\"Basic\\\"\" insurance - $93, which I didn't need because I was already covered through my credit card that I made the reservation with. When I was at the counter, the girl cleverly asked \\\"\"which\\\"\" insurance I wanted, as opposed to \\\"\"if\\\"\" I wanted insurance. \\n\\nGas - They offered me a discounted tank of gas at $55. I only used a quarter of a tank, but I still had to pay for a full tank. \\n\\nWhen the bill was printed, the girl at the counter didn't bother to go over the different charges. She knew I was in a hurry, and was trying to get me to sign and out the door as fast as possible. When I got a chance to review the bill later, I realized I was getting ripped off so I went back and had them remove the items I didn't need. At the very least they didn't argue with me and refunded me the money. But if they had just been honest with me they could have saved us both some time. \\n\\nBottom line: Don't get talked into any extras, and make sure to review your bill before you sign and leave with the car.",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "I can't believe how incredibly inappropriate the owner of this business is. All I wanted was his services...I have a lot of things that need to be done around the house. He was very rude over the phone and I can't figure out for the life of me why. Anyways, I can't speak on behalf of his work, but I will tell you his customer service skills are subpar (and that's being kind). \\nCalled him about patching some woodpecker holes. He said he doesn't service my area because I'm in the boonies. I mean, he made a big deal about how far away I was!! LOL I live in Norterra....it's newer but I wouldn't call it the boonies.....I guess I'll be repairing them myself. I guess a tip would be to know he doesn't service north phoenix.... Or the Norterra area..",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "Build, destroy, grow or clean hardware store.\\n\\nLocated on Cheyenne and Rampart in the strip mall near Albertsons, CVS, Little Caesars and Einstein Bagels it's pretty hard to miss.\\n\\nI've been coming to Ace Hardware for odds and ends since it opened a few years back. The building before was a furniture joint that seemed to be always empty. When Ace opened I was sure this location would be a hit with sun city and Desert Shores community close by.\\n\\nDue to the distance from my house, Ace provides products that I might need on the fly like screws, Chlorine etc, but I cannot recommend Ace Hardware for anything else. The prices are a lot higher than places like Lowes or Home Depot. The selection of products are also extremely limited with most of the time either being out of stock or odd measurements.\\n\\nThe service isn't crash hot either. When they first opened the service was great, but in the past 12 months they have a big change over in staff and it seems like it's all gone a bit down hill. A good example was they had a line of customers, maybe 4 deep and only had one register opened, with 4 other staff members standing around the main desk talking about their weekends.\\n\\nOverall\\nService: 2-5\\nProduct Selection: 2-5\\nPricing: 3-5\\nComing back: If I have too",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "UPDATE! Wow.... Today I received an email from Sabrina Ferry (Mikes wife) in it she states \\\"\"although the IP address of the electric contract shows that your sales person assisted you with the completion of the contract\\\"\" ,\\\"\" It does not change the fact that you have a contract\\\"\". (assistance= forging my signature) Really? She goes on to state that If I do not make arrangements to pay them for the remainder of a year that they are going to send me to collections and pursue me legally. SO In the same email she admits that their organization forged my signature on a legally binding contact for their own profit, and then threatens to send me to collections,  and sue me? HMMMMMM........ I for one am astonished. I was at a Mike Ferry event where he was saying that all his neigh sayers are hiding behind anonymity on the internet. I am doing no such thing and would be happy to forward the email chain so you can judge for yourself.",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "We've been in a few times, service is usually subpar at best.\\n\\nStock is iffy, your best bet is to stay out front and check the sales. If nothing good then head out.",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "A friend and I went to Nazy today. I was waaayyyy over due for some much needed brow maintenance and had heard about threading and was very interested in checking it out. The salon IS very beautiful and Nazy was very welcoming, professional, and fun. I have had my brows tweezed and waxed before, but I am supremely happy with the job that Nazy did. I very much recommend this salon/service and will definitely be back.",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "Perhaps 2.5 stars.  I went here twice, and I was satisfied with the chicken fajita burrito.  It's pretty much a chicken fajita already but in a burrito for you.  Grilled chicken, lightly cooked peppers, etc.  Little bland for my tastes but this meal was decent enough.  Besides, not a lot that could go wrong there.  The green chile burrito is reminiscent of your school lunch burrito.  So if you want to know what your high school bully's victory tasted like after he stole your lunch money, rest assured that you had the last laugh.\\n\\nAnd the chips....banging.  They do do chips very well here.",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "Insieme ad alcuni amici di Scottsdale, ho avuto modo di mangiare in questo ristorante. La particolarit\\u00e0 di questa catena \\u00e8 il semaforo: ogni coperto ha a disposizione un disco verde su un lato e rosso dall'altro. Mettetelo sul verde ed i camerieri che girano per il ristorante si fermano da voi con uno spiedo pieno di carne. Ogni cameriere ha un diverso tipo di carne e di taglio (pollo, manzo, maiale). Ricordate di mettere sul rosso mentre mangiate, altrimenti i camerieri continueranno a portarvi altra carne!!! Se avete modo di fermarvi al bar interno, prendete una caipirinha. Qui la fanno davvero buonissima!",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "Visited this location on 2/27 with a friend for Lobsterfest. I ordered the Lobster in Paradise.. The lobster was NOT fresh, it was tough and very chewy. I was really bummed out by this because I was really looking forward to trying this dish and I don't normally have any complaints about Red Lobster. The service was excellent, our waiter was very friendly and attentive.",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "I've tried this place once, and did not have a good experience.\\n\\nBRGR bills itself as, \\\"\"Pittsburgh's first gourmet burger bar\\\"\".  Well, first of all, you might argue that Tessaro's, BRGR's competition located in an adjacent neighborhood, is Pittsburgh first \\\"\"gourmet\\\"\" (I hate that term, so overused) burger joint - predating BRGR by a couple of decades.  Secondly, for a restaurant that bills itself as a \\\"\"first\\\"\", you might wonder why they chose a non-novel name - the very same abbreviation is used as the name of several \\\"\"high-end\\\"\" burger restaurants in NYC, Kansas, and Texas.  \\n\\nSo let's talk about the \\\"\"gourmet\\\"\" burgers served at BRGR.  I don't really understand why they describe their burgers as \\\"\"gourmet\\\"\", as nothing is noteworthy about the meat used to make their burgers.  In every other \\\"\"gourmet\\\"\" burger restaurant that I've been to in other cities, I noticed that the restaurant had gone to great lengths to describe the locally-raised, grass-fed beef that went into their freshly-ground burgers.  BRGR never mentions the source, feed, or freshness of its burger meat.  \\n\\nUpon tasting the burger, you quickly understand why - the burger is made from everyday commercially-raised meat.  It doesn't taste like anything particularly special.  It's a reasonably good burger - just nothing special.  It isn't anywhere near as good as Tessaro's - which is about the same price (for the burger alone, more to continue).\\n\\nMy girlfriend and I ordered both ordinary potato fries and sweet potato fries with our burgers.  The sweet potato fries were inedible - limp, wet, and oil-laden.  A single fry, lifted by two fingertips at its end, would double back on itself under its own weight.  We told the server that they were inedible and sent them back uneaten.  The potato fries were edible, just not very good - they were soft, undercooked (a soft yellow, without any crust that you expect in a good fry) and disappointing.  A \\\"\"gourmet\\\"\" burger joint ought to be able to serve a proper french fry: par-fried first at a lower temperature to first cook the interior creating big pillowy granules of fluffy starch, then flash-fried to order at a high temperature, properly caramelizing the exterior leaving the fry with a delicious tasty crust.  This isn't hard folks - I can do it in my own kitchen - why can't a self-professed \\\"\"gourmet\\\"\" restaurant do it in a professional kitchen?\\n\\nThe service during our visit was awful.  I was unfamiliar with a beer on the draft list and asked what type of beer it was.  Our server said, \\\"\"I don't know\\\"\" and stared at me.  I asked her to find out.  When she returned, I was told, \\\"\"It's a kind of a dark-type of a beer\\\"\".  Yikes.  Our server then proceeded to bring the wrong beer - and told us, \\\"\"I'm sorry, I was talking to my friends and forgot which beer you ordered\\\"\".  Yikes.  She also didn't deduct the inedible sweet potato fries from the order, until we reminded her.  All in all, she was a human conveyor belt - without knowledge, charm, or any detectable interest in her work.  It was way below par.\\n\\nThe atmosphere isn't to my taste - it has the look and feel of a high-end sports bar, with plasma TVs blaring sports entertainment from virtually every wall/corner.  There are a few plush-looking leather couches, likely remnants from the space's past life as a high-end cocktail bar, but I think you're paying for them.\\n\\nMeaning, the prices are too high.  The burgers themselves seem reasonable ($6-$13, average over $8.50) - until you see that they do not come with any sides, which cost extra ($4 for fries, $5 for onion rings).  Draft beer is expensive - over half of the draft selections were in the $6.5 to $8.5 range for a pint of beer!  Dinner for two (two burgers, two sides, four beers) was over $57 - before a $4 fry was removed from the tab.  \\n\\nAll in all BRGR simply isn't worth the price.  If you want a far better burger, for a far better value, you're far better off going two miles away to Tessaro's.",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "This is a great local, neighborhood greek spot.  I recommend taking it to go, you won't be dissapointed.  \\n\\nThis is a family owned business and the food is equally as good every time.\\n\\nI recommend the gyro plates, hummus or vegetarian plate.  The chicken gyro plate is my favorite and all their food is very flavorable.  So far, this is the only local spot I would recommend in the NW area.  It puts other greek gyro places to shame!",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "Just moved to Goodyear and wanted my prescription switched to this Walgreens. The lady told me that all the Walgreens are connected so there's no need. Came back a few days later to refill and the guy this time couldn't find anything under my name. The guy was new and was sweet and was able to help me out, but the girl before him was clearly stupid or something. Another thing quit asking customers \\\"\"can I help you\\\"\" like once is enough but 7 times within 15 min are you serious right now! Leave me alone. I had to go to another Walgreens because I'm afraid to go here. I'm just looking around.... Goodness!",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "For the countless hours ive spent in club lied, i couldn't give it less and justify having been in there so much. In my opinion, its probably the nicest building on campus, and one of the few that I actually like. \\n\\nThey have a  ton of resources in there, the grad lounge, textbook reserve, study rooms, A/V you check out, just tons of stuff. You can usually find a computer somewhere in the library somewhere, or even check out a laptop for the day. They have every type of study environment from absolute silent study areas to group study rooms w/ flat screen tvs. Its probably the best library in town. They also have a coffee bean downstairs which makes its really convenient.\\n\\nYeah the place looks awesome, but the only catch is that there is pretty much noooo way ur gonna find ur book. I mean the computer will tell you that its on the shelf, but every time I have checked or asked someone to look, the book has always been 'missing'",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "I frequent Chipotles A LOT, but this one has really pissed me off. We asked for an order of carnitas soft tacos and crispy steak tacos. The woman behind the counter was confused by the \\\"\"soft tacos portion\\\"\" and then when she understood asked if we wanted corn or flour. We said flour. So we got ended up with one order of carnitas soft tacos with flour, and an order of steak soft tacos with corn. Wait, what?! Not what we asked for. It took three corrections and by the time I got my food home I realized, it actually needed four corrections. She left out the lettuce. Pretty sure we asked for it three times. Won't be back to this one unless I really need to... Hate ordering from a counter and making demands like a drill sergeant. Makes me feel bitchy.",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "I had a coupon here for buy one get one free. It's a small location and was next door to a starbucks. I ordered a strawberry surf rider and I forgot the other drink, but both were still good. Also, ordered a couple of wheat grass shots and it wasn't so bad. Service was great, They were all very polite and friendly.",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "I was sending out some souvenirs while on vacation here in Vegas. I stopped by here because it was the only post office that was close by when I opened up my trusty yelp app.\\n\\nParking lot is very big which I love. No issues finding parking. The lines went by fairly fast. They also have a outside truck when I went that you were able to send stuff out instead of waiting in the line inside the building.\\n\\nThe outside line seems like a great idea on days like in march where its not 120+ degree weather. In the summer or when its blazing hot, probably not a good idea.\\n\\nOver all, I like this post office and will be happy to send more stuff out when Im in town and in the area.",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "We've used this company about 5-6 times, and the first time was a major irrigation system job and they did a great job (see my glowing 5-star review dated 5/17/12). I guess Dave only is interested in big jobs, since he has failed miserably on all subsequent appointments to do common maintenance (trimming, cleanup, etc). If he shows up at all, he's ALWAYS late. And the last couple of times he has been a no-show. He comes up with very creative excuses (I dropped my cellphone and it broke... My cellphone battery went dead... We aren't scheduled for houses in your area until NEXT week...I forgot my cellphone yesterday when we were supposed to do your yard... I texted you (on my landline?!)... He doesn't return calls or texts, but just sits in his truck talking on his cellphone or playing games on it while his excellent crew works their butts off. If his crew spoke English they'd dump him, since Dave is totally incompetent! AVOID THIS COMPANY, THEY ARE BAD NEWS!!!",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "If I could give this place 0 stars I would! We came here thinking it would be a great car wash in a good location and left highly disappointed. When we pulled up and asked them about a wash that they would recommend it turned into a sales pitch coming from five different angles. Each guy has a better deal to offer for some reason and they all work for the same company. The time to wash the car was fast but when they asked if it looked okay and we were under a tarp it did. But as soon as we pulled away all we saw on the hood of our black car was green lint from the rags they were using. We drove straight back but the manager was nowhere to be found and the only people outside wiping the cars down didn't speak English. When we got home and took a closer look in the sun I was able to wipe the Green lint off but noticed a sticky residue on the hood of our car. It was as if it was under a sap tree. Good thing we only paid $15 but it was $15 poorly spent. I'd rather go through a drive-through carwash at a gas station than ever go back to this place again.",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "Phoenix needs more places like this. Menu painted on the wall, eat outside next to a garage, only about 8-10 things on the menu and hands down the best tacos this side of Sonora. When I was taken here by a friend I almost gagged thinking about a manta ray taco. I have to tell you it is the most incredible taste profile you will have in a taco. The place isn't anything to write home about but who cares! I'm there for the tacos and viches. Treat yourself and go.",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "We have been here several times with family and for the romantic dinner for two and found both experiences outstanding.  In Scottsdale we often forego inflated pricing for a sub par dining experience not so here.  While you will certainly pay top prices you will also get what you pay for.  Delicious steaks, sea food and interesting appetizers.  Did I say delicious I meant it!  Without doubt one of the best ribeye steak dinners in the valley cooked to perfection, tender and full of flavor and you can choose from 3 or 4 different topping schemes depending on your mood.  Fantastic decor great service need I say more.  If your in Cave Creek looking for a great meal search no further than Cartwrights.",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "I came here for lunch with my fiance. \\nWe left a bit disappointed. I ordered the greek salad with grilled chicken and my fiance had the Ruben. \\nThe salad was good but it was just your average salad noting special, greek salads are suppose to have olives, theres did not have any, the chicken was premade.  My biggest gripe with this place is the price 12 dollars for a salad is fine but it was very small for the price. \\nAfter tip we had spent over 30 dollars for lunch for a sandwich and a salad w/ a root beer and a diet coke \\nover priced for OK food",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "This is one seriously boring show.  I do not know what show the other people that give this a great review are watching.  I fought the entire time to stay awake.  Even my GF couldn't take it anymore and we left before the show was over.\\n\\nIf you are expecting some daredevil acrobatics and daredevil human tricks, you won't get it here.  At least not until the very end when they do the human hamster wheel.  But, by that time, even the human hamster wheel can't save you from total boredom.\\n\\nThere is simply too much  modern dancing, storytelling, and nothing to keep you entertained.  The moving stage is amazing, but that does not make for a good show.  The storyline is impossible to follow.  If you don't believe me, go to wikipedia, read the storyline and then imagine if you could possibly get that from watching a show where nobody is talking.  WTF?\\n\\nThis show sucked.  Simple as that.",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "I've stayed here on more than a few occasions, alone, with friends, with the wife, on business and for the occasional bachelor party! This place is just fun. The roulette dealers are nice, even when taking your money and the waitresses are pretty good about coming in with your drinks if your playing at the tables.\\n\\nAmong my group of friends, this is the place to host a Bachelor party. They totally leave you alone as far as noise and the aroma of herbal joy emitted from the room. \\n\\nThere's a liquor store across the street, so buy beer there and take it to your room. Bring it in early, past 6pm they'll not let you bring it to your room. \\n\\nThe Suites are large enough to hold about 30+ folks and 6 strippers and have ample room to still play cards, hangout at the bar as you listen to Bay Area beats....oh the memories. I haven't partied in any other room other than the Celebrity Suite so I can't vouch for those, but the Suite we party in costs $1,200 for 2 days, you can talk them into letting you stay just for Saturday night at $800 but it takes some work.\\n\\nNobu is downstairs too, that place was pretty tasty. I had hamachi sashimi w/ jalapenos and a miso/soy sauce and a kobe beef dinner. I'm not sure how much it was cause my wife paid for the bill from our home in Cali. That was one of the best birthdays ever. Checked into the Hotel, they said there will be a slight delay, I didn't mind. I go into the room and there's a card written by her telling me dinner is already arranged and taken care of, a few bottles of Fuji water to help with the hangover and a chocolate cake with a candle in it to celebrate my birthday day. Much love to that woman I married. \\n\\nOh and for my bachelor party she had a Full sized bottle of Johnny Blue sent to the room...damn gotta love that woman..again! LOL\\n\\nMaybe I should write a review on her....LOL",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "A dude rating an OBGYN? Weird, right? Not really. Dr Bullaro delivered our daughter and will be delivering our second child in December. She is fantastic. My wife and I recommend her every chance we get.",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "Profoundly unprofessional, with nearly incomprehensible financial statements and poor follow-through. Petty and rude when faced with disagreement. I regret having given them my business and I regret having subjected my tenants to them.",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "I have stayed here many times and grown to really like the atmosphere. Older hotel but the appearance and atmosphere takes you back to the old movies. Lots of gold and crystal. Rooms are older as well but clean and comfortable. Best place to stay in Midtown in my opinion. No to close to the craziness, but not too far away either.",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "I don't eat seafood. I have no business reviewing this place, right? Well, my boyfriend had a craving for sushi while we were passing through on a cross country road trip. So we stopped in Phoenix for the evening and this spot came with highest recommendations. Panko encrusted salmon for him and veggie rolls for me. I barely saw the plate set down before the salmon was devoured. The veggie roll however...man, did they put some spin on a pretty basic dish. I'm never wowed by sushi restaurants simply because I never order anything wow-able. They sure proved me wrong. Totally filling, deliciously flavorful and made exactly to my particular orders (not too big, rice paper, no seaweed, etc. etc.). We had the pesto tomato mozzarella salad and chicken satay (both specials) as well and while they were devoured pretty quickly they just don't stick out in my mind like those veggie rolls. A pretty innocuous dish that most would likely never seek out but if you have a finicky friend on the fence about joining you for a night at Sushi Roku, they cannot go wrong with this order.",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "This place sucks. \\n\\nOver priced. Sub par quality food. But the subs have cute pot related names and there's posters on the wall, so let's deal with it.",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "Virtually nothing vegetarian or vegan on the menu. Disappointing. We left. Lots of great options near by. Went to Thai Tiger down the street. Definitely not as swanky but yum and they have great options for veggies. Most places, particularly hip ones, have started to take pride in having great tasting and creative options without meat. Too bad this one doesn't.",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "Fun restaurant with great horror props!  Went for a couple of drinks and a appetizer.  Casket of chips is a tasty appetizer.  We had the swamp water, and the berry scary for drinks.  Both were tasty.  Next time we will try the rest of the menu.  Very great concept.  I hope the restaurant continues to shine!",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "Good selection, very friendly and helpful staff and totally reasonable prices. Found great stuff here. Thumbs up!",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "There are so many reasons to avoid this place, but I'll be short.\\n\\nGo to Nellos, it will save you the hassle.\\n\\n1. Poor service - the first time to contact was around 10 to 15 minutes. There were no apologies. The server noticed us after we started making forts out of menus.\\n2.  Two servers noticed us, but went on their merry way.\\n3. Inaccurate beer list - I get excited about beer. They didn't have 3 beers on their menu. The server didn't know what they had in stock.\\n4. Overpriced beer - $9 for beer you can get for $6 at Bevmo.\\n5. Flies - holy Pete Sampras, a crap load of flies. We had to eat fast just so the flies wouldn't get our food.\\n\\nWe went to Dairy Queen across the street to make up for the horribleness.",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "So here I am, at the soft opening of this new restaurant in town called District One. I'm here with 6 friends, so I didn't actually order ALL this food. \\n\\nDecor: Love this Asian fusion restaurant. The decor is so cute. Especialy love the wallpaper and the \\\"\"let's nhau\\\"\" quote (vietnamese for let's party/drink) in the corner of the room. There's also a huge bar that greets you and FOURTEEN flat screen tv's all over the place. It's totally set up for some good eating, drinking, and sport gatherings.\\n\\nThe CAFE SUA DA (Vietnamese iced coffee) was perfect. I am a coffee lover, and I'm extra critical. But they nailed the coffee here. Strong and sweet.\\n\\nAppetizers: the GARLIC AND SERRANO PEPPER WINGS are good. Comes out hot, crispy, and moist on the inside. The serrano pepper definitely gives it a kick. And the side of pickled radish adds a nice touch too. The SHAKEN BEEF SALAD comes out on a huge bed of lettuce and tomatoes. The beef is sweet, salty, and savory at the same time. The beef could be more tender, but flavor wise, it was exellent. We also asked for a side of lemon, salt and pepper to dip the meat which really enhanced everything.\\n\\nEntree: the STEAK AND EGG is where some of the asian fusion comes out. It's not the traditional t-bone steak you might expect. It's actually more like the shaken beef appetizer.  But the flavor is more sweet. This beef actually is more tender though. And the fried egg, which was over easy, was actually over easy!! *clap clap. The SLOW BRAISED PORK BELLY IN YOUNG COCONUT JUICE was a little on the smaller side for an entree. Also, the flavor was not as intense as I would have anticipated. It needed more bang, more salt. The OX TAIL PHO came with two big pieces of tender ox tail. It was so tasty and actually fell off the bone. Curiously, the pho tasted like Pho So 1. Which is also a restaurant in chinatown that does very well for itself.\\n\\nOverall, this place has the potential to be great. I can imagine coming here to watch the game and grabbing a few drinks after work. The staff is young and friendly. And occasionally, the chef comes out to see how everyone is doing. That's so cool. It definitely feels like a family friendly environment. The waiters and waitresses come around and they always ask if everything is okay, and ready for refills. \\n\\nDecor/Ambience: *****\\nFood: ****1/2 \\nService: *****\\nDrinks/Bar: TBD\\nOverall: *****",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "The saving grace of Fox is that they have lower rates than anyone else.  That's what got me here.\\n\\nEverything else is weak.  As other reviews mention, you have to take a shuttle to a shuttle, which sucks.  The line doesn't move quickly, the business looks trashy (come on, it's in a series of trailers) and it's not worth it.\\n\\nI \\\"\"upgraded\\\"\" to a Chrysler 300, which performs like shit.  It was reasonably comfortable, which I liked, but acceleration was awful and the tires squealed at every turn regardless of speed.\\n\\nFor the standard car I reserved, Budget was only a few dollars more and is in the main rental car center.  Save some time, it's worth the little bit of extra money.",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "This would have been a four or five star review had it not been for one mistake on the part of management. We ordered wine and one bottle was bad. Instead of apologizing and asking for another order. The waiter and manager acted as if we had to drink the spoiled bottle and be grateful for it.",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "I ordered the Kahuna Burger and fries. Visually it looked tasty. I soon discovered differently. The quality of hamburger they use is terrible. There a lot of grizzle and fat throughout which made it chewy.  The fries are mixed with regular and sweet potato fries. The first few I ate were ok but did not last. I will not eat there again. Jack-In-The-Box is better and their food is subpar.",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "Umm this place is awesome. I got a bike basket for 25 cents. 25 cents! Too often these days I run into \\\"\"thrift\\\"\" stores that miss the thrifty part, but not this one! It's fun to shop and you may end up finding a truly good deal!",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "First, it took about 5 minutes of waiting before we were even noticed. Then the host told us just to sit wherever (why have a podium and a host if tou have open seating?) Our host said it would be another 15 minutes because they stoke the fire at 4, but when we sat down our waiter said it would be 45 minutes. We waited and when we got our pizza it was extremely soggy, we couldnt even hold it without one hand on the bottom. Our waiter only showed up once to half fill my water. Overall not a good experience. Go to a different grimaldi's",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "After trying a vegan chocolate cake from Whole Foods and thinking it was absolutely disgusting, I wasn't sure I'd buy into the vegan deal again.  Alas, my very good friend love love loves this place, so I thought I'd try it with her.  \\n\\nI had the special that day which was billed as vegan, but I added cheddar cheese - fried green tomato sandwich with spicy aioli, with potatoes.  Woah.  So very very good.  I didn't think that vegan bread could be that good, but it was crusty, a little flakey, but soft on the inside... perfect really.  And... I got potatoes to make sure I was full, and they were pretty good, but I'd recommend the kale chips.  You can get potatoes anywhere.\\n\\nThe wait staff was wonderful - we were there at 3, with zero other customers.  The ladies were chatting and hanging out near the bar, but they were very attentive to us - I thought our server read my mind when she appeared with water just as I was thinking that I'd like more.  She was also gracious with my skepticism... not much more I could ask for. \\n\\nGive it a try!",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "Visiting Vegas from Bay Area. Giants playoffs! Where we gonna watch them? Walked into El Segundo Sol and they treated us so good. I had to leave for 20 minutes (the rest of the party stayed) and they insisted they would make  my Chile Rellano over when I returned! Great customer service and the food- tacos,huitlacoche quesadillas (wow), salsas, incredible tamale, even the mexican pizza was great.\\nso, the next day, we return to watch the Giants Playoffs. Well, 6 Hours, 18 innings later- the staff, the manager, the food--all still fresh, friendly, awesome! and Jalapeno cilantro margarita!\\nWhenever we return to Vegas, we will be eating there!\\nThank you , El Segundo for making these Giants Fans Happy!!",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "Very basic breakfast, service at this place is horrible,,,do not sit outside, been there twice and same horrible service both times, coffee empty, bussers walking by not helping out.  I had to go to the host to get some attention to the table.  You can certainly do better than this place for breakfast.",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "My family went to this restaurant today based on the 5 star rave reviews.  We were disappointed.  It is not even close to the quality and flavor of Crazy Pita!!  We waited a long time for the food and the prices were a little high.  My kids usually LOVE pita bread and they said it was flat and not soft.  Rice was bland and so was tsatziki sauce.  We won't be returning.",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "What a little gem of a find this bakery is! I was in the parking lot headed to Subway when I noticed it. I thought I would stop in and see what they had for bread. I was surprised at the appetizing variety of goodies they had!\\nI got a \\\"\"Apple Danish\\\"\" and a \\\"\"Bear Claw\\\"\" to enjoy for dessert :)\\nThey were so tasty! I wish I noticed this place before but now I can at least stop in and get a danish after eating my healthy Subway right?! *wink wink*\\n\\nThe store was clean and the staff was very friendly and helpful.",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "My cupcake tasting has now gone into another state. \\nI was sooo excited to go check out this place and when I pulled into the shopping center I could SMELL the cake batter outside - YAY ! \\nI went in and saw all these little round displays with different flavors. The selection was probably about ten. I widdled down my choices to four- orange creamsicle, lemon, chocolate w/buttercream, and kir royale. \\nAll very pretty but my favorite was the orange creamsicle. It tasted just like the ice cream bar and was the prettiest w/the swirl frosting. \\nThe Kir Royale was odd. \\nChocolate was boring and tasted chemically and dry\\nlemon was ok. \\n\\nAhh... Sprinkles how I miss thee.",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "If your goal is to eat stuff, but avoid a place that serves meat, then this is your spot.  However, if you seek decent food that holds up to comparison with actual restaurants rather than your high school cafeteria, then you may be disappointed.  This is truly mediocre, yet totally veg, fare.",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "We came on a Friday night. Happy Hour! wooo!\\n\\n- $6 redbull vodkas! FO SHO!\\n- Great place to hang out, pre-game! \\n- Friendly and fast service. \\n- Different Happy hour drinks each day.",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "I've given this place 3 more tries (only because friends wanted it) and it still sucks as much as it did at opening. It's interesting to note how many of the 5 star reviews mention that they've never had anything like it - meaning they have no idea what the consistency is SUPPOSED to be like. FYI this is an example of what it should look like - not the powdery and not at all creamy crap they serve here. [Link] - late hours, cute bear, lots of toppings. Negatives - their product just isn't very good.",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "About 2 years ago, Target opened this store on Lake Mead Pkwy, in an up-and-coming shopping center housing a wide variety of businesses (Staples, Petsmart, Hallmark Store, the now-defunct Sportsman's Warehouse, etc.) This store is not only a huge convenience, it is definitely one of the best Targets I have been in.\\n\\nThe store is easily laid out and always clean. Their selection of merchandise easily dwarfs that of the aging K-Mart on Boulder and Racetrack. Their prices on items are solid as well.\\n\\nIn addition to a good selection of merchandise and a fine store layout, there are some dining options as well. A Pizza Hut Express is up front, and a Starbucks Coffee right next to it. Little things like this really do impact my experience.\\n\\nAs a new shopping center, I have no problem coming here in later hours. It's a very nice area, given its proximity to Downtown Henderson. I honestly wouldn't be uncomfortable coming here at night, they way I would be at the Wal-Mart down the road. \\n\\nThis store will pretty much take care of all your department store needs - electronics, clothing, supplies, toys, you name it - it's all here. As far as the \\\"\"traditional\\\"\" department store chains go, this Target is now my preferred store. If you're a resident in the older part of Henderson, it will quickly become yours too.",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "Strange space.  Small  menu.  The burger was good but the \\\"\"bread dumplings\\\"\", I think they were called left a whole lot to be desired.  The space is so cramped I can't believe the waistaff put up with it.",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "This place has amazing late night sushi the service is awesome and they always make me feel welcome even when its really late and I'm tired and I just got off of work I will always come here for late night sushi",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "Very good restaurant in the Bellagio.  The food was quite tasty and the decor was simple, but nice.  The service was somewhat disappointing as we had to ask our server for the pre-theater menu that they promote outside and on the website.  The other servers were promoting this menu, but not ours - I guess because it was cheaper than the other prix fixe menu being offered.",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "My Husband and I recently had the pleasure of staying at the Downtown Grand Hotel and Casino. My 1st time to stay downtown in 35 years of going to Las Vegas. What a great experience. The rooms were lovely and very up to date. Even\\\"\" FREE\\\"\" Wi-Fi . Lots of restaurant choices in the hotel or very close by. Friendly staff always with a hello and a smile. It was nice to have other venues so close that are actually in walking distance.\\n We also visited the new \\\"\"Container Park\\\"\" right down the street on Freemont. The park is made up of shipping containers and other recycled materials. Shops, restaurants, bars, entertainment and a great area for the kids to hang out and play.\\n I loved the fact that we could walk so many places because everything is so close. We are looking forward to our next visit to the downtown area and definitely will be staying at the Downtown Grand. Thanks for welcoming us so warmly. See you soon!\\nGary A.",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "Oh my goodness. Yummy! We got the vegetable soup (French onion style with baked cheese on the top) as our starter. It was good. For our main we got two crepes: The asparagus with bechamel sauce. Unreal, seriously. The other one was apple, brie and maple syrup. Again, we couldn't get enough. They were delicious! The service was good too. They layout of the restaurant is interesting and the sunlight floods in. Overall, it was a great experience!",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "The ambience was great, the service was excellent  and the fish was quite good.  I'd go back.",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "For the past 2 years when I'm in Vegas and crave buffet I would go to Wicked Spoon.  The overall setting and variety of food has always drawn me back.  This time around I was told that if I liked Wicked Spoon I would love Bacchanal Buffet.  I was definitely told right!\\n\\nThe spread and quality of food was awesome!  I usually go straight for the seafood at buffets but this place had a nice little BBQ station that I just couldn't pass up.  They had everything from smoked ribs, sausage and brisket to lamb, chicken and prime rib.  I'm not a big meat eater but I do like lamb.  The lamb chops were probably the best I've ever had.  The shrimp were more like prawns.  The crab legs were ok, not king crab like I was expecting.  They kept the cold crab legs in the seafood section and the hot crab legs in the Italian section.  The dessert stand had lots of options, my favorite was the Mochi!\\n\\nI usually choose just 1 buffet to go to when I'm in Vegas.  This will now be my new favorite buffet spot when visiting Vegas!",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "I give it 2 stars and Ill tell you why. I would give it 4stars for the interior. I like what they have going on, but it does make you expect something different. \\nThey also have a great menu selection at really good prices. \\n\\nI ordered a salad that had a viagrette I really liked, other than that the salad was pretty blah. I could have made that at my house.\\n\\nThe chicken parmagana taste like a frozen entree from costco. The ravioli has a horrible flavor, they bring you bread and olive oil, which is fine but the olive oil is soo cheap and gross. Super bitter.\\n\\nThe portions a huge but who cares if the food isnt good. Its like a frozen food festival in there. \\n\\nA waste of a cool building and a great menu. Just poorly executed food.",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "I agree with some of the gripes written by other yelpers. We went to see Bob Saget last night and it was our first time visiting Stand Up Live. \\nThe website mentions that parking is free for the first three hours with validation, and $2/hr after that....but doesn't really elaborate where. We had to make a second loop around the block to find the \\\"\"hidden\\\"\" parking garage entrance on 1st Ave. Problem is this is VERY LIMITED PARKING. We made three loops inside looking for spaces. Tip: bring your small car!! Spaces are tiny!\\nOnce inside my husband and I were seated in the middle row shoulder to shoulder with other couples, which wasn't so bad as we were next to nice people, but it makes it difficult to get out. Our server was back and forth to the table often, but we did have one drink error which she promptly fixed, and our food went to another table by mistake. So we waited an hour to eat.\\nThe comedy was good, acoustics, bathrooms, all good so no complaints there. Good opening act for Bob Saget. \\nOur bill was $54 for one veggie burger, two san tan ales, and two vodka rocks. Oh, and if you order vodka on the rocks your bill will say $8 for the vodka, and $2 for the rocks. NO KIDDING. We even asked our server about it. They in fact CHARGED US EXTRA FOR THE ICE IN MY DRINK. \\nNo customer finds these unnecessary and frivolous charges fair. It left me with a very negative feeling at the end of the evening.",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "If you have never been charged for cleaning and minor repairs before another tenant moves in to your recently vacated apartment, then this is NOT the complex for you. The Heritage charged me for the following: removing a few plastic bags from the apartment, ($25), touch up paint on the walls when I had never damaged them ($32.99), carpet cleaning ($20), tile repair (I hadn't damaged them at all, $24.50). \\n\\nThe fact is, any apartment complex I have ever lived in cleans up and makes minor repairs before a new tenant moves in. That is just part of maintaining an apartment complex. I have never, ever, heard of charging former tenants for the minor clean up job necessary before new tenants move in. I in now way left the apartment a mess, and I was respectful of the space the entire (albeit short) time I lived there.\\n\\nI am very disappointed that I was charged over $80 for such things, and I am currently disputing the charges. \\n\\nOther reasons I would not recommend living here: the complex has some \\\"\"interesting\\\"\" characters walking around, and it smells like a fish packing plant at night on a fairly regular basis.\\n\\nIf I could give this place no stars at all, I would.",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "I've been going here since I was little on family trips to Vegas. So I know how much it has changed. \\n\\nThis use to be the spot where we'd invite family and friends to eat whenever we're all in town at the same time. \\n\\nThe food here is no longer good. I think due to the 24/7 hours, they've changed the way they make their food and it's no good. \\n\\nThe pho isn't good at all. The soup doesn't have the beef flavor in it at all, it just doesn't taste how pho should taste. \\n\\nThe service here sucks. You're already waiting in a long ass line just to finally get in and wait some more. Once you're seated, the waiter/waitress will just give you your menus and leave...not even dropping off water. Sometimes it'll take almost 30mins until they comeback to take the order. \\n\\nThe last two times I went were not good at all. \\n\\nI went with my friend and we were seated in a corner and completely forgotten about. \\n\\nAnother time, I went with my parents and sister. My sister ordered the chow fun and the waiter messed up our chow fun order with another. When we told him the order was wrong, he got the chow fun from the other table and gave it to us to eat...the other table had already eaten out of it...\\n\\nThe prices have gotten a lot more expensive as well.",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "1. Apparently there are 2 names in play here. They call themselves 'Tasty Island Caribbean Food & Deli' here but 'Tasty Island Jamaican Food Menu' inside.\\n\\n2. I walked in, it's a cluttered place, divey is the word, located on the corner of a strip mall. What normally would be a deli case is filled with boxes as you enter. There was no greeting from the 3 people behind the counter and towards the back.\\n\\n3. I go to the table - 2 placed together - to meet my fellow 3 diners. No menu provided, no service to the table.\\n\\n4. Only 5 feet from the counter, I asked the person behind the counter for help. At several points, nobody was present for service of any sort.\\n\\n5. The cashier/order taker? When asked what was their best dish and what would he recommend, he basically said he didn't know. At another point, our table mates asked about the size of the dish and he strongly suggested they order the large size. They wanted the 'SM' size - they were right, he was wrong.\\n\\n6. We had a lot of questions of what was what, e.g. Calaloo, Ackee, Escoveitched Fish, Roti. The responding answers were only somewhat helpful at best. Frankly, I want the person working there to have a good idea of what items are and be able to suggest items.\\n\\n7. When asked about the Coco bread, he stated, \\\"\"It's just bread\\\"\" and he pointed at the loaf. \\n\\n8. We had a side order of a 'Beef Patty' which I thought resembled Cherry pie from 7-Eleven. I do not see/taste the allure of it.\\n\\n9. Three of us had the Jerk chicken. The menu states all meals are served with peas - not true. None was provided.\\n\\n9. On the good side, the dead Jerk Chicken was normal and the rice was good. The Red Stripe beer was good as well.\\n\\n10. When the food came out, it was all in styrofoam with plasticware. Even at divey, hole-in-the-wall places, one normally gets plates and silverware but not here.\\n\\n11. In the end, it took about 10 minutes to obtain the bill, apply the discount, double-check on the split of who pays what part of the bill, and then finally receiving the credit slip to sign.  \\n\\n12. I've read some other reviews and I suppose, if there is a good dish that you like, e.g. Tripe soup, Oxtails, Ackee, Cowfoot Stew, Curry Goat, Salt Fish, go there and try it. Don't count on any service or explanations, or even suggestions. Or silverware. Or actual food in the deli cases. \\n\\n13. To be fair, my friends thought slightly higher of the place ... slightly.",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "I have been taking my 2 YO grandson to Kids Play Cafe since its opening.  Aimee and Ryan are so nice and really care about the children having a positive experience there.  The food is nutritious and the play equipment first class.  I highly recommend Kids Play Cafe.",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "There sangria and margaritas are awesome!! The corn and guacamole are tasty! Love the decor",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "I went a month ago. I could have used my players card for a free room for two nights (midweek) but paid extra for the Petite Suite (what a mistake and waste). \\n\\nChecked in early as always at 1:00p.m. and only had a few minutes wait. By 3:30 the line looked to be hour(S) long. This was on a Tuesday. Wanted and reserved a smoking petite suite for around an extra 90 bucks for the 2 nights which I booked only to be told they don't have any \\\"\"smoking\\\"\" suites LOL. A clueless desk clerk. Got it straightened out and had a room looking over the mediocre pool area but couldn't see anything else. \\n\\nTotal waste of money for the  petite suite. Coffee maker worked. No fan in the bathroom. Old style TV with a remote that worked when it wanted to. Small, nothing special but an old sofa that looks like the type you see some people who have them sitting out on their porch. Well worn. \\n\\nInternet wifi is a sad joke. Barely had a connection and got a bill from some Canadian company for using it. Hotel was of no help getting it resolved and since I never really could use it, had to contest on my credit card plus some ridiculous foreign currency exchange fee. Noticed Ethernet but later and used that when needed. \\n\\nOther than the minor clueless desk clerk, all the staff was incredibly polite and helpful. Better than at most other Vegas Hotels and I've stayed at a lot over the years. Exception is room service as they never answered when called numerous times. The only reason I attempted r/s was the incredible line in the morning around 9am for the cafe/coffee shop and I didn't want to wait and again later at night.\\n\\nGood variety of restaurants I suppose, but, at least 3 of them (which is about half of them or so) were closed during the day(s) I visited so obviously they don't do enough business to justify staying open. I prefer to gamble, eat, and see shows, many times at the Hotel I stay at so this was disappointing. Also, of all things the Deli by the sports bar was ALSO closed !!! \\n\\nThe Toby Keith place wasn't that exciting. Didn't eat there. Some dancing, not as loud as expected (which was good) and not crowded except at the bar where I wanted to at least have a drink and play video poker. Bunch of young people nursing light beers and not playing, just taking up space at the bar so left. Didn't see any attractive girls anyway except for 1 Hooker and she got scooped up fast (not that I would have gone for it anyway just a note). I don't think it's a goldmine for them with all the younger people in there anyway.\\n\\nThat outdoor area, forgot what it's called, where they do the juggling or whatever by the bartenders was just dumb. This was the second night and very windy so not much going on out there.\\n\\nIf you prefer to take the Monorail to get around, at least at Harrah's, the walk isn't as agonizing long as at the other Casino's. to get to. Kind of desolate and this was in the early evening but wanted to try it instead of a cab to various shows I went to. DO be prepared for some serious walking anyway and real dumb not to have this extend to the airport. I think they are in BK now so not sure how much longer it'll be around.\\n\\nSlots and table games were ample and good layout. Too many penny slots and you have to walk further to get to the high limit or table games. Nice(r) Keno area although small, but the gal comes around often enough for drinks so not too shabby.\\n\\nCouple Starbucks places and the one on the 2nd floor is better. In fact go to the second floor for a few other things and snacks, etc. so you can avoid some of the crowds on the first floor. \\n\\nLocation is good and really the best reason to stay here although others in the immediate area will do. Room was to dumpy and small to bother staying again, can't imagine what a \\\"\"regular\\\"\" room looked like otherwise was fair overall.",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "Marquee,\\n\\nIs the spot where you can experience being pushed over and yelled by security. Go upstairs by taking the stairs if you want to go to the Library or BoomBox. See a fight in every corner and I even saw a guy getting his teeth knocked out by a drunk ass bastard. Security kicking out girls because they decide to sit down on the edge of the stairs rail. Bottle Service is a complete mess, with pricing and service. I am a local and let me tell you something, Marquee was good on their first 4-6months. Hospitality and service is the worst that I've ever experienced. When my friends come to town I tell them go anywhere besides MARQUEE! COMMON MARQUEE book more DJ's stop booking the same ones. Get out of your COMFORT ZONE! Train your freaking staff, expand your marketing team and stop digging your own grave!!!",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "The food here is great! The price is very reasonable and the atmosphere is fun.  It is group friendly and can be a place for couples to dine.  The service is even better.  I had no problems with any of the  waitresses each time I go.  I would recommend this place if you are interested in Thai food!",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "Had a good experience. First time renting a car in Las Vegas and things went smoothly. This is a nice, new looking facility and it kept clean. Getting in and out is very easy and efficient. Returning the car was a breeze. It has a large lobby area with the different rental companies and easy access to the lots with all the cars. Easy to navigate.",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "I know it's located in the Encore, so therefore by default they must over-charge you based on reputation alone, but usually you want to get something good for your money.  Sadly, this place serves up mediocre food at a price that simply cannot be justified, regardless of location.\\n\\nI've tried a few of the breakfast items, as well as some dinner options, and even a couple salads.  They were all decent, but not great.  Their food quality is akin to maybe a little lower than a Cheesecake factory level, yet they are more expensive, and have much smaller portions.  I could understand it if they had an awesome decor, or awesome service, or just had food that tasted better than your average Chili's.... but they don't.  \\n\\nThis place just left me confused and bewildered at why we were forking down $14 each for bland tasting omelettes that were limited to 3 ingredients... or why the Caesar salad cost over $17 because you wanted a small chicken breast added to it (that tasted dry and bland).\\n\\nEven if each menu item was $5 each, it wouldn't change the fact that food just isn't good - but at least it would taste like I expected for my $5.  I just don't get it.",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "Great food, helpful staff with lots of suggestions,  and great food!  They have lots of choices and great service.  Everything I've had tastes perfect.  If you like pizza and other Italian style treats stop by.",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "We have been going to the Osaka on Sahara for years.  If you can get past the crazy entrance and the basic first dining room, you will be impressed with the other rooms, the prices, and the tasty food.  We love the choices offered, and it is always fresh and prepared to our specifications.,  We had friends fly in for business, and told them to go there to eat.  they really questioned my recommendations as they entered, but at the end of the meal, they raved and raved.",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "Not a terrible experience, didn't have anything stolen or broken, but the car wasn't super clean. I payed for the VIP wash which includes cup holders and dash and the cup holder obviously hadn't even been opened, there was still lint on the back seat, and anything that wasn't in plain view like the dash and steering wheel wasn't really even touched. Probably won't be returning.",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "After spending 2 weeks in Germany, my sister was craving for sushi.  I had to find a sushi restaurant close to the airport that was open at 10pm so we went here.  We ordered a bunch of nigiri (salmon, tuna, uni, ikura, ika, amaebi), Royal Flush (lobster), UNLV (crab tempura, spicy tuna), True Love (avocado, spicy soft shell crab) and Elvis (spicy crab, albacore, shrimp). No, we didn't do teppanyaki.  After a looong flight, my sister was not in the mood for a darn show.\\n\\nThe fish were amazingly fresh.  The salmon was clean. My sister gags at the sight of brown bits on her salmon nigiri - thank goodness Musashi's salmon was perfect!\\n\\nThe service was mediocre.  Our server seemed to rush us a bit like there was a bunch of people waiting. \\\"\"Are you ready to order?\\\"\" every 2 minutes. Gah!  I almost want to give Musashi less than 4 stars because of that.",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "My friends Heather and Joe and I decided to meet up for dinner on a Wednesday evening, and Heather picked Barrio Cafe. I'd never been there before, and everyone is always telling me how good the food is, so I was quite excited. \\n\\nBefore I even arrived, Heather sent me a text message that I can paraphrase with: The chairs are so uncomfortable, I think I'm going to cry. \\n\\nI called her and told her we should go somewhere else if she was so uncomfortable (oh, I should mention that Heather is pregnant ... with twins). Just then, Joe walked in and saved the day (dun-dun-da-da!) with a plush towel he happened to have in his car. Ahh ... Heather's tush was now at ease. \\n\\nWhen I arrived, Joe and Heather had already decided to get the Queso Fundido: Roasted poblanos, sauteed spinach, mushrooms and melted Oaxacan cheese with queso fresco & chorizo. It was served with chips and bread, and it was delicious. \\n\\nJoe and I also ordered la Sangria, which is their Sangria made with red wine, mango puree & Jack Daniels. This was also quite yummy - I'd love to try to recreate it at home.\\n\\nBoth Joe and Heather got the Enchiladas de Mole, which the waiter actually hesitated on and warned them that not everyone likes it. Heather and Joe were perplexed ... They like mole ... Apparently some people who like mole don't like the mole at Barrio Cafe ... Flashforward to the end of the meal: Neither Joe or Heather really thought the mole was that great.\\n\\nI tried something completely different and got the Enchiladas de Hongos, sauteed wild mushroom melange with queso de cabra and aciete de trufa blanca. They pretty much had me at goat cheese (oops, I mean queso de cabra). Complimenting the dish were roasted vegetables that were so sweet .... Mmmm .... the cheese was light and fluffy, and the white corn tortillas were so soft that the enchiladas tasted like a Mexican version of cheese blintzes. \\n\\nI stopped myself from over-eating (although, it was so good, it took some major effort), and now I have leftovers to enjoy for lunch tomorrow. Yum!",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "We furnished almost an entire home from this beautiful store. Great designs and the owner is a pleasure  to work with. There is absolutely no pressure to buy but I know you will find what you are looking for if you like modern and clean cut furniture. Delivery is wonderful.  A wonderful shopping experience. Thank you Stefan!",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "It isn't that the food wasn't tasty or the service wasn't good, I just expected more.\\n\\nWe went for dinner early on a Wednesday evening.  When we went to the hostess, we were given attitude that we didn't have a reservation.  It almost felt like the look she gave us was to shame us for thinking we could get into their establishment without a reservation.  They did have available seating in the lounge area, so we took a seat and were promptly greeted with a meal, drink and pizza menu.  I was underwhelmed with the options.  I felt like they were trying too hard to be trendy and \\\"\"Top Chef\\\"\" like in their entree choices.  The menu lacked basic Italian staples like spaghetti parm or simple pasta dishes. I ordered the cabonara and it was tasty (and the portion large) but it was not a true version of the dish.  My husband had the lasagna and rather than it being typical lasagna stuffed with either meat or cheese, it had a variety of fillings including butternut squash.  Everyone enjoyed the flavor of their entrees, but did feel that they were overpriced.  \\n\\nI like the concept that aside from the dinner menu there is also a fresh mozzarella bar and a charcuterie, but overall, I think the experience is not worth the prices you pay.",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "I stopped in the other day with my entourage of devastatingly good looking friends and  of course my awe inspiringly good looking girlfriend. So naturally when we entered everything came to a screeching halt. A few women audibly gasped as I approached the counter and a grown man began to weep as my gang of filthy bagel hungry sluts sauntered bye.\\n\\nI'm from NY originally, and you know how annoyingly snobbish we can be about our food. Probably most painfully arrogant about our pizza, and also bagels. I know I am at least. I suffered through a few bagel experiences in Florida that bordered on that scene from The Marathon Man....you know which one you coy little devil.\\n\\nThis place knocked my proverbial socks off son! I kid you not kid, this was legit NY style bagels, not even forgetting the obscene amount of cream cheese. I was also pleasantly surprised to see the Honeymooners playing on the TV. (Went home and pirated the series that night....shhhhh.)\\n\\nGreat food, and a friendly staff! I felt sort of bad for the poor girl who was making bagels behind the window. I felt like I was at the Zoo and she looked pretty uncomfortable back there. Also there was a mildly creepy old guy whose shorts were way to short. I mean why the hell should I have to look at that before I even have coffee? I expect them to fix this immediately.",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "For the full effect see my review on Palo Verde Animal Hospital in Phoenix.\\n\\nI took my dog to Dr. Grant after a very bad experience the day prior. Let me tell you guys: Jesus himself couldn't sing higher praise for Dr. Grant and his team at Glenfair. That man and his assistants have a way with animals that is unprecedented in this city. And the best part is their incredibly reasonable prices. \\n\\nMy verdict? This is the only place that I will be taking my animals to. They really are that good. When you factor in the incredibly reasonable prices, you have the recipe for one of the best kept secrets in Phoenix!",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "The food at least used to be good ... Now they changed ownership. Weird service remains but good food doesn't ...",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "I loved the Garden and I loved all the friendly people who waited on us.   I am sorry but I did not like the food.  I had Natural Chicken which was really a Cornish Hen which I do not like to eat.  It was not tender.  The Mashed ( pureed ) potatoes were good.  I liked the Brussel Sprouts but I like mine a little more cooked.  The coffee was good, the wait time was long.",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "They were out of craw fish an hour after opening!! Disappointed!!",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "\\\"\"Wow, you wouldn't have known that we're inside the Hooters Hotel.\\\"\" --My friend Khathy H. said this about the establishment. \\n\\nWith that being said, this place is pretty nice looking.  The menu options have some Vegas related names/spins. Overall, the place is a no-hassle, simple, affordable, American food restaurant.  \\n\\nWhat did I order? The American something on the breakfast menu. For around $8 I got four slices of toast, 4 sausage links, two eggs & some country style potatoes. Was it good? Yup. Would I recommend this place? Yeah!",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "Friendly environment, decent prices, Pens Games, and beer. It's near a laundromat too. What more could you want?",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "So sad, they closed this business.",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "Similar experience and review as Josh J.\\n\\nMy wife and I ate there last Saturday night. My wife had the burger which was really good. I had the tots and fish along with a Caesar salad. The tots were very tasty but the fish was bla. This dish was comprised of 4 tots and 5 tater tot sized fish pieces.....along with sauce. That was it? VERY SMALL portion size. Then there was the Caesar salad.....using the term very lightly here. Couple of full leaves of lettuce sticking straight up, from root to wilted end....and a round cheese cracker.....for 8 dollars!\\n\\nNow the server....knew nothing about the beer...said basically what could we expect with a half hour training? When we purchased two flights to taste, he could not remember which ones were which and had to stick his nose in the glass on each one to tell..that was ok with me but not my wife.\\n\\nThe beer......the double IPA  was really good and Krystal  was good as well and something you don't really see very often.\\n\\nGiven small portion sizes we went out to another restaurant to finish the meal...  Will be back In a couple of months to see if the kinks have been worked out.\\n\\nGiven all the hipe on facebook about the menu testing, practice type dinners I expected more.  Also, the website had no information on the menu and no pre-notification on the opening...Facebook or website.",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "Really happy with Coleen's.  Helen Zych was great, helped my wife and I find some great pieces.  She also helped us match some furniture.  He opinions were very valuable.  I do not think you get this kind of service anywhere else - no pressure, great advice, extremely helpful.  The quality was excellent.",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "We arrived a little early for our reservation, and the hostess directed us to the bar. After about 10 minutes someone came to take us to our booth. We were a party of 4, and we had a large corner booth. We were seated behind a big table with a guy who at one point called the manager over and seemed to be complaining about everything, but we couldn't quite hear what he was saying. The booth next to us was filling with a bunch of drunk guys talking about how they were \\\"\"blessed\\\"\" enough to be in porn, but the less said about them, the better.\\n\\nThe service was great. Our servers were funny and knowledgeable and made some good recommendations. We ended up ordering separately off the menu and had the mozzarella and lobster bisque (both excellent), and for the entrees, the surf and turf with filet mignon, scallops, short ribs, and the grilled New York strip (not the Wagyu). I didn't try the surf and turf, but the scallop was very good, and the bite of the strip steak that I tried was very good, but the person who ordered it said it was unevenly cooked.  My short ribs were just the right texture, but the gravy was very salty. Without adding much of the gravy, they were good. By the time to order dessert, I was really too full to eat much, but we tried some ice cream and the apple tarte tatin. The tarte was delicious, and the ice cream was good as well. \\n\\nI'd definitely go back, but next time I'd probably avoid the short ribs because of tghe salt, and stick with a steak since that seems to be what Craftsteak is best at (big surprise). Also the lobster bisque was really delicious.",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "Friendly service. Offered suggestions. Didn't rush me. Super yummy! Definitely coming back. Chocolate is my favorite!",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "Once you move in, the rent will only go up and the office staff will make sure to let you know that they don't care if you move out our not because their occupancy rate is so high that the cooperate doesn't care. Anything request you ask the answer will always be a hard cold NO.",
+    "targets": "NEGATIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "Awesome buffet. I had heard good things about this buffet, so naturally I had to try it. Everything was very delicious up until the third round when I hit the Italian and Asian cuisine areas. Unfortunately some of the pasta sauces were too strong, and the sushi area was mediocre. That was a bit of a buzzkill, but thankfully the dessert station more than made up for it. The desserts were bomb.com. Our server was also very nice and kept checking up on us making sure we were doing ok and taking our used plates. I will definitely come back if the opportunity arises.",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "What can I say other than I LOVE THIS STORE!! The employees are all really sweet and very helpful! I love how they make your shopping experience FUN!",
+    "targets": "POSITIVE"
+  },
+  {
+    "task_name": "task475_yelp_polarity_classification",
+    "task_definition": "",
+    "inputs": "I always like the pizza.  Service is usually good.  Sundays the place is packed with kids (mine included) since it is Kids eat free.  Sometimes the eggs on the pizza are over cooked, but they always fix it for us.  I will be back",
+    "targets": "POSITIVE"
+  }
+]

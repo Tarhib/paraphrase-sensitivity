@@ -1,0 +1,122 @@
+[
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: A 2018 study indicated that white sharks prefer to congregate deep in anticyclonic eddies in the North Atlantic Ocean. The sharks studied tended to favor the warm water eddies, spending the daytime hours at 450 meters and coming to the surface at night.\n question: are there great white sharks in atlantic ocean?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: By March 2015, after not playing any matches, India reached their lowest FIFA ranking position of 173. A couple months prior, Stephen Constantine was re-hired as the head coach after first leading India more than a decade before. Constantine's first major assignment back as the India head coach were the 2018 FIFA World Cup qualifiers. After making it through the first round of qualifiers, India crashed out during the second round, losing seven of their eight matches and thus, once again, failed to qualify for the World Cup.\n question: is india in the 2018 fifa world cup?",
+    "targets": "No"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: In botany, an evergreen is a plant that has leaves throughout the year, always green. This is true even if the plant retains its foliage only in warm climates, and contrasts with deciduous plants, which completely lose their foliage during the winter or dry season. There are many different kinds of evergreen plants, both trees and shrubs. Evergreens include:\n question: do evergreen trees lose their leaves in the winter?",
+    "targets": "No"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: To become part of the Constitution, an amendment must be ratified by either--as determined by Congress--the legislatures of three-fourths (presently 38) of the states or State ratifying conventions in three-fourths of the states. Thirty-three amendments to the United States Constitution have been approved by Congress and sent to the states for ratification. Twenty-seven of these amendments have been ratified and are now part of the Constitution. As of 2018, the convention process has never been used for proposing constitutional amendments.\n question: has there ever been a convention of states?",
+    "targets": "No"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: The key to the torque converter's ability to multiply torque lies in the stator. In the classic fluid coupling design, periods of high slippage cause the fluid flow returning from the turbine to the impeller to oppose the direction of impeller rotation, leading to a significant loss of efficiency and the generation of considerable waste heat. Under the same condition in a torque converter, the returning fluid will be redirected by the stator so that it aids the rotation of the impeller, instead of impeding it. The result is that much of the energy in the returning fluid is recovered and added to the energy being applied to the impeller by the prime mover. This action causes a substantial increase in the mass of fluid being directed to the turbine, producing an increase in output torque. Since the returning fluid is initially traveling in a direction opposite to impeller rotation, the stator will likewise attempt to counter-rotate as it forces the fluid to change direction, an effect that is prevented by the one-way stator clutch.\n question: does a torque converter have fluid in it?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: The spiny dogfish, spurdog, mud shark, or piked dogfish (Squalus acanthias) is one of the best known species of the Squalidae (dogfish) family of sharks, which is part of the Squaliformes order. While these common names may apply to several species, Squalus acanthias is distinguished by having two spines (one anterior to each dorsal fin) and lacks an anal fin. It is found mostly in shallow waters and further offshore in most parts of the world, especially in temperate waters. Spiny dogfish in the northern Pacific Ocean have recently been reevaluated and found to constitute a separate species, now known as ``Pacific spiny dogfish'', Squalus suckleyi.\n question: is there a such thing as a dogfish?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: The Lamborghini Hurac\u00e1n (Spanish for ``hurricane''; (u\u027ea\u02c8kan)) is a sports car manufactured by Italian automotive manufacturer Lamborghini replacing the previous V10 flagship, the Gallardo. The Hurac\u00e1n made its worldwide debut at the 2014 Geneva Auto Show, and was released in the market the second quarter of 2014. The LP 610-4 designation comes from the fact that this car has 610 metric horsepower and 4 wheel drive, while LP stands for ``Longitudinale Posteriore'', which refers to the longitudinal mid-rear engine position. The Hurac\u00e1n was named ``The Supercar of the Year 2014'' by automotive magazine Top Gear.\n question: is there such thing as a lamborghini hurricane?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Angel Falls (Spanish: Salto \u00c1ngel; Pemon language: Kerepakupai Meru meaning ``waterfall of the deepest place'', or Parakup\u00e1 Ven\u00e1, meaning ``the fall from the highest point'') is a waterfall in Venezuela. It is the world's highest uninterrupted waterfall, with a height of 979 meters (3,212 ft) and a plunge of 807 meters (2,648 ft). The waterfall drops over the edge of the Auy\u00e1n-tepui mountain in the Canaima National Park (Spanish: Parque Nacional Canaima), a UNESCO World Heritage site in the Gran Sabana region of Bol\u00edvar State. The height figure 979 metres (3,212 ft) mostly consists of the main plunge but also includes about 400 metres (0.25 mi) of sloped cascade and rapids below the drop and a 30-metre (98 ft) high plunge downstream of the talus rapids.\n question: salto \u00e1ngel is the tallest waterfall in the world?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Oslo Airport Station (Norwegian: Oslo lufthavn stasjon), also known as Gardermoen Station, is a railway station located in the airport terminal building of Oslo Airport, Gardermoen in Norway. Located on the Gardermoen Line, it is served by the Airport Express Trains, express trains to Trondheim and Oslo, regional trains to Lillehammer and Skien (via Oslo) and commuter trains to Eidsvoll and Kongsberg (via Oslo).\n question: is there a train station at oslo airport?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Argentina (/\u02cc\u0251\u02d0rd\u0292\u0259n\u02c8ti\u02d0n\u0259/ ( listen); Spanish: (a\u027exen\u02c8tina)), officially the Argentine Republic (Spanish: Rep\u00fablica Argentina), is a federal republic in the southern portion of South America. Sharing the bulk of the Southern Cone with its neighbor Chile to the west, the country is also bordered by Bolivia and Paraguay to the north, Brazil to the northeast, Uruguay and the South Atlantic Ocean to the east, and the Drake Passage to the south. With a mainland area of 2,780,400 km (1,073,500 sq mi), Argentina is the eighth-largest country in the world, the second largest in Latin America, and the largest Spanish-speaking nation. It is subdivided into twenty-three provinces (Spanish: provincias, singular provincia) and one autonomous city (ciudad aut\u00f3noma), Buenos Aires, which is the federal capital of the nation (Spanish: Capital Federal) as decided by Congress. The provinces and the capital have their own constitutions, but exist under a federal system. Argentina claims sovereignty over part of Antarctica, the Falkland Islands (Spanish: Islas Malvinas), and South Georgia and the South Sandwich Islands.\n question: is argentina the largest country in south america?",
+    "targets": "No"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: It would seem reasonable to think that the regular spacing and size uniformity of fish in schools would result in hydrodynamic efficiencies. However, experiments in the laboratory have failed to find any gains from the hydrodynamic lift created by the neighbours of a fish within a school, though it is still thought that efficiency gains do occur in the wild. Landa (1998) argues that the leader of a school constantly changes, because while being in the body of a school gives a hydrodynamic advantage, being the leader means you are the first to the food.\n question: is there a leader in a school of fish?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Izzie makes a treatment error that endangers the life of a patient, and is fired from the hospital's surgical program. Believing Alex is partially to blame, she writes him a Dear John letter and leaves. Izzie later learns that Alex was not responsible for her lost job, and returns to make amends with him, but Meredith informs her that Alex is moving on. Izzie informs Alex that she no longer has cancer. Although he is pleased, Alex officially breaks up with Izzie, telling her that he loves her but deserves better. She leaves Seattle to start fresh. Several episodes later, Alex informs Meredith that Izzie sent divorce papers, which he signs in the episode ``How Insensitive''. In the sixth-season finale, Alex is shot and asks for Izzie. Imagining that Meredith's half-sister Lexie (Chyler Leigh) is Izzie, he apologizes and asks her never to leave him again. In the 300th episode, Alex reveals he never found out what happened to Izzie, but envisions a perfect, happy life for her, always smiling, now that he has moved on.\n question: did dr stevens die on grey's anatomy?",
+    "targets": "No"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: The leek is a vegetable, a cultivar of Allium ampeloprasum, the broadleaf wild leek. The edible part of the plant is a bundle of leaf sheaths that is sometimes erroneously called a stem or stalk. The genus Allium also contains the onion, garlic, shallot, scallion, chive, and Chinese onion.\n question: are leeks in the same family as onions?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: The seventh and penultimate season of the fantasy drama television series Game of Thrones premiered on HBO on July 16, 2017, and concluded on August 27, 2017. Unlike previous seasons that consisted of ten episodes each, the seventh season consisted of only seven. Like the previous season, it largely consisted of original content not found in George R.R. Martin's A Song of Ice and Fire series, while also incorporating material Martin revealed to showrunners about the upcoming novels in the series. The series was adapted for television by David Benioff and D.B. Weiss.\n question: did game of thrones end in season 7?",
+    "targets": "No"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Most seat belt laws in the United States are left to the states. However, the first seat belt law was a federal law, Title 49 of the United States Code, Chapter 301, Motor Vehicle Safety Standard, which took effect on January 1, 1968, that required all vehicles (except buses) to be fitted with seat belts in all designated seating positions. This law has since been modified to require three-point seat belts in outboard-seating positions, and finally three-point seat belts in all seating positions. Initially, seat belt use was voluntary. New York was the first state to pass a law which required vehicle occupants to wear seat belts, a law that came into effect on December 1, 1984. Officer Nicholas Cimmino of the Westchester County Department of Public Safety wrote the nation's first ticket for such violation. New Hampshire is the only state that has no enforceable laws for the wearing of seat belts in a vehicle.\n question: are there any states that do not have a seat belt law?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: The \u00a31 note is currently the smallest denomination of banknote issued by The Royal Bank of Scotland. The bank ceased regular production of \u00a31 notes in 2001; the denomination is still in circulation although rarely seen in cash transactions today.\n question: can you still use 1 pound notes in scotland?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: In the United States income tax system, adjusted gross income (AGI) is an individual's total gross income minus specific deductions. Taxable income is adjusted gross income minus allowances for personal exemptions and itemized deductions. For most individual tax purposes, AGI is more relevant than gross income.\n question: are federal taxes based on adjusted gross income?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Later, the freak show trio takes Gustave to meet the Phantom in the Aerie, where the boy is enthralled by the many curious inventions and creations on display. When Gustave plays a haunting melody of his own composition on the piano, the Phantom is once again reminded of his one night with Christine and he is struck by the possibility that this musically gifted child could actually be his son (``Beautiful''). The Phantom questions Gustave about his talents and passions, finding that they are kindred spirits. Believing that Gustave will be able to see past the surface to what is inside, the Phantom is emboldened to remove the mask that hides his deformity (``The Beauty Underneath''). To his dismay, Gustave is horrified and screams at the sight, but Christine enters just in time to calm the boy. When the Phantom confronts her with his suspicions regarding Gustave's paternity, Christine confesses that the child is indeed his son, prompting the Phantom to vow that all his life's work will henceforth be for Gustave (``The Phantom Confronts Christine''). Unbeknownst to them, Madame Giry has overheard their conversation and is enraged, fearing that everything she and Meg have done for the Phantom over the years has been for nothing, as Gustave will be the sole beneficiary of his wealth and property.\n question: did christine and the phantom have a son?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: When Eli leaves, stating he'll be outside, Tara calls for Wayne, assuming his truck outside meant he was in the house. Caught off guard, Gemma comes out of the laundry room and lunges for Tara, who cannot escape in time. Gemma hits her with an iron but doesn't knock her out. Tara struggles against Gemma's beating and her head is badly smashed on the sink, where Gemma then attempts to drown her. In one of the show's most gruesome moments, Tara struggles for several seconds before Gemma grabs a barbecue fork and stabs Tara multiple times in the back of the head and her neck. Blood gushing out of the back of her head, Tara collapses and dies.\n question: does tara really die in sons of anarchy?",
+    "targets": "Yes"
+  },
+  {
+    "task_name": "task380_boolq_yes_no_question",
+    "task_definition": "",
+    "inputs": "passage: Drinking in public is illegal in Norway and subject to fines. In many cities the police will primarily react if the use of alcohol is causing trouble and drinking in parks is quite common. Most officers will ask the drinker to empty the bottle without further reactions.\n question: is it legal to drink in public in norway?",
+    "targets": "No"
+  }
+]

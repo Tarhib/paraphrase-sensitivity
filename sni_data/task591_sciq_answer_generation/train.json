@@ -1,0 +1,122 @@
+[
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "In autosomal dominant inheritance only one \"affected\" what is necessary to result in an \"affected\" phenotype?",
+    "targets": "allele"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "Tropical, temperate, continental, and polar are all examples of what?",
+    "targets": "climates"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "Nearly all of what are constructed from a set of just 20 common amino acids?",
+    "targets": "biological proteins"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What are compounds with the same number of carbon and hydrogen atoms called?",
+    "targets": "isomers"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What is energy from the sun called?",
+    "targets": "solar energy"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "The strength of what depends on the concentration of hydrogen ions it produces when dissolved in water?",
+    "targets": "acid"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "As distance from the source increases, the area covered by the sound waves increases, lessening what?",
+    "targets": "intensity"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What prohibits knocking out genes?",
+    "targets": "ethical considerdations"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What is the term for a symbiotic relationship in which the parasite benefits while the host is harmed?",
+    "targets": "parasitism"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What  prepares the body for fight or flight during emergencies?",
+    "targets": "sympathetic division"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What branch of science aims to understand all about our planet and its environments?",
+    "targets": "earth science"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "An antigen is a molecule that reacts with some component of the what response?",
+    "targets": "immune"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What are the largest phylum in the animal kingdom?",
+    "targets": "arthropods"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What are plastids that contain other pigments?",
+    "targets": "chromoplasts"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "Yeasts are single-celled fungi. about 1,000 species are recognized, but the most common species is saccharomyces cerevisiae, which is used in this?",
+    "targets": "bread making"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What gland is located at the base of the brain and secretes the hormone melatonin?",
+    "targets": "pineal"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What type of orbitals do electrons in successive atoms on the periodic table tend to fill first?",
+    "targets": "low-energy"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What are named for their \u201cspiny skin\u201d?",
+    "targets": "echinoderms"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "Interactions between plants and other organisms result in cycling of chemical nutrients within what?",
+    "targets": "ecosystem"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What is the name of the muscle that contracts to cause the joint to straighten?",
+    "targets": "extensor"
+  }
+]

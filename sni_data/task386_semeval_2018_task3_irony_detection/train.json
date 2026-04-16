@@ -1,0 +1,122 @@
+[
+  {
+    "task_name": "task386_semeval_2018_task3_irony_detection",
+    "task_definition": "",
+    "inputs": "really, what else can a fish be besides a fish? @RBRNetwork1 @TheOldBreed1775 @IndyEnigma @diverdown48",
+    "targets": "not"
+  },
+  {
+    "task_name": "task386_semeval_2018_task3_irony_detection",
+    "task_definition": "",
+    "inputs": "Jusuf Nurkic #Bulls RT @JonathanTjarks: He clearly has a lot of talent. Kind of amazing that Denver got him and Gary Harris for McDermott.",
+    "targets": "not"
+  },
+  {
+    "task_name": "task386_semeval_2018_task3_irony_detection",
+    "task_definition": "",
+    "inputs": "@gracewoods_ fucking copycat, although you're name is mint and the act we share it is probably a cause for alcohol filled celebration!!!",
+    "targets": "not"
+  },
+  {
+    "task_name": "task386_semeval_2018_task3_irony_detection",
+    "task_definition": "",
+    "inputs": "Smh never knew something could be 80% halal....Been muslim my whole life but somehow i've learned something new i guess",
+    "targets": "ironic"
+  },
+  {
+    "task_name": "task386_semeval_2018_task3_irony_detection",
+    "task_definition": "",
+    "inputs": "Cold or warmth both suffuse one's cheeks with pink (colour/tone) ... Do you understand the underlying difference & its texture?",
+    "targets": "not"
+  },
+  {
+    "task_name": "task386_semeval_2018_task3_irony_detection",
+    "task_definition": "",
+    "inputs": "@guntrust [Link] #CHRISTMAS #GIFT GET STARTED AT MAKING MONEY IN SOCIAL MEDIA @ [Link]",
+    "targets": "not"
+  },
+  {
+    "task_name": "task386_semeval_2018_task3_irony_detection",
+    "task_definition": "",
+    "inputs": "#DIY. Change your #MobileCover every day now. Enjoy! [Link]",
+    "targets": "not"
+  },
+  {
+    "task_name": "task386_semeval_2018_task3_irony_detection",
+    "task_definition": "",
+    "inputs": "@jepischke @djdurkin The Bears are probably the worst franchise in football at the moment.",
+    "targets": "not"
+  },
+  {
+    "task_name": "task386_semeval_2018_task3_irony_detection",
+    "task_definition": "",
+    "inputs": "that way people get to understand disabilities and not stare at us funny wen we out and about#IDPwD#disability",
+    "targets": "not"
+  },
+  {
+    "task_name": "task386_semeval_2018_task3_irony_detection",
+    "task_definition": "",
+    "inputs": "\"Twig\" is now \"Sprig\"\u20143 sec limit on new social video platform  #techtalk #editorspick #sillyvine #Tr... [Link]",
+    "targets": "ironic"
+  },
+  {
+    "task_name": "task386_semeval_2018_task3_irony_detection",
+    "task_definition": "",
+    "inputs": "@RushOrderTees THX4FLW! FLWtheMUSIC @ElektrikEventz @ElektrikMetro WE R #ElektrikBLOOM #ElektrikFANTASY #iwant2DRIFT #Elev8TheUnderground!",
+    "targets": "not"
+  },
+  {
+    "task_name": "task386_semeval_2018_task3_irony_detection",
+    "task_definition": "",
+    "inputs": "#Aussie #gunman #was  #on terrorist #watch #list, PM #says: SYDNEY \u2013 The gunman who took 17 hostages in Sydney... [Link]",
+    "targets": "not"
+  },
+  {
+    "task_name": "task386_semeval_2018_task3_irony_detection",
+    "task_definition": "",
+    "inputs": "Amazingly [Link] is not owned by #BHP. They are going to have to shell out some decent money for it. #BHPBilliton #South32",
+    "targets": "not"
+  },
+  {
+    "task_name": "task386_semeval_2018_task3_irony_detection",
+    "task_definition": "",
+    "inputs": "Just great when you're mobile bill arrives by text",
+    "targets": "ironic"
+  },
+  {
+    "task_name": "task386_semeval_2018_task3_irony_detection",
+    "task_definition": "",
+    "inputs": "Nothing makes me happier then getting on the highway and seeing break lights light up like a Christmas tree..",
+    "targets": "ironic"
+  },
+  {
+    "task_name": "task386_semeval_2018_task3_irony_detection",
+    "task_definition": "",
+    "inputs": "Reading about Barack Obama in the Barack #Obama plaza #moneygall oh the  [Link]",
+    "targets": "ironic"
+  },
+  {
+    "task_name": "task386_semeval_2018_task3_irony_detection",
+    "task_definition": "",
+    "inputs": "Overcast at Creso. #todayimloving #beachwalk #crescenthead [Link]",
+    "targets": "not"
+  },
+  {
+    "task_name": "task386_semeval_2018_task3_irony_detection",
+    "task_definition": "",
+    "inputs": "Whatever happened to the Guano Apes? Did they ever make it \"Big in Japan\"?",
+    "targets": "ironic"
+  },
+  {
+    "task_name": "task386_semeval_2018_task3_irony_detection",
+    "task_definition": "",
+    "inputs": "Why does my tongue feel it necessary to try and touch the high speed tool my dentist has put in my mouth?",
+    "targets": "not"
+  },
+  {
+    "task_name": "task386_semeval_2018_task3_irony_detection",
+    "task_definition": "",
+    "inputs": "About once a yr I get a little nutty and reach for the orange marmalade. #livingontheedge  [Link]",
+    "targets": "ironic"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "My 4 year old daughter LOVES this game. She sings the \"Strike Up The Band and Clap Your Hands for Kelly's Pet Parade!\" song around the house. She can dress the Kelly kids, \"train\" each pet (teach the pony to jump, etc.), clean and get the animals ready for the parade (paint the elephant's toe nails, etc.), and decorate the floats...all by herself. She'll get everything ready (showing me everything she has accomplished along the way) and then we'll watch her special parade. A wonderfully cute game that I highly recommend.She can mostly do the entire game on her own. I have it installed on a laptop so she is actually using the inset mouse and can still do the game. The only one she has a tough time with is the Polar Bear catching fish game. It's tricky to move your finger on the mouse pad and click at the same time to catch the fish. It would be much easier using a regular mouse.",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "I truly like this soundtrack and I enjoy video game music. I have played this game and most of the music on here I enjoy and it's truly relaxing and peaceful.On disk one. my favorites are Scars Of Time, Between Life and Death, Forest Of Illusion, Fortress of Ancient Dragons, Lost Fragment, and Drowned Valley.Disk Two: The Draggons, Galdorb - Home, Chronomantique, Prisoners of Fate, Gale, and my girlfriend likes ZelbessDisk Three: The best of the three. Garden Of God, Chronopolis, Fates, Jellyfish sea, Burning Orphange, Dragon's Prayer, Tower Of Stars, Dragon God, and Radical Dreamers - Unstealable Jewel.Overall, this is a excellent soundtrack and should be brought by those that like video game music.Xander Cross",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "This game is pretty exciting and it is very nice and it is really creative and one of a kind. The only bad thing is that there is only one \"castle\" for the kids to \"decorate\" and once you are done with the whole castle that is basically it. You either have to create a new username for yourself to do it all over again or you get another game like I did. My sister finished the \"castle\" in about 2 hours and after that has never even looked at this game anymore. It is a nice game and it is fun but it is not really worth that much money.",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "This game makes you do the same things over and over, it never holds my son's attention long enough to get to the next level. There is no choice of games you have to do every thing in order. We have another Rescue Heroes game and both my boys 3 and 6 love it, but this one is a dog!",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "This VCR/DVD was an early Christmas present to myself after deciding to join the rest of the world in DVD-land but not wanting to let go of my VHS movies quite yet. Based on the reviews and price, and because I own a JVC TV, this was my choice. I agree with the easy set-up. It's a bit awkward to work the whole TV/VHS/DVD selection options but I think I've gotten the hang of it.Two comments: it's not intuitive and actually is pretty complicated (too many buttons on the remote but that might please others who are more technically-minded than me) so I've had to rely heavily on the how-to manual. And setting the VCR timer is awkward -- you can't enter the start and end time but have to scroll (unless I'm missing something)...but those are my only complaints. This is a good product for your $$$.",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "The screen arrived in a cardboard box that was pretty beat up. The screen itself is very lightweight, very cheesy looking. The \"finish\" was worn across the entire top of the screen. I knew this wasn't solid brass, but I expected something that at least looked decent from a distance for the price I paid.",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "I think that the Deodato concerts are very rich, as he used real strings and band musicians, as well as you can appreciate the John Tropea excelent renditions on guitar.",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "I have had the charger for more than two years. It charges AA batteries just fine, but has a huge problem securing smaller AAA batteries. To charge the smaller batteries you need to flip down the little button at the positive end. In the beginning one of the four AAA batteries would pop up, and now three out of the four won't hold. The problem is the flip mechanism became loose, and any horizontal pressure would push the buttons back up. What I have to do now is using duct tape and a segment of crayon, apply the crayon on the buttons, and wrap the tape around. You know how painful that is.",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "I ordered the cake topper June 27, 2010. I was given an estimated shipping date of July 1-7, 2010. Those dates came & went with no cake topper. I contacted the seller twice with no response. I filed a claim with Amazon. I did end up receiving a cake topper on July 16, 2010; however, it's not even the one I ordered! The seller did refund my money, but has never contacted me or apologized for the mishap. I will never buy anything from the seller again. I looked at the seller's feedback & I'm not the only person they have done wrong, so buyer beware!!",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "Arrived very quickly and it is a cute topper however I wouldn't have bought it if they didn't provide instructions!!!! I should have listened to the other reviews.... If you are hoping to get more than the topper DO NOT BUY THIS!! So annoyed I have this Ariel and have no idea how to decorate the cake.",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "JMM has never released a bad album. Many would say this is a comeback album but every couple of years he releases an album with great hits. For some reason, radio hasn't played some of his great songs from his latest albums. \"Goes Good With Beer\" and \"Little Devil\" would be great singles to spice up country radio. \"Letters From Home\" deserves to be single of the year and \"Cool\" is not far behind. The more I listen to the album, the more I love it.",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "I bought this for my wife for her birthday,and had toreturn it because the DVD palyer would not work. I returned it and got a repalcement, which once again the DVD player failed to work! It is a piece of junk.",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "You don't expect music from africa to be so profesionally produced. Me from the white world, don't understand the lyrics, but we do understand the music which is a mixture between salsa, soukous and fado with always the african feeling for rithem. The soft almost borred voice of Oliver N'goma fits pefectly in the music. The CD is recorded in France Paris, you can hear that professionals have been working on the CD. A must for a hot, lazy night.greetings Arno, Amsterdam",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "My 4 year old daughter has been addicted to this game. She plays it over and over again. She loves the opening song and has been singing it non stop. She gets excited each time she completes a room and finds a gem and loves solving the maze to find Prince Stefan. The only problem is that she sings the song so much I can't get it out of my head!",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "This was a gift for my 6 yr old daughter. She is a big Barbie fan as well as loves to use the computer. She is still enjoying this game. She completed it in a few hours which worried me at first, but she loves to do it over and over again. The music is enjoyable and the colors are vibrant. It seems to be very user friendly also....my daughter has not really needed my help to use it once she started it the first time.",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "I'm a JVC nut...I have 3 JVC televisions, one VCR, one bookshelf audio system and car audio system. So when it came time to move the VCR player to the boys room and get another one for the old man I knew what make it was going to be. I decided on the combo player because I don't think VHS is going to be around much longer. I like my combo player except for 2 things:(1)no cable box compatability on the remote control (2)no seperate audio video inputs only input for coax cable from my cable box so all of the cable programming is in mono...wife can't tell the difference in the sound so if she's happy then I'll just live with it. VCR and DVD look and sound GREAT!!!!!!!",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "I just finished reading Whisper of the Wicked saints. I fell in love with the caracters. I expected an average romance read, but instead I found one of my favorite books of all time. Just when I thought I could predict the outcome I was shocked ! The writting was so descriptive that my heart broke when Julia's did and I felt as if I was there with them instead of just a distant reader. If you are a lover of romance novels then this is a must read. Don't let the cover fool you this book is spectacular!",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "Book shipped quickly and was in excellent condition as stated. Easy transaction would buy again",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "I thought this book was brilliant, but yet realistic. It showed me that to error is human. I loved the fact that this writer showed the loving side of God and not the revengeful side of him. I loved how it twisted and turned and I could not put it down. I also loved The glass castle.",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "I am a big JVC fan, but I do not like this model, I was suspiscious when I saw several units in the return section of the store. I bought one anyway (new) and must say I am not happy. The unit sends out clicks to the receiver once in a while, the transition between scenes is not always smooth,(like a little pause) and while it is still fairly new I can't get any DVD,CD or even a DVD headcleaner to work. All I get is a \"incorrect disc\" message.",
+    "targets": "Negative"
+  }
+]

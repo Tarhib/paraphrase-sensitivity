@@ -1,0 +1,602 @@
+[
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "We purchased this game a year ago and my girls still love to play it. Lot's of activities, they love to decorate the floats and watch the parade.",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "This TV is set so that it is not capable of a \"recall\" function. If you want to flash back between channels, this TV is not going to give it to you. The remote control that comes with the TV has no recall function, so I bought a Sony universal, which is a much better remote, that had the recall button on it. However, I soon learned that the TV is set at the factory to not have the capability to flash-back. It may not be a big deal to some, but this user found it very annoying.",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "I was excited to find a book ostensibly about Muslim feminism, but this volume did not live up to the expectations.One essay, among other things, describes the veil as potentially liberating. It doesn't begin to explain how or why.Another, on Muslim women in Cape Town, claims that Muslim women there are separate but \"more than equal.\" Gee whiz, what a disappointment.I had expected and hoped for at least one Muslim feminist condemnation of gender apartheid. But there is not a single one in the book.I'm surprised it didn't have an essay extolling the virtues of female genital mutilation.--Alyssa A. Lappen",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "One of these 26 songs played as background music on a YouTube video of some kind of gymnastic or dance feat out of Russia. I hunted down the melody, read the English lyrics, then decided to see what else was in the album. Downloaded the full album for $15 via Amazon mp3 downloader, and now happily listen to the melodies (interspersed) on my iPod.",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "My experience: I got this from FM, not Amazon. The DVD player rattled pretty loudly sometimes (but not always) when I put in a DVD. I tried several. The picture quality wasn't all that great and the screen got a horizontal line thru the middle after a short time that would not go away. Plus one of the other reviewers was dead on about the remote - the layout makes no sense at all! Very poor human engineering, IMO. I brought it back to the store for a refund. I saw the same model under the Emerson name for <$400 at WM but was hesitant to buy it.",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "My 3 year old daughter & I both love this software. We actually fight over who is going paint the pictures or choose the themes for each room. This game allows you to be creative & use your imagination by \"decorating\" each room of the castle and finding the missing gems to the prince's crown which gives Rapunzel the power to find Prince Stephan who has been turned to stone & bring him back to life. The music & animation is the best I have seen. Most of the kids software that I've seen is boring to me as an adult, but this is not at all. I sometimes like to play it without her! There are so many variations on color schemes & patterns & that you can never be bored. I highly recommend this for girls of all ages.",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "Larry's work for the Muse label in the late 80s and early 90s found him exploring the rich catalog of jazz standards that he probably grew up playing. Surrounding himself with the best musicians around, Larry sounds relaxed, focused, and totally in control. Listen to Larry's take on \"My Funny Valentine\" and tell me it doesn't stand right up there with Chet Baker's or Miles'. A very fine album that you'll enjoy again and again.",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "I did not know this was the audio cd of the game, I thought it could be used on the playstation. Maybe the other guys are from the US or somewhere where it is actually easy to get the game,and play it,but this was all in japanese and was not compatible with my machine. I am deeply disappointed as i love the arcade game, but the Dance stage euromix (Dance Dance Revolution equivalent) is lacking in decent tracks, many are jungle-y and are difficult to dance to them. Also, most of these tracks are unheard of here and are therefore not very enjoyable. If anyone is in the same situation as I am, or those of you who are lucky enough the play on the newest version, can you please let me know where I can order one? I am in dance deprivation/boredom!",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "I loved Whisper of the wicked saints. The story was amazing and I was pleasantly surprised at the changes in the book. I am not normaly someone who is into romance novels, but the world was raving about this book and so I bought it. I loved it !! This is a brilliant story because it is so true. This book was so wonderful that I have told all of my friends to read it. It is not a typical romance, it is so much more. Not reading this book is a crime, becuase you are missing out on a heart warming story.",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "These tracks are not the \"original\" versions but are re-recorded versions. So, whether the tracks are \"remastered\" or not is irrelevant.",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "I read the reviews,made my purchase and was very disappointed. The charger is convenient by charging all four batteries at once but the charge only lasts a very short time. I now have to go and find batteries that will give me longer life than the kodak NiMH AA batteries.",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "I ordered this DVD and received a substitute I never received the DVD I ordered from Importcds (the Vendor). I contacted them and did not recieve any feedback. I can't rate a DVD I have never seen. I didn't bother to send it back because it would have cost me more that I orginally paid for it. In the future I will watch for the name of the person and/or persons I am buying from. I thought they were a good company. I understand a simple mistake but, to not get a response at all is not good businees sense. I spend hundreds of dollars a month on Amazon.com building my DVD collection. I guess I will be more careful in the future.",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "I heard a song or two and thought same o same o,but when i listened to songs like \"blue angel\",\"lanna\" and 'mama\" the hair just rose off my neck.Roy is trully an amazing singer with a talent you don't find much now days.",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "Thia was a gift for my Husband, who loved the book. It arrived on the date we were told it would.",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "This book is realy great for everybody who likes to travel Europe. The combination of good pictures, illustration and texts is perfect. You get a good overall view for the most important sights, places, cities and countries in Europe and also a bit of historical information. As a European who already traveled a bit I still could find a lot of inspiration to more interesting places to go. Thank a lot to Eyewitness Travel for there great books!",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "I agree, the CDs are a much needed help, since it would be impossible to pronnounce the Yoruba tones without the help of a native speaker. However, the design of the book is really poor and confusing. I have found several spealling mistakes in English and Yoruba. And the grammar explanations are very hard to understand.Unfortunately there are not many Teach Yourself Yoruba books that are worth it. This one at least provides basic vocabulary and pronounciation skills.",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "got this for my daughter in NC, she is now making prefect bread. Wish she lived closer to make me some",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "As a former Alaskan, I didn't want to have to do this. But after repeatedly attempting Allman's recipes and having to throw out 8-10 cups of flour and miscellaneous ingredients nearly every time--and then comparing to Ed Wood's recipes which work flawlessly, and Lisa Rayner's very excellent Wild Bread: Hand-baked sourdough artisan breads in your own kitchen, I can't help but notice that their recipes work, where Allman's fail.I'm not a novice baker. The only thing that worked reliably was the pancakes recipe, but that can be found other places as well.If you are looking for reliable recipes and concise information about starting a sourdough and maintaining it, I recommend any of Ed Wood's books, even his very old ones. Lisa Rayner has written a fabulous tome in Wild Bread. But pass on this book.While some of the historical vignettes were interesting--not enough so to warrant the cost of the book. Check it out at your library if you must.",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "I thought it was funny that I bought this product without knowing it was a mix. I read the header very quickly and just thought it was packaged cookies. But no, it is cookie MIX and I guess I should have noticed that since it is right in the title.This is the first time I have ever tried baking with a cookie mix. If you are used to the convenience of the cookie dough that you buy wrapped up in plastic logs then you might be in for a bit of a surprise. Mixing up the dough can get VERY messy (it is extremely sticky). However, with a cookie mix like this you have a lot of flexibility in the ratio of ingredients (I like to add some extra butter to make the baked cookies more chewy). Also, this mix has really large chocolate chips in it--I love that.I removed a star for the addition of 'natural flavors' in the mix.",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "The first one I bought was defective. The DVD didn't work at all. I purchased it from Electronics Express and when I contacted them they were wonderful. They gave me an RMA number right away, Fedex picked it up the next day and a new one arrived 1 week later. This one is just fine. I really love the clarity of the picture. My only complaint is that in DVD mode, the sound isn't loud enough. I have it in my RV and with the A/C running, I can barely hear it. I solved the problem by running an audio out jack from the TV to the input on the RV stereo speaker system. It's very lightweight and easy to move around and store. A bonus for the RV. The remote isn't great, but it works just fine and the video/audio jacks and antenna input are easy to get to as is the DVD player. All in all, it's a great deal for the price.",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "I purchased this software for my 5 year old granddaughter and she loves playing it so much. She lets me play it sometimes, but she doesn't always like what I come up with. I plan to purchase other software programs for her.",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "This cd is really great.BUT ITS NOT A GAME!they're not long versons though, only 90 odd seconds each.If that Claire, also from the UK (who was disappointed with the cd) wants to get in touch, i know where you can get games with the songs you want.I'm assuming you're after all the cool songs from euromix.If so, they are on 2nd and 3rd mix games from japan.but there are also US versions available too.",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "This book drew air pretty bad. I have no idea why someone would waste their time writing it. Boy did it draw air. Do not read this book.",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "A complete waste of time. Typographical errors, poor grammar, and a totally pathetic plot add up to absolutely nothing. I'm embarrassed for this author and very disappointed I actually paid for this book.",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "This book in my opinion is biased and takes an angle of Europe that is \"clean and proper\" and fails to shed light on the rest of it. I can understand that these are \"tourist guides\" and why would anyone want to tour a country forgotten by time. However, I am a very disappointed Romanian with this book and would never use it as my reference. I have seen travel guides outlining Europe exclude Romania before, but with the precision and detail of DK's series, I was left yet again in disappointment.",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "NEGATIVE: This game does not work with OS X and requires the CD so you can't have it on multiple computers. It is slow I have to tell my daughter that it is thinking a lot, this is because it has to access the CD everytime there is a new task. You can't view the openning sequence again without throwing out the saved game files. Some of the tasks and controls are too hard and not user friendly even for adults.it CRASHES all the time.Mouse is jumpy and hard to use.POSITIVE: Some tasks are easy, possible to use, grand and beautiful.My three year has enough patience to survive the multiple trials to get this to work.",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "My three year old son was very excited to get this but after two attempts at playing it hasn't been touched since. You are not able to use the mouse through any of the games except for the \"power-up segments\" instead you are using the up-down arrows on the keyboard - too hard for him and not much fun. Very disapointed with this game and wish I could return it.",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "I loved this movie as a kid and I am so happy the powers that be have decided to release it finally! If you want to see a great 80's movie, this is it!",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "i have ordered this cd of here but it will take abit to get to me as i live in England. But i have danced and sang along to it at the arcades ive been to and i think its great if you love to dance. My favorite songs are what a feeling and in the navey!! i also like captain jack but i love them all..",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "An extremely helpful gem on a complex subject of second century religious authority and textual use. For anyone serious about this period and the interelation of cultures, this book is essential. Is it complex and detailed? Of course, it must be to argue the point. Should you buy it? Yes, unless you want to keep running back to the library. I write this only after thoroughly disagreeing with the review above.",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "2 stars of 5 for this slow dull \"classical\" 1980's style movie. This movie has a young Jason Bateman in the lead. Very very very slow and dull with a few moments of bad 1980's style music. To our relief the background music (which is very annoying) is kept to a minimum. Though it attempts to be an action/suspense movie, it achieves neither. I'd suggest skipping this movie.",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "While the movie in itself was better than i expected what i didnt expect was the \"non existent\" Thai soundtrack. While the option was on the disc menu (as well as stated on the package) the Thai soundtrack does not exist. No matter what you choose, Thai or English, English is what you get and while there are some exceptions most dubbing is ridiculous at best and the dubbing on this title is sub par. While this review covers only the first movie of the two the other may remain in plastic never to see the inside of my dvd player. Its a shame and a sham when you purchase what claims to be original and is not. Very disapointed in this offering from Tokyo Shock.",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "It's glaringly obvious that all of the glowing reviews have been written by the same person, perhaps the author herself. They all have the same misspellings and poor sentence structure that is featured in the book. Who made Veronica Haddon think she is an author?",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "I did not know this was the audio cd of the game, I thought it could be used on the playstation. Maybe the other guys are from the US or somewhere where it is actually easy to get the game,and play it,but this was all in japanese and was not compatible with my machine. I am deeply disappointed as i love the arcade game, but the Dance stage euromix (Dance Dance Revolution equivalent) is lacking in decent tracks, many are jungle-y and are difficult to dance to them. Also, most of these tracks are unheard of here and are therefore not very enjoyable. However, my favourite are Keep on moving, make a Jam, and Video Killed the Radio star. But it gets a bit pedantic if you keep playing on these tracks. If anyone is in the same situation as I am, or those of you who are lucky enough the play on the newest version, can you please let me know where I can order one? I am in dance deprivation/boredom!",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "fun easy game if you can keep it from freezing. I've reinstalled it and done everything I know to do to correct the issue. It's a shame my 4yr old really likes it.",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "Rather than scratches and insect droppings, this one has random pixelations combined with muddy light and vague image resolution. Probably the cue should have been the packaging is straight out of your street corner bootleg dealer.If you've ever seen a reasonably good condition film copy, you know the defining visuals of his film are the crystal clear lighting contrasts in black and white. The surrounding countryside and 'old home' scenes are set with early morning ground mists or the haze of memory while the events on the bridge and in the water are bright, clear, and immediate.Here everything is dull, dark, and clouded. Or, if you remember the timbre and enunciation of Captain's commands, so are the visuals.After that, it is hard to believe this award winning, critically acclaimed film's best presentation is on YOUTUBE. Somewhere \"out there\" is a DVD that comes up to the standard of a 16mm public library reel.Just none of them appear to be on Amazon.",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "This soundtrack is my favorite music of all time, hands down. The intense sadness of \"Prisoners of Fate\" (which means all the more if you've played the game) and the hope in \"A Distant Promise\" and \"Girl who Stole the Star\" have been an important inspiration to me personally throughout my teen years. The higher energy tracks like \"Chrono Cross ~ Time's Scar~\", \"Time of the Dreamwatch\", and \"Chronomantique\" (indefinably remeniscent of Chrono Trigger) are all absolutely superb as well.This soundtrack is amazing music, probably the best of this composer's work (I haven't heard the Xenogears soundtrack, so I can't say for sure), and even if you've never played the game, it would be worth twice the price to buy it.I wish I could give it 6 stars.",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "The narrative style of this work by famous founders' biographer John Morse is arrogant, flippant and frequently exaggerated. It carries the tone of the amateur Yankee historian on high, passing judgment on this Southern statesman who was neither from Boston nor a Harvard graduate. Perhaps considered penetrating for its day, it really represents nothing more than opinion today. The research is so thin that one must conclude that Morse wrote the entire manuscript essentially from memory, with little reference to the primary and secondary sources we expect of historians now. If it weren't for the fact that Morse wrote this piece 110 years ago, I'd have rated it only one star.",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "I bought this to replace a 13\" tube tv in my kitchen. What I gained was a larger screen plus relcaiming the counter space. The picture is good, and the internal DVD player is a bonus. All in all, a good purchase.",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "The text is the same as ever (I think), but the plates are markedly inferior to all previous editions. Had I known this ahead of time, I would not have purchased this volume.",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "Either 1 or 5 Stars. Depends on how you look at it.1 Star because they sent 6 feet of 2\" OD copper pipe.0 Star because they won't accept returns on it.5 stars because I figure it's actually worth $12-15/foot and since they won't take a return I figure I can sell it and make $40-50 on this deal",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "I thoroughly enjoyed Rising Sons and Daughters. I don't know of any other book that looks at Japanese society from the point of view of its young people poised as they are between their parents' age-old Japanese culture of restraint and obedience to the will of the community, and their peers' adulation of Western culture. True to form, the \"New Young\" of Japan seem to be creating an \"international\" blend, as the Ando family demonstrates in this beautifully written book of vignettes of the private lives of members of this family. Steven Wardell is clearly a talented young author, adopted for some of his schooling into this family of four teens, and thus able to view family life in Japan from the inside out. A great read!",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "i like letters from home cuz it tells a story that if you really listen you can acctually hear john michael montgomery tell his story of soldiers and all that stuffi liked it and i like punk rock and rock so it must be good if i like it",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "This is probably the best southside CD to ever come out. Pretty much every song has a guest or 2 on the track. From the late Fat Pat, to Botany Boys, Mr. 3-2, Big Steve, Chris Ward, H.A.W.K, and many more. This is how a southside CD should always be.",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "Wow, what people will do behind jealousy and revenge - there are some doors you should not open, and if you do - be prepared for what you find behind it!",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "I bought this book because we are moving to Germany and I wanted to get a good overview of all the countries in Europe that we could travel too. Unfortunately pages 457-480 on Greece are not in English - looks to be Spanish. There was some sort of printing problem! But I found the rest of the book to give good highlights of the countries.",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "Excellent product. However, they are very difficult to get on for older people. I feel like I've had a full day workout after getting them on. Also, as the day wears on, they begin to roll down from the top and create a very deep ridge in the skin. I have to wear them, so if those two difficulties could be addressed it would be such a help.",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "Light weight, space saving very attractive design. Sharp Picture, Good sound quality and quick response time. DVD playback also excellent. Only negative is its remote control. It is hard to read the functions of the keys due to color choices. The placement of the keys are almost illogical and you have to look at it carefully before each use. It almost seems like it was designed by an imbecil. The quality, the features and the price still makes this TV an excellent buy.",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "If you've played the game, you know how divine the music is! Every single song tells a story of the game, it's that good! The greatest songs are without a doubt, Chrono Cross: Time's Scar, Magical Dreamers: The Wind, The Stars, and the Sea and Radical Dreamers: Unstolen Jewel. (Translation varies) This music is perfect if you ask me, the best it can be. Yasunori Mitsuda just poured his heart on and wrote it down on paper.",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "This is an engaging a count of life of Tess a girl who at a young age washed up on the shore of the Isle of May. With no memory of the life before then, she stays with the old caretakers of the isle. After the caretakers are dead a young man, Colin Macpherson washes up on shore. Colin takes Tess back with her to his castle where he helps her uncover her past. They are opposites,but you know what they say opposites attract. This book is just one of many in the Avon True Romance series. I have read every book in the series and I know that if you like this book you love the rest. This is a great book for girls about 10 to 16 because it is still a romance novel, but not what you call a trashy romance novel. It is a great novel fokr those who are just getting into romance novels.",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "This was a easy to read book that made me want to keep reading on and on, not easy to put down.It left me wanting to read the follow on, which I hope is coming soon. I used to read a lot but have gotten away from it. This book made me want to read again. Very enjoyable.",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "These pants were way too big (looked about 2 sizes larger), and they were incredibly stiff. They would have been very uncomfortable for my daughter to wear all day.",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "i am completely satisfied in the manner my order was delivered.the shoes are just as awesome as the advertisement showed them to be.",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "My 6-year old daughter is currently sobbing in her bedroom as a result of this rotten game.She spent an hour on this game painting in pretty pictures and coloring in flowers. But halfway through the game, the program hung, and wouldn't let us leave the room or click anywhere else. Now even if we exit the game and then start it back up, we are frozen in one spot while Barbie's disembodied voice urges us to \"explore somewhere else in the castle.\"Standard software troubleshooting and rebooting didn't help. Vivendi Games' support site is \"currently disabled.\" And now I'm left with a weeping, frustrating child who doesn't understand that it is not her fault that her game won't work. I'm hoping it was just incompetent software programming that couldn't catch the bug my 6-year old caught the first time around. Or maybe they just don't care about the problems, so long as you get our 20 bucks. If you don't want a crying little girl, avoid this game!",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "I play this with my grandchildren. It teaches us both the value of a good memory and is challenging for all. You sometimes miss the most obvious. Lots of fun--tic tac toe with a twist!",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "When I got this book, I wasn't expecting much, but man was I wrong! I loved this book! Now I may not usually be tied in by a man with long blond hair wearing a kilt, but the authors really made Colin into this enchanting Highlander. Tess is a very soft heroine. While she sometimes seems too guillible, I have to remember that it is part of the story. This is one of my favorite books in the series.",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "LO QUE PENSE QUE NO ME INTERESABA SABER SOBRE EL BOX Y SUS CAMPEONES...PERO ME CAUTIVO Y LO LEI HASTA EL FINAL !AHORA SI PUEDO DISCUTIR DE BOX CON MI ESPOSO Y MIS CU\u00d1ADOS...\u00a1Y HASTA CON MI SUEGRO, QUE ES EX BOXEADOR !",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "This cereal is so sweet....yet so good for you! One taste=ADDICTION!!!! I just tried this cereal out of curiousity and I was hooked! It is an excellent breakfast choice, or just any time to eat! Especially as breakfast because you will crave more honey taste and you won't be hungry later {probably because of how much you'd eat} and it is actually sweeter and better than Honey Bunches of Oats. Cap'n Crunch Berries is an option, but this splendid cereal is SO FILLED WITH A HONEY-FILLED TASTE! I have not tried much better tasting cereal than this! Oh!",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "Trains, shapes and pegs - a winning combination, guaranteed to make both the child and the parent happy. Good starter puzzle for the 1 yr old range.",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "When you hear folks say that they don't make 'em like that anymore, they might be talking about \"BY THE SEA\". This is a very cool story about a young Cuban girl searching for idenity who stumbles into a coastal resort kitchen gig with a zen motorcycle maintenance man, three hysterical Italian chefs and a Latino fireballing right handed pitcher who plays on the team sponsored by the resort's owner. As is often the case she 'finds' herself through honest, often comical but always emotional, interaction with this sizzling roster of players. With the perfect mix of special effects, that salsa sound and flashbacks, BY THE SEA, gets 4 BIG stars from me!",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "REad most of the book while visiting my brother in Alaska. Loved it. I am going to be making my sourdough starter soon. Book is full of great stories and recipes.",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "This sound track was beautiful! It paints the senery in your mind so well I would recomend it even to people who hate vid. game music! I have played the game Chrono Cross but out of all of the games I have ever played it has the best music! It backs away from crude keyboarding and takes a fresher step with grate guitars and soulful orchestras. It would impress anyone who cares to listen! ^_^",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "I am quite sure any of you actually taking the time to read this have played the game at least once, and heard at least a few of the tracks here. And whether you were aware of it or not, Mitsuda's music contributed greatly to the mood of every single minute of the whole game.Composed of 3 CDs and quite a few songs (I haven't an exact count), all of which are heart-rendering and impressively remarkable, this soundtrack is one I assure you you will not forget. It has everything for every listener -- from fast-paced and energetic (Dancing the Tokage or Termina Home), to slower and more haunting (Dragon God), to purely beautifully composed (Time's Scar), to even some fantastic vocals (Radical Dreamers).This is one of the best videogame soundtracks out there, and surely Mitsuda's best ever. ^_^",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "When I first ordered the CD, I figured it was going to be a hip, cool daddy vibe CD. However much to my dismay it sounds like a fourth grade music class. The main jist of the CD is that there is a xylaphone playing over peoples voices trying to replicate happening party. I believe if I played this CD at a party anywhere in my neighborhood I would get laughed off the beach. Growing up a surfer in San Diego, I would not recommend this CD to any of my Southern California brothers. Honestly, when I played it I kinda of felt I was in a bad B movie. The absolutle epitimy of the CD is the last \"vibe\" Surf Cha Cha. Surfers don't CHA.",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "I bought both this and lonely planet and have used lonely planet more because this book is full of pictures but doesn't give you all the info you need. Also, I ended up buying each indiv city guide as well because this one only scratches the surface!",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "wow - this is like the most amazing album ever. Every track so rocks...specially1) E-talking2) NyLipps3) I love Techo.great job guysMusicChoice played their whole album this Saturday night..and I was jamming to it the whole time going \"wow\".one more thing, if you're not into House/Techno/electronic then you don't want none of this, cause you won't feel it.",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "This was a great book,I just could not put it down,and could not read it fast enough. Boy what a book the twist and turns in this just keeps you guessing and wanting to know what is going to happen next. This book makes you fall in love and can heat you up,it can also make you so angery. this book can make you go throu several of your emotions. This is a quick read romance. It is something that you will want to end your day off with if you read at night.",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "This is a self-published book, and if you want to know why--read a few paragraphs! Those 5 star reviews must have been written by Ms. Haddon's family and friends--or perhaps, by herself! I can't imagine anyone reading the whole thing--I spent an evening with the book and a friend and we were in hysterics reading bits and pieces of it to one another. It is most definitely bad enough to be entered into some kind of a \"worst book\" contest. I can't believe Amazon even sells this kind of thing. Maybe I can offer them my 8th grade term paper on \"To Kill a Mockingbird\"--a book I am quite sure Ms. Haddon never heard of. Anyway, unless you are in a mood to send a book to someone as a joke---stay far, far away from this one!",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "The plot is so ridiculous, I have to wonder if they even read the script before making this film. The mountain lion breaks out of his trailer - and the cars behind don't notice? The mountain lion is captured - and put in a jail cell? Get real! Utterly, completely stupid.",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "Purchased this screen last week and it came with noticeable scrapes across the top. The box it came in was gigantic with plenty of packaging material, but the screen was packaged loosely at the bottom. However, since it was in another smaller box, I'm thinking that the scraping was there to begin with, and not from shipping. Still deciding whether to go through the trouble of exchanging it since another reviewer said they had the same damage. I wouldn't want to risk getting another with the same damage and I really need a screen right now. Other than the damage, it's a very nice screen.",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "I ordered these shoes to replace the previous pair that had ripped apart at the sole. Clark said they did not make this shoe anymore, so I had to order them through Amazon. Sadly, the second pair ripped in the same place within 3 months. My son has since bought a similar pair from Sperry and they seem to be holding up much better.",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "I gave it 5 stars because my little dog had so much fun riping it apart but only took him 24 hrs to do it buy that is 23 hrs longer than other balls",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "Man, some more jammin tracks from the SUC. This is Pokey's first official record....and sh** is sooo real. Love the production, everything is real nice & screwed out. This is among the last of the great SUC records. Not to say they've fallen off....just they've downsized so much with the deaths of the screw pioneers. Sad but true. If ya love Tx rap, you've gotta get this 1. Somethin to kickback & blow big too, somethin to jam in the ride. So underrated, right here. I wish people would forget all the bullsh** on BET/MTV and check what's happening in Houston. But i guess...it's sadly almost too late. Pat's gone, hawk's gone...screw, Moe, Pimp C, Big Steve. Makes me sad. Regardless, Pokey is still alive and making new music, keeping the legacy alive. And this is a great place to start with him. Classic record. Love it, man",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "just like the title says. Warm, comfy but run a size too big. I don't wear them out as they are just for lounging, so it's not that big of a deal for me.",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "I remember getting this book so faintly that that says alot about my opinion of it. Basically, while I will entertain lots of odd ideas and theories, this book was basically silly.",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "This book is worth to keep in your collection as it does not only advise what to do with sourdough but Ruth also told you what the picture of past 100 years ago in Alaska where no stand mixer nor any civilized stuffs in kitchen, just a pot of sourdough.",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "I just don't get it - SOULWAX has been around since the 90s, when they released their \"rock\" debut (on the now defunct Almo Sounds), chock full of should-have-been radio hits, and then when while they got some attention for their \"2 Many DJs\" mash-up/remix bootlegs, when they return to a full-fledged band, as with last year's ANY MINUTE NOW, critcs & consumers alike barely took notice of that album's amazing writing, production, and sheer electro-rock power. Hopefully, \"Nite Versions\" (a cheeky title recalling when 80s bands like Duran Duran used to release \"Nite Version\" on 12\" of singles for clubs) will garner more sales and attention for SOULWAX - the songs practically leap out of the speakers to grab your neck and turn you head and make you move. Can't wait to hear what they do TIGA on his upcoming \"Sexor\" debut...?",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "I bought one of these chargers..the instructions say the lights stay on while the battery charges...true. The instructions doNT say the lights turn off when its done. Which is also true. 24 hours of charging and the lights stay on. I returned it thinking I had a bad unit.The new one did the same thing. I just kept it since it does charge...but the lights are useless since they seem to always stay on. It's a \"backup\" charger for when I manage to drain all my AAs but I wouldn't want this as my only charger.",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "This is my second bottle of sheer freesia, I just love this fragrance, its a light delicate sent, beautiful, like a summer day.",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "Wondering what the hell has happened to the moral aspect of modern American culture ? This book is a lucid, well argued explanation of the simple fact that we have become so totally focused on our individual RIGHTS that we have completely ignored, and even mocked, our personal and public responsibilities. The final response and indictment of Robert Ringer's best seller, LOOKING OUT FOR #1. This is a great time for anyone who is disgusted with the boorish state of American media, politics and discourse in general, to clear their heads for the substantial challenges that lie before us not only as Americans, but as human beings. A great book",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "If you have even casually looked into applying to law school, have already read everything there is in this book, do not waste your money, seriously!!",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "sizes are much smaller than what is recomended in the chart. I tried to put it and sheer it!. I guess you should not buy this item in the internet..it is better to go to the store and check it",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "My 6-year old and 5-year old both really enjoy this game. Has lots to do with several different animals to prepare for the parade. You get to design a float and it just endless fun! Graphics and animation are very colorful and cute. It's a winner!",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "The book was wriiten very horribly. I would never in my life recommend such a book. The stories lacked any mystery to them and did not leave me wanting to figure out who the culprit was. The only good thing was that none of the stories took up ten or twelve pages.",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "I ordered this DashMat for a specific vehicle, it was not the correct mat. I returned the original one and they sent me an exact duplicate of the wrong mat. I can't seem to get the correct one and therefore it sits in a box!!!!!!",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "I feel I have to write to keep others from wasting their money. This book seems to have been written by a 7th grader with poor grammatical skills for her age! As another reviewer points out, there is a misspelling on the cover, and I believe there is at least one per chapter. For example, it was mentioned twice that she had a \"lean\" on her house. I was so distracted by the poor writing and weak plot, that I decided to read with a pencil in hand to mark all of the horrible grammar and spelling. Please don't waste your money. I too, believe that the good reviews must have been written by the author's relatives. I will not put much faith in the reviews from now on!",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "Hotel Babylon is not just good TV...it's great TV!!!! The show features some incredible acting from Tamzin Outhwaite (formerly of EastEnders, a BBC soap) and Max Beesley (from the ill-fated movie \"Glitter\" starring Mariah Carey). The show could make for a great drama series, but I felt that it is a mix of a drama, comedy, and soap opera all mixed into a great BBC show. The show aired on BBC America for a while but didn't get around to seeing it. I can now say that I got the DVD set and all the episodes are great. The season finale was an interesting to watch.The show reminds me of Hotel which aired on ABC from 1983 to 1988. The reason...Hotel was set at a fictional San Francisco hotel as Hotel Babylon was set at a luxury five-star hotel in England.I recommend this DVD to anyone who is willing to watch a great show from the BBC.",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "After I had a DVT my doctor required me to wear compression stockings. I wore ugly white TED hose and yucky thick brown stockings. Then I found Jobst UltraSheer. They gave me the compression I needed (15-20,) but looked like regular pantyhose. Even though my blood clot has been gone for 4 years, I still buy these to wear as support stockings because they make my legs feel so nice.**Note, I have problems with the rubberized tops rolling down my thigh. I tried the Jobst adhesive, but I hated having my skin pulled all day. I bought an inexpensive garter belt and it works fine and helps keep the stockings from rolling.",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "I guess you have to be a romance novel lover for this one, and not a very discerning one. All others beware! It is absolute drivel. I figured I was in trouble when a typo is prominently featured on the back cover, but the first page of the book removed all doubt. Wait - maybe I'm missing the point. A quick re-read of the beginning now makes it clear. This has to be an intentional churning of over-heated prose for satiric purposes. Phew, so glad I didn't waste $10.95 after all.",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "i have a copy of this book and love it and can't wait til the revised version comes out in a few weeks",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "I admit that I bought this album for the title track alone. After all, had that been the only good track on this CD I still would have felt that it was worth my money.But the title track is just the beginning for this fine country offering by John Michael Montgomery. I found myself listening to and enjoying every track on LETTERS FROM HOME. Montgomery's smoother-than-silk voice is one of the finest in country music today and his straight-forward approach to his music comes through in every note. You won't want to miss this one.THE HORSEMAN",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "... My daughter and I loved the movie. She is 5 years old and it took her 2 hours to complete the game. Absolutely no challenge, and very little interaction. It is essentially just clicking on the screen to make it play the 7 or 8 scenes it has programmed. There are no games to play, nothing to figure out, nothing to do. Save your money.",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "I am disappointed in its performance. It seems underpowered and is constantly trying to read CDs, half the time unsuccessfully. I am going to try to return it to Amazon.",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "Bill Harvey has a wonderful gift of making history come alive in this book. This book awakens a sense of wonder at the possiblility of a real relationship with God as you follow the faithfulness of one little girl in ancient times. Young girls ages 5-15 will love this book. It has always been one of my most loved treasures, a real Keeper !",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "I'm reading a lot of reviews saying that this is the best 'game soundtrack' and I figured that I'd write a review to disagree a bit. This in my opinino is Yasunori Mitsuda's ultimate masterpiece. The music is timeless and I'm been listening to it for years now and its beauty simply refuses to fade.The price tag on this is pretty staggering I must say, but if you are going to buy any cd for this much money, this is the only one that I feel would be worth every penny.",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "My four year old daughter loves everything Barbie and loves the Rapunzel movie. This game is tons of fun, even for a 42 year old. We love playing it together. We love decorating all the rooms and finding the gems. What even better is, she can play it alone and I get some me time!",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "Well written chronicles of The Farm from the people who lived it. Excellent photos as well.I kept looking for a photo of me and my then-wife, but I wasn't there long enough. But shewas :-)",
+    "targets": "Positive"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "Tess Lindsay is content to be the sole occupant of a remote island but when Colin Macpherson washes ashore her life of solitude gets shaken up. Tess had always been told to fear strange men but she reluctantly strikes up a friendship with Colin. Soon Tess discovers that she has a family she had forgotten about but will she have the courage to leave the island and start a new life?The beginning of this book is very amusing and the end is decent too but the middle is a big problem. The plot loses much of it's believability mostly due to the poor characterization. All of the new characters that are introduced are one sided and their behavior lacks reason. Even Tess and Colin's development is side tracked in much the same way and their relationship seems awkward and forced. The writing does improve towards the end but it's not enough to save the book. Unless you have your heart set on reading all of the books in the series, skip this one.",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "This perfume is just AWFUL! Smells nothing like freesia.The gift recipient was not impressed. The worst is that it can't be returned!",
+    "targets": "Negative"
+  },
+  {
+    "task_name": "task493_review_polarity_classification",
+    "task_definition": "",
+    "inputs": "It clearly says on line this will work on a Mac OS system. The disk comes and it does not, only Windows . Do Not order this if you have a Mac!!!!!!!",
+    "targets": "Negative"
+  }
+]

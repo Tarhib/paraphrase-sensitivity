@@ -1,0 +1,602 @@
+[
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should subsidize space exploration<sep>Argument: Technologies developed for space exploration have lead to the development of other very valuable technologies.<sep>Keypoint: Space exploration improves science/technology",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should close Guantanamo Bay detention camp<sep>Argument: The guantanamo bay detention camp keeps those prisoners out of circulation and away from the american public making it safer for our country.<sep>Keypoint: The guantanamo bay detention camp is essential to gain intelligence",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: The vow of celibacy should be abandoned<sep>Argument: With the sexual revolution, the vow of celibacy is outdated and has little value in today's society.<sep>Keypoint: Celibacy is too pressuring/diffcult",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should ban the use of child actors<sep>Argument: Acting can be an amazing opportunity for children which could potentially lead to a full career.<sep>Keypoint: Child performers are necessary for roles",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should introduce compulsory voting<sep>Argument: Looking at the current state of politics around the world it is evident that democracy only exists through vigilance. compulsory voting would help to keep democracy alive when under threat.<sep>Keypoint: Compulsory voting will cause more people to become interested in politics",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should legalize cannabis<sep>Argument: Cannabis has been shown to provide pain relief in chronically ill patients, legalization would help ease their suffering.<sep>Keypoint: Alcohol and tobacco are more harmful drugs yet remain legal",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should legalize cannabis<sep>Argument: Marijuana has proven medical benefits for patients suffering from diseases such as cancer, aids, and glaucoma.<sep>Keypoint: Cannabis is safe/healthy/pain-relief",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should prohibit women in combat<sep>Argument: With modern equipment there is no difference between the abilities of males and females in combat roles therefore we should allow women in combat<sep>Keypoint: Women can overcome differences and be just as capable in combat",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should subsidize space exploration<sep>Argument: We should because we can still learn so much about space.<sep>Keypoint: Space exploration can help in colonizing the resources/lands of other planets",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should fight urbanization<sep>Argument: It leads to the destruction of nature and our ecosystem<sep>Keypoint: Urbanization harms the environment",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should abolish intellectual property rights<sep>Argument: Ip should remain and/or be reformed, as they offer essential legal and commercial protections for the inventors or rights holders.<sep>Keypoint: Intellectual property rights incentivize creativity/innovation",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should fight for the abolition of nuclear weapons<sep>Argument: The abolition of nuclear weapons is a hugely important goal on the path to world peace.<sep>Keypoint: Nuclear weapons can fall into the wrong hands",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should adopt atheism<sep>Argument: Without belief in a god, what is to stop people from being immoral and treating others poorly?<sep>Keypoint: People should choose for themselves whether atheism should be adopted",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should adopt libertarianism<sep>Argument: Libertarianism is the most free way for people to live.<sep>Keypoint: Libertarianism increases happiness/fulfilment",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should abolish intellectual property rights<sep>Argument: Intellectual property rights supports the idea of exclusivity to a concept or idea. limiting what others can do with a similar idea is not fair and should not be supported.<sep>Keypoint: Intellectual property rights waste money",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should adopt libertarianism<sep>Argument: It would give people more liberty and freedom to live their lives the way they want it as long as long as they were not endangering other people<sep>Keypoint: Libertarianism increases economic growth",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should legalize cannabis<sep>Argument: Cannabis is no worse than alcohol, which has been legal for years, it's a waste of money to enforce a pointless law.<sep>Keypoint: Cannabis is safe/healthy/pain-relief",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should ban human cloning<sep>Argument: Cloning will restrict the gene pool, reduce genetic diversity and and encourage recessive traits, many of which lead to illness and abnormalities.<sep>Keypoint: Cloning is unsafe",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should abolish capital punishment<sep>Argument: Some crimes are so heinous that the only just punishment is the death penalty.<sep>Keypoint: The death penalty is acceptable in cases of severe crimes",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should abolish capital punishment<sep>Argument: Capital punishment is the most fitting retribution for heinous crimes such as serial killings or child rape - and sometimes even it isn't enough.<sep>Keypoint: The death penalty helps the victim/their family",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: The vow of celibacy should be abandoned<sep>Argument: It is outdated and as we live in modern world, should be banned as once.<sep>Keypoint: Celibacy is outdated",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should fight urbanization<sep>Argument: Urbanization allows easier access to essential services such as healthcare and education<sep>Keypoint: Urbanization benefits the economy",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should introduce compulsory voting<sep>Argument: People being forced to vote when they don't wish to will distort the results with unresearched and made-up candidates that they begrudgingly vote for.<sep>Keypoint: Compulsory voting can cause people to vote in an uninformed/random manner",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should subsidize journalism<sep>Argument: Subsidizing journalism would give the government control over it<sep>Keypoint: Journalism is like every other business and if it is not sustainable it should fail",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should abolish intellectual property rights<sep>Argument: Intellectual property rights should not be abolished as they provide security and protection to inventors to stop their hard work and financial investment being stolen and losing their just rewards<sep>Keypoint: Intellectual property rights protect against stealing",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should subsidize journalism<sep>Argument: Journalism must be subsidized by democratic governments to combat fake news propagated by corporations who don't have people's best interests in mind<sep>Keypoint: Journalism is important to information-spreading/accountability",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should adopt libertarianism<sep>Argument: Libertarianism would increase crime because the police would not have enough money to operate effectively.<sep>Keypoint: Libertarianism removes essential laws/infrastructure/government services",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should end mandatory retirement<sep>Argument: People who have gained a lot of wisdom and experience are an asset to any company and if they are perfectly healthy and wanting to continue to share their knowledge, they should have that option.<sep>Keypoint: A mandatory retirement age decreases institutional knowledge",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should prohibit women in combat<sep>Argument: Women are more likely to be taken captive and sexually abused.<sep>Keypoint: Women soldier capture is a big concern",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should adopt atheism<sep>Argument: We are a free country and are allowed to believe in our god if we want to. adopting a non-belief goes against the ability to choose our religion and that goes against the founding of our country.<sep>Keypoint: Atheism lacks morality",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should legalize prostitution<sep>Argument: More people could consider it a viable choice of job if it's seen as legal which is morally corrupt.<sep>Keypoint: Selling one's body is immoral",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: The vow of celibacy should be abandoned<sep>Argument: Celibacy allows a priest to concentrate on his job and his congregation without the complications that come with having relationships and families to deal with.<sep>Keypoint: Celibacy is a strong religious belief",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should legalize prostitution<sep>Argument: Legalizing prostitution would allow the government to regulate prostitution and make it safer.<sep>Keypoint: Legalizing sex work boosts the economy",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should adopt atheism<sep>Argument: Religion is the moral center of many cultures<sep>Keypoint: People should choose for themselves whether atheism should be adopted",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should adopt atheism<sep>Argument: People should be able to believe whatever they want and not be forced into atheism.<sep>Keypoint: Atheism lacks morality",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: Assisted suicide should be a criminal offence<sep>Argument: Many people face a cruel and protracted period of suffering before their death so with compassion they should be helped therefore assisted suicide should not be a criminal offence.<sep>Keypoint: People should have the freedom to choose to end their life",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should adopt libertarianism<sep>Argument: Libertarianism would stop people from being able to progress and make the poor even poorer while the rich do fine.<sep>Keypoint: Libertarianism harms minorities/those who are worse off",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should legalize prostitution<sep>Argument: More people could consider it a viable choice of job if it's seen as legal which is morally corrupt.<sep>Keypoint: Legalization will lead to more sexually transmitted diseases",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should adopt libertarianism<sep>Argument: Libertarianism goes against basic and moral principles. adopting libertarianism will undoubtedly lead us to the debacle. the laws will not be respected<sep>Keypoint: Libertarianism harms economic growth",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should abandon marriage<sep>Argument: Most marriages end in divorce, which causes an economic hardship on both parties. it makes more financial sense to not get married in the first place<sep>Keypoint: Most of the advantages of marriage are achieved by a monogamous relationship",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should prohibit women in combat<sep>Argument: Women should be given the opportunity to serve their country if they choose to<sep>Keypoint: There should be equality between men and women.",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should legalize sex selection<sep>Argument: Families deserve the right to choose the sex they are most comfortable raising.<sep>Keypoint: It is within the freedoms of the parents to select the sex of the child",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should adopt atheism<sep>Argument: The constitution guarantees freedom of religion<sep>Keypoint: Atheism lacks morality",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should close Guantanamo Bay detention camp<sep>Argument: Guantanamo bay undemocratically burdens us citizens in terms of both liberties and finances<sep>Keypoint: Detainees have the right to trial in us courts",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should adopt atheism<sep>Argument: Wherever there's strong religious beliefs there's hatred of other religions, war and killing, the world would be a much better and safer place if we all started adopting atheism.<sep>Keypoint: Religions are immoral and people should not follow them",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should ban human cloning<sep>Argument: Human cloning should not be banned a sit can be valuable in medicine, for transplantation and experimentation<sep>Keypoint: Cloning promotes science/research",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should prohibit women in combat<sep>Argument: We should not prohibit women in combat, if they meet all other requirements and pass fitness tests, gender is irrelevant<sep>Keypoint: Women should be accepted as long as they pass the tests",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should legalize sex selection<sep>Argument: This should be banned as it is immoral.<sep>Keypoint: It is unethical/unhealthy for parents to intervene",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should abolish capital punishment<sep>Argument: Some criminals are too dangerous and have to be dealt with effectively, and capital punishment is the only choice.<sep>Keypoint: The death penalty helps the victim/their family",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should subsidize space exploration<sep>Argument: Government should keep money for space exploration to find new locations to live and/or remove dangerous waste from earth.<sep>Keypoint: Space exploration can help in colonizing the resources/lands of other planets",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should abolish intellectual property rights<sep>Argument: We need to do away with intellectual property rights so it doesn't slow down innovation<sep>Keypoint: Intellectual property rights harm creativity/innovation",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should ban the use of child actors<sep>Argument: Using child actors is exploitation, it prevent children from having a childhood, children will not chose this for themselves they are pushed into it by parents wanting their 5 minutes of fame and the money.<sep>Keypoint: Child performers are at risk of exploitation",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should ban the use of child actors<sep>Argument: They may miss out on other things like schooling<sep>Keypoint: Child performers are at risk of exploitation",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: Assisted suicide should be a criminal offence<sep>Argument: Assisted suicide is another type of murder.<sep>Keypoint: Assisted suicide allows people to solicit someone to die to their own benefit",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should legalize prostitution<sep>Argument: Prostitution leads to more women getting raped, beaten , mentally abused and killed.<sep>Keypoint: Legalization will lead to more sexually transmitted diseases",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should ban the use of child actors<sep>Argument: Acting is an exhausting profession and deprives children of their childhood<sep>Keypoint: Child performers are losing their childhood",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should subsidize space exploration<sep>Argument: It costs too much money to send space ships to other planets<sep>Keypoint: Space exploration is expensive",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should abolish intellectual property rights<sep>Argument: Intellectual property rights should be protected, as intellectual property is the same as physical property.<sep>Keypoint: Intellectual property rights incentivize creativity/innovation",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should subsidize space exploration<sep>Argument: Space exploration subsidizes should be stopped as the millions of dollars being spent on this exploration could be used to help the millions of people living in the united states<sep>Keypoint: There are issues more important to fund than space exploration",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should subsidize journalism<sep>Argument: If journalism is funded by the government the government will regulate the news<sep>Keypoint: Government intervention has the risk of inserting bias/harming objectivity",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: The vow of celibacy should be abandoned<sep>Argument: Pledging yourself to a celibate life as a way to honor a commitment to god is one of the most amazing sacrifices a person can make. it shows true devotion to god and should be commended.<sep>Keypoint: Celibacy allows a priest to focus on god",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: The vow of celibacy should be abandoned<sep>Argument: The vow of celibacy should not be abandoned because the vow is scared and does not harm anyone that does not believe in the vow.<sep>Keypoint: Celibacy allows a priest to focus on god",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should abolish intellectual property rights<sep>Argument: We shouldn't abolish intellectual property rights because everyone has the right to be creative with their thoughts<sep>Keypoint: Intellectual property rights protect against stealing",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should prohibit flag burning<sep>Argument: Flag burning should be prohibited because it is a desecration of the flag and should be illegal<sep>Keypoint: Flag burning is an inflammatory act",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should end mandatory retirement<sep>Argument: We should end mandatory retirement because it should be up to each individual what age they feel they are unable to work any longer<sep>Keypoint: A mandatory retirement age decreases institutional knowledge",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should subsidize space exploration<sep>Argument: We learn more about science and our environment/ universe with space exploration. this also creates more jobs.<sep>Keypoint: Space exploration unravels information about the universe",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should legalize cannabis<sep>Argument: Cannabis can be used effectively for medicinal purposes to provide relief from sever medical conditions. legalizing cannabis would reduce the amount of criminal activities and make our streets safer.<sep>Keypoint: Cannabis is safe/healthy/pain-relief",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should legalize prostitution<sep>Argument: Prostitution should be legalied so women can work in safe spaces rather than be at risk working on the streets<sep>Keypoint: Legalizing sex work will make the profession safer for women",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should ban the use of child actors<sep>Argument: The use of child actors shall be banned because fame at a young age rarely results in a normal healthy life<sep>Keypoint: Child performers tend to develop problems later in life",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should fight urbanization<sep>Argument: Urbanization can cause an increase in crime rates and pollution<sep>Keypoint: Urbanization causes crime",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should legalize sex selection<sep>Argument: There is nothing wrong with a family wanting a specific sex when they have a child. this should be supported and families should be helped in any way to achieve their desired result.<sep>Keypoint: Sex selection makes the family more happy/complete",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should prohibit women in combat<sep>Argument: Women can be as physically capable as men and because they think differently to men can bring a different perspective that could be invaluable in combat.<sep>Keypoint: There should be equality between men and women.",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should end mandatory retirement<sep>Argument: A worker should not be forced to retire if he feels he can still adequately produce for his employer.<sep>Keypoint: A mandatory retirement age decreases institutional knowledge",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should subsidize space exploration<sep>Argument: We should not not subsidize space exploration since all that money could be used to improve earth.<sep>Keypoint: There are issues more important to fund than space exploration",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should abolish capital punishment<sep>Argument: Capital punishment can influence better behavior<sep>Keypoint: The death penalty prevents crimes",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should fight urbanization<sep>Argument: Urbanization destroys valuable green space and contributes to the planet's ever growing pollution problem.<sep>Keypoint: Restrictions on migration would benefit people in the rural areas economically/socially",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should legalize sex selection<sep>Argument: If we gave people the right to choose the sex we will have very few females in our world. they most likely would choose a boy. let god be the creator of the child and we should never intervene.<sep>Keypoint: Sex selection can lead to gender imbalance",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should adopt atheism<sep>Argument: Everyone should adopt atheism because we have moved away from ancient times and explanations for our existance and science can explain how the universe came to be.<sep>Keypoint: Science can adequately explain the universe",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should ban private military companies<sep>Argument: Private military companies provide additional soldiers in places where it is necessary<sep>Keypoint: Private military companies can supplement regular armies in specific tasks that armies cannot, or do not want, to do",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should ban human cloning<sep>Argument: Having a baby is a gift from god in which we are all individually unique and the practice of human cloning should be banned.<sep>Keypoint: Cloning is unnatural",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should prohibit women in combat<sep>Argument: As long as women are fully trained there are many roles that they can do equally as well as men. the main criteria for combat should be fitness not gender.<sep>Keypoint: Women are an asset in combat",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should subsidize space exploration<sep>Argument: Space exploration is a waste of money that could be used to feed people<sep>Keypoint: Space exploration can be carried by the private sector",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should subsidize space exploration<sep>Argument: Space exploration must be supported because helping us, humans to keep our planet earth safe and secure.<sep>Keypoint: Space exploration can help in colonizing the resources/lands of other planets",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should subsidize space exploration<sep>Argument: Space will one day be an important resource so we need to further explore it.<sep>Keypoint: Space exploration improves science/technology",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should ban human cloning<sep>Argument: We have no right to play god, especially if the science falls into the wrong hands, we could end up creating a frankenstein's monster.<sep>Keypoint: Cloning is unnatural",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should prohibit women in combat<sep>Argument: We should prohibit women in combat because of lack of strength and endurance to do the job that is needed.<sep>Keypoint: Women in combat can be a distraction or harm the function of the military",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should end mandatory retirement<sep>Argument: We should end mandatory retirement because it discriminates against people due to their age, which is beyond their control.<sep>Keypoint: A mandatory retirement age decreases institutional knowledge",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should subsidize journalism<sep>Argument: Subsidizing journalism only succeeds in propping up weak and poorly run organizations which otherwise would soon fail<sep>Keypoint: Journalism is like every other business and if it is not sustainable it should fail",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should ban human cloning<sep>Argument: Human cloning could allow for perfect matches when organ donation is needed.<sep>Keypoint: Cloning can be used for organ replication",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: Assisted suicide should be a criminal offence<sep>Argument: People should be allowed to die with dignity if they choose to.<sep>Keypoint: Assisted suicide gives dignity to the person that wants to commit it",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should legalize sex selection<sep>Argument: People being able to outwardly choose how they feel on the inside is important<sep>Keypoint: Sex selection allows for better family planning",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should ban the use of child actors<sep>Argument: Who or what would they use instead of a child actor?as long as the child works regular hours and still goes to school what is the problem?<sep>Keypoint: The parents should decide for their child",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should adopt atheism<sep>Argument: We should not adopt atheism, religion is hugely important to many people. it can provide them with many positive influences including purpose, morals, guidance, and comfort in the hardest of times.<sep>Keypoint: People should choose for themselves whether atheism should be adopted",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should legalize sex selection<sep>Argument: There seems to be no harm to wanting to choose the sex of your baby, particularly if there are hereditary diseases which affect your family that could be stopped by choosing one sex over the other.<sep>Keypoint: It is within the freedoms of the parents to select the sex of the child",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should adopt libertarianism<sep>Argument: Libertarianism will remove too much interference from government in peoples lives and allow for more freedoms.<sep>Keypoint: Libertarianism increases economic growth",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should subsidize journalism<sep>Argument: Even the appearance of control through subsidies destroys the credibility of newspapers.<sep>Keypoint: Government intervention has the risk of inserting bias/harming objectivity",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should adopt libertarianism<sep>Argument: Libertarianism believe in freedom and autonomy we should adopt it<sep>Keypoint: Libertarianism increases happiness/fulfilment",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: Homeschooling should be banned<sep>Argument: Homeschooling can lead to a better learning outcome for many children who struggle in the traditional classroom.<sep>Keypoint: Parents will have more ability to pay-attention/educate their child",
+    "targets": "False"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: We should adopt libertarianism<sep>Argument: Libertarianism allows for freedom of the individual and open expression<sep>Keypoint: Libertarianism increases individual freedom/liberties",
+    "targets": "True"
+  },
+  {
+    "task_name": "task1285_kpa_keypoint_matching",
+    "task_definition": "",
+    "inputs": "Topic: Assisted suicide should be a criminal offence<sep>Argument: Many people are suffering terribly but are physically incapable of dying on their own<sep>Keypoint: Assisted suicide reduces suffering",
+    "targets": "True"
+  }
+]

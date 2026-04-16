@@ -1,0 +1,602 @@
+[
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: The summer meetings at Longchamp (venue of the Prix de l'Arc de Triomphe), Auteuil, and Chantilly are as elegant as Britain's Ascot. Sentence 2: Britain's Ascot should be considered an elegant affair.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: Much of our town's prosperity comes from these mines. Sentence 2: The mines brought a lot of money to our town.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: A fair sight it was.  Sentence 2: The eye withered at the looks of it.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: ' All of President Clinton's untruths, all of his lying under oath, if you will, about an extramarital relationship does not subvert the Constitution (Schumer). Sentence 2: The Constitution clearly states that one must resign if they maintain any extramarital relationships.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: In an attempt to counter a threat from the Saracen Muslims, a new potent religious force from the East, the Byzantine army forcefully enlisted the men of the islands. Sentence 2: The Saracen Muslims would have easily taken over Byzantium if not for the draft.",
+    "targets": "no"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: Deborah Hankinson has brought to the issue of civil legal services to the poor the same passion she brings to her role as judge, Texas Supreme Court Chief Justice Thomas R. Phillips said.  Sentence 2: Hankinson has brought the issue of civil legal services to the poor.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: Mountainous Madeira, with its unique network of levada trails , is perfect for walkers of all ages and abilities. Sentence 2: A great place for hikers of all ages and abilities is mountainous Madeira, with its one-of-a-kind network of levada trails.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: On this measure, the Dow Jones industrial average of 6,000 today is only 60 percent of the DJIA of 30 years ago, when it hit 1,000. Sentence 2: The Dow is easily compared to 30 years ago.",
+    "targets": "no"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: i think that's about it you too Sentence 2: You as well, that's what I think.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: 'Tell them not to touch anything.' Sentence 2: Tell them they cannot touch anything in the gift shop.",
+    "targets": "no"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: The ancient library of Alexandria founded by Ptolemy I was said to be the greatest collection of manuscripts in the ancient world comprising some 70,000 items. Sentence 2: There were around 70,000 items in the ancient library of Alexandria.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: uh are you big into lawn and garden work Sentence 2: And you hate being outside of the house.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: Flitterman-Lewis told the Daily Targum that she was not given an opportunity to defend or explain her behavior and that There's no evidence beyond hearsay that I'm incompetent. Sentence 2: She said that there was only hearsay to provide evidence of her incompetence.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: I believe a speck of dust would have caused him more pain than a bullet wound.  Sentence 2: I believe dust would hurt him more than a bullet.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: Many Zimbabweans, and many friends of this country, hope he will pause and rethink his positions on the land issue, the economy and democracy, it concluded. Sentence 2: Zimbabweans do wish to see a change in the ideas of land issues, economical stances, and the state of their nation's government.",
+    "targets": "no"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: so that's yeah that's one of the that's one of the ways that we do it you you also have uh CODA Sentence 2: CODA is another great option we are considering trying.",
+    "targets": "no"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: Their religion included elements of Hinduism such as Shiva's phallic lingam and his sacred bull, Nandi, before the Brahmanic Indo-Aryans arrived. Sentence 2: Their religion was compatible with many other religions.",
+    "targets": "no"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: The friendly cooperation that characterizes civil societies is a pale shadow of the love that inspires great self-sacrifice. Sentence 2: The friendly cooperation that characterizes civil societies requires selfishness.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: But he managed to squint across it, upwards toward what was happening in the cracked dome. Sentence 2: He only managed to see a small glimpse of what was happening before his view was blocked again.",
+    "targets": "no"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: To everyone's surprise, New Orleans became the stage for the most glorious, indeed the only, American victory of the whole conflict. Sentence 2: Everyone thought that a place like Nashville or Georgia would be the place for a winning showdown.",
+    "targets": "no"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: make sure that they didn't have to do it again  make hot dogs or some potato chips or Sentence 2: Make sure to have steaks and potatoes.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: An Analysis of the Potential for Cream Skimming in the U.S. Sentence 2: This is a novel written by Pete Jacobson.",
+    "targets": "no"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: Schoolhouse ... right here ... he mouthed. Sentence 2: There is a schoolhouse.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: The jazz and popular music scene is dominated by Filipino performers of very high quality. Sentence 2: Popular and jazz music has the majority of its performers as Mexicans in the area.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: On its  riviera  along the southern coast of Grande-Terre, there are a number of private discotheques and rural nightclubs in addition to the hotel lounges. Sentence 2: There are a variety of activities located on the southern coast of Grand-Terre.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: The two stories further illustrate the unease, even hostility, that blacks have tended to feel about their folklore, and about black history  In That I Had the Wings, Riley, a young black boy Ellison uses in several stories, hates his Aunt Kate and wishes she had died back in slavery times; in Flying Home, the black pilot who seeks escape hates the black farmer who rescued him after his crash. Sentence 2: The two stories show how some blacks hate other blacks.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: oh DSEG defense systems and electronics group Sentence 2: DSEG is not a group that works with electronics.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: steam or momentum and you don't realize it you know it just piles up Sentence 2: You always know that it is piling up.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: Johnny was smiling a little just as he had back in Tubacca in Topham's office before the race. Sentence 2: In Tubacca, Johnny had been smiling a little.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: It is not in your possession?  Sentence 2: So you do have it?",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: They stood again, tips to the sky and left hands out in salute. Sentence 2: They were waving their right hands.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: Kids are extremely resilient, and their emotional and intellectual development can be normal even if their early childhoods are distressed. Sentence 2: Distressed early childhoods will not necessarily damage the emotional development of children.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: A guided boat trip will also give an excellent introduction, displaying in leisurely fashion ' and with informative commentary ' sites including the Eiffel Tower, the Palais de Chaillot and Trocad??ro Gardens, the Grand and Petit Palais, the Palais Bourbon, the Louvre, Notre-Dame, and of course many of the beautiful bridges. Sentence 2: Commentary on the Eiffel Tower can be received on guided boat trips.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: He was evidently in a state of overmastering fear. Sentence 2: He let his fear overcome him and never managed to master it.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: If God spare my life, Tyndale once vowed to an educated friend, ere many years I will cause a boy that driveth the plough to know more of the Scripture than thou doest. Sentence 2: Tyndale bartered his captor.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: All of the western mines are now closed due to water collapses or weakened tunnels. Sentence 2: The western mines are open and accessible.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: oh that's quite reasonable Sentence 2: That's a good estimate for the area, is there a discount on it?",
+    "targets": "no"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: Bent Waters is a is a very nice little place nice little base out in the country Sentence 2: Bent Waters is very quiet and serene in its environment.",
+    "targets": "no"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: The vertical structure of REMSAD covers the whole troposphere from the surface up to about 15 km. Sentence 2: The horizontal structure does not cover the surface.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: They're frequently found at Sea World, performing in shows whose dialogue will not be quoted later at dinner. Sentence 2: The shows at Sea World are inappropriate for many people.",
+    "targets": "no"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: It will be pointed out again and again that Bradley is just as awkward a campaigner as Gore. Sentence 2: Both Bradley and Gore needed to practice so they could campaign better.",
+    "targets": "no"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: requesting access to certain records relating to our study, restating our authority for inspecting the records, and the reason for our inspection. Sentence 2: Certain records relating to our study had access requested to them.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: The landscape of the valley changed dramatically over the next 200 centuries. Sentence 2: After 200 centuries, the valley's landscape was changed.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: Following the Act of Union with England in 1707, the castle lost its strategic importance but later, in Victorian times, experienced a rebirth. Sentence 2: The Act of Union with England made the castle even more important.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: Wage and price controls then in effect prevented employers from giving raises, but because the government regarded health insurance as a tax-free benefit, employers used it to fatten compensation packages for workers. Sentence 2: Employers are taxed for health insurance and hate to pay for it.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: If it could, the auditors should extend the audit steps and procedures, as necessary, (1) to determine if the abuse occurred and (2) if so, to determine its effect on the audit results. Sentence 2: The auditors should extend the audit steps.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: Clinton openly criticizes Al Gore's political skills and privately claims that he could do a better job campaigning than Gore has. Sentence 2: Clinton thinks Al Gore is not a skilled politician.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: okay you know like how uh these two there was like three continents that were always fighting with each other Sentence 2: There were three continents which continually fought with one another.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: and my wife is from Plains if you know where Plains is Sentence 2: My wife has never been to Plains before.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: The Globe 's circulation is rising fast. Sentence 2: Subscription numbers for The Globe are going up.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: This kid. Sentence 2: This kid is bad.",
+    "targets": "no"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: The town itself is a rather straggly place with a modern town hall and no identifiable center. Sentence 2: The town is confusing to navigate because it doesn't have a center.",
+    "targets": "no"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: She was very much put out about it.\" Sentence 2: She was put out by it and was upset.",
+    "targets": "no"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: An audit report is improved when it provides sufficient contextual sophistication to reflect an understanding of the issues and an awareness of the external environment, including sensitivity to relevant trends. Sentence 2: With enough contextual sophistication, the audit report is improved.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: Seven popes reigned in Avignon from 1309 until 1377, followed by three renegade popes. Sentence 2: Popes ruled in Avignon during the 14th century.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: Thousands keep their own boats here year-round. Sentence 2: Hundreds of cruise ships are kept here year-round.",
+    "targets": "no"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: This is getting all too close to me. Sentence 2: It isn't close to me at all.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: oh yeah it's so it it's so hard and and it's so hard to compete and and that's not one of the things that's gonna make the people like yourself who are just graduating from colleges you know or out across the country wanna go jumping into a an education field when the when there's you can almost double your pay in almost any other field you know for as a as a entry level Sentence 2: Education is one of the top paying fields.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: oh wow well we're only about two hours from there yeah Sentence 2: We are a few minutes away.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: The car park from the A5091 offers the shortest route to the falls. Sentence 2: The car park from the A5091 is the closest to the falls.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: yeah i hear that's pretty good Sentence 2: I heard La La Land was a pretty good movie.",
+    "targets": "no"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: He put both hands to his middle where more than one of the pile-driver knocks had landed, and tried to understand what was happening. Sentence 2: He put his hands to his head, as he understood exactly what just happened.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: Though you'd never guess it, the French fought bloody battles on La Savane against the English and Dutch. Sentence 2: La Savane is the site of many French battles.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: yeah  but it's it's  nah you don't count on Social Security but it's it's that's what i'm saying they need to do something else Sentence 2: There is no security in social security.",
+    "targets": "no"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: Pass the yellow-painted church of San Giorgio to the lighthouse (faro) at the end of the government-protected Promontory Monte Portofino for a superb view along the coast. Sentence 2: You may find a breathtaking view of the coast past Promontory Monte Portofino.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: requiring review by the Office of Management and Budget, Office of Information and Regulatory Affairs (OIRA). Sentence 2: I require this review because without it I cannot legally work for your company.",
+    "targets": "no"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: Initiating discussions on information security risks with business managers and conducting defined risk assessment procedures. Sentence 2: We are initiating discussions about IT risks with managers.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: um-hum that's the one Sentence 2: No, that's not the one.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: On the Adriatic, Pesaro honors its native son Rossini from mid-August to late September. Sentence 2: Rossini is honoured  from August to September.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: uh even though i may have them from sixth grade on up through uh grandmothers Sentence 2: I have friends from age 10 to 95.",
+    "targets": "no"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: On the north side of Les Halles, another monument of the Renais?\u00adsance period, although decidedly Gothic in silhouette, is the church of Saint-Eustache, remarkable for its beautiful stained-glass windows over the choir. Sentence 2: The church of Saint-Eustache has beautiful stained-glass windows depicting the resurrection of Jesus.",
+    "targets": "no"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: Just off the northeast corner of the Diwan-i-Am, the harem had its very own mosque, Nagina Masjid, Hindu temple, and between the two a bazaar where merchants sold silks and jewels. Sentence 2: The vendors sold jewelry made out of gold, silver, and copper.",
+    "targets": "no"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: My hunch is that Oprah will win over even the cattlemen, eventually. Sentence 2: I don't think Oprah will never win ranchers over.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: At the first, Brock, under the guise of fairness, slings enough mud to drown a Bangladeshi village. Sentence 2: Brock could drown a Bangladeshi village with all that mud.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: I believe you, said the old gentleman, chuckling, and pinched her ear in high good-humour. Sentence 2: The old gentleman chuckled and then pinched her ear.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: Outside of the town's banquet hall, a group of the marauders gathered the remaining villagers. Sentence 2: The marauders rounded up the villagers to kill them.",
+    "targets": "no"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: Broadcasters are required to accept ads for candidates, but not for issues. Sentence 2: Ads for candidates must be accepted, but ads for issues are not.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: At the end of the 12th century, the Turks  Sultan Mohammed of Ghur and his Mameluke (slave) General Qutb-ud-din Aybak seized Ghazni in 1173 and invaded India. Sentence 2: India was conquered by the Turks.",
+    "targets": "no"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: With Lydia defeated, the Greek coastal cities lay open to the Persians, who swiftly incorporated them into their empire. Sentence 2: Some Greek citizens weren't welcoming to the Persians.",
+    "targets": "no"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: Just as we thought, said Sir James. Sentence 2: Sir James said it was totally different than they thought it would be.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: uh we've got lots of Mobil Sentence 2: We have more Mobil than we need.",
+    "targets": "no"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: Napoleon Bonaparte, with his seductive ideas of Italian  independence,  was welcomed after driving out the Austrians and Spanish in 1797. Sentence 2: Napoleon Bonaparte's radical ideas forced him into exile.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: Reservations recommended. Sentence 2: make reservations now to save money.",
+    "targets": "no"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: There's a good time coming once the old woman is dead and out of the way.  Sentence 2: There are dark days ahead, once the old woman is dead.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: In 1266, they financed the mercenary army of Charles d'Anjou to defeat the imperial forces and take the Sicilian throne. Sentence 2: They hired solders to defeat opposing forces.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: Few outside of the Voth tribes knew what the scars meant, but Jon was one of those few. Sentence 2: He himself had many scars.",
+    "targets": "no"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: In 1603 James VI of Scotland was thus crowned James I of England, marking the Union of the Crowns. Sentence 2: James could not be king of both England and Scotland at the same time, so in 1603 he was forced to choose between them.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: Good luck to you both!\" Drew found himself laughing as he followed Hamilcar to the rear of the building. Sentence 2: Drew followed Hamilcar beacuse he didn't know where to go.",
+    "targets": "no"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: To critics who construe this as an attack on abortion rights, PK's defenders paraphrase the liberal slogan that NOW famously applied to  If you don't like Promise Keepers, don't marry one. Sentence 2: Liberals were not pleased to have their slogan used by those seen as attacking abortion rights.",
+    "targets": "no"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: but um no coaching yeah that's all right Sentence 2: That's okay, but no coaching.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: Only a few installations have required the relocation of the air preheater. Sentence 2: Relocating the air preheater often damages the unit.",
+    "targets": "no"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: After she and a Globe editor checked into a $400 a night suite at a hotel near Frank's office, Suzen went out for the evening. Sentence 2: Suzen planned to visit a nightclub after checking in at the hotel.",
+    "targets": "no"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: 1Information  A Model to Help Managers Decrease Sentence 2: This model helps managers increase savings.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: i've got all my gas cards because i don't want to carry money around i'll do that Sentence 2: I've had a lot of bad experience with carrying money around.",
+    "targets": "no"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: The two took up their quarters at the inn in Gatehouse. Sentence 2: The two were staying in a room at the Gatehouse Inn.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: In a country with a century of national unity and the scalding experience of Mussolini's fascism, sports seem almost the only activity that can inspire any semblance of patriotic fervor in Italians. Sentence 2: Italians are generally not very patriotic outside of sports.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: Through much of the 1980s and early 1990s, federal deficits absorbed funds saved by households and businesses and reduced overall national saving available to finance private investment (see figure 2.2). Sentence 2: Federal deficits reduced the country's savings rate.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: but you actually enjoy it huh Sentence 2: since you hate everything about it",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: yeah and see i don't know that and it well you know i was real impressed with his handling of this i know that Sentence 2: The way he took care of this was impressive.",
+    "targets": "yes"
+  },
+  {
+    "task_name": "task199_mnli_classification",
+    "task_definition": "In this task, you're given a pair of sentences, sentence 1 and sentence 2. Your job is to determine if the two sentences clearly agree/disagree with each other, or if this can't be determined. Indicate your answer as yes or no respectively.",
+    "inputs": "Sentence 1: In the frame game, nuance is almost always a loser. Sentence 2: Nuance is great.",
+    "targets": "yes"
+  }
+]

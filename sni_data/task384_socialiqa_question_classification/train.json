@@ -1,0 +1,122 @@
+[
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Kendall ran back and thanked Lee for helping her find the dog. \n Answer: grateful \n Question: How would you describe Kendall?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Cameron sold many of Sasha's coins at good prices to the people. \n Answer: wanted to get more money \n Question: Why did Cameron do this?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Skylar knows Cameron is going through a rough time. Cameron recently became homeless, the shelter offers assistance with helping get people back on their feet. \n Answer: The shelter will help Cameron find a job and new place to live \n Question: What will happen to Cameron?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Tracy just moved to the dormitory and Tracy started school in late fall. \n Answer: unpack her stuff \n Question: What will Tracy want to do next?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Aubrey brought snacks for himself and everybody during the picnic. \n Answer: has so many friends \n Question: How would you describe Aubrey?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Lee and Alex went through a lot that day. Lee laid his head on Alex's shoulder. \n Answer: be comforted \n Question: What will Lee want to do next?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Carson surprised Kendall with a party after Kendall told him he hated surprises. \n Answer: embarrassed for not listening \n Question: How would you describe Jordan?",
+    "targets": "False"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Ryley is in Skylar's class in college and they have known each other for a long time. \n Answer: go to lunch with Riley \n Question: What will Others want to do next?",
+    "targets": "False"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: casey saw aubrey was struggling, so casey asked aubrey to accept their help. \n Answer: accept casey's help \n Question: What will Aubrey want to do next?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Cameron took their rest after a long day at work with others. \n Answer: rest up for the next day \n Question: Why did Cameron do this?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Jordan took Kendall's phone away to prevent her from using it too much. \n Answer: very angry \n Question: How would Kendall feel as a result?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Sasha saw a new student, Casey, sat by herself during lunch and decided to keep her company.  Sasha became Casey's friend. \n Answer: happy to have a new friend \n Question: How would Sasha feel afterwards?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Taylor made Tracy an offer. It was quite tempting. Too tempting. \n Answer: something was up \n Question: How would Tracy feel as a result?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Remy loved Robin's gift of a new coffee machine; it was just what Remy had asked for. \n Answer: needed to sign up for the gift registry \n Question: What will Others want to do next?",
+    "targets": "False"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Casey robbed the cradle by dating someone who was 30 years younger than them. \n Answer: just a number \n Question: How would you describe Casey?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: After the wild office party at the local bar and grill, Riley returned to work. \n Answer: excited \n Question: What will Sydney want to do next?",
+    "targets": "False"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Aubrey gave Kai an idea for the organization he wanted to create. \n Answer: give her insight \n Question: How would Lee feel afterwards?",
+    "targets": "False"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Skylar didn't want to buy a Halloween costume so Skylar made their own. \n Answer: creative \n Question: How would you describe Skylar?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: aubrey saw kai doing something bad so she opened her mouth to say something. \n Answer: walk away from aubrey \n Question: What will Kai want to do next?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Quinn gave the house keys to Austin's parents before they went to the party. \n Answer: enjoy the party without losing the keys \n Question: Why did Quinn do this?",
+    "targets": "True"
+  }
+]

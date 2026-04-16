@@ -1,0 +1,602 @@
+[
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Sade achieves the near-impossible : It turns the Marquis de Sade into a dullard .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "A terrible movie that some people will nevertheless find moving .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "The result is more depressing than liberating , but it 's never boring .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "At once a testament to the divine calling of education and a demonstration of the painstaking process of imparting knowledge .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Left me with the visceral sensation of longing , lasting traces of Charlotte 's web of desire and desperation .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "It is philosophy , illustrated through everyday events .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Naipaul fans may be disappointed .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Like these Russo guys lookin ' for their Mamet instead found their Sturges .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "... a bland , pretentious mess .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "It depends on how well flatulence gags fit into your holiday concept .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "It 's sincere to a fault , but , unfortunately , not very compelling or much fun .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Report card : Does n't live up to the exalted tagline - there 's definite room for improvement .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Whenever it threatens to get bogged down in earnest dramaturgy , a stirring visual sequence like a surge through swirling rapids or a leap from pinnacle to pinnacle rouses us .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "After sitting through this sloppy , made-for-movie comedy special , it makes me wonder if Lawrence hates criticism so much that he refuses to evaluate his own work .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Cremaster 3 is at once a tough pill to swallow and a minor miracle of self-expression .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "The whole mess boils down to a transparently hypocritical work that feels as though it 's trying to set the women 's liberation movement back 20 years . '",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "`` Freaky Friday , '' it 's not .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "The isolated moments of creative insanity finally are lost in the thin soup of canned humor .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Children and adults enamored of all things Pokemon wo n't be disappointed .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "The cast delivers without sham the raw-nerved story .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "More of the same old garbage Hollywood has been trying to pass off as acceptable teen entertainment for some time now .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Dramatically lackluster .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "A pointed , often tender , examination of the pros and cons of unconditional love and familial duties .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Beresford nicely mixes in as much humor as pathos to take us on his sentimental journey of the heart .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "The explosion essentially ruined -- or , rather , overpowered -- the fiction of the movie for me .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "The success of Undercover Brother is found in its ability to spoof both black and white stereotypes equally .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Unlike Trey Parker , Sandler does n't understand that the idea of exploiting molestation for laughs is funny , not actually exploiting it yourself .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "The Scorpion King is more fun than Conan the Barbarian .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "an original and highly cerebral examination of the psychopathic mind",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "It 's a clear-eyed portrait of an intensely lived time , filled with nervous energy , moral ambiguity and great uncertainties .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Otherwise , maybe .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Arnie blows things up .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Bolstered by an astonishing voice cast ( excepting Love Hewitt ) , an interesting racial tension , and a storyline that I have n't encountered since at least Pete 's Dragon .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "An exercise in cynicism every bit as ugly as the shabby digital photography and muddy sound .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Collapses under its own meager weight .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Sheridan is painfully bad , a fourth-rate Jim Carrey who does n't understand the difference between dumb fun and just plain dumb .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Nolan proves that he can cross swords with the best of them and helm a more traditionally plotted popcorn thriller while surrendering little of his intellectual rigor or creative composure .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "A memorable experience that , like many of his works , presents weighty issues colorfully wrapped up in his own idiosyncratic strain of kitschy goodwill .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Dark and unrepentant , this excursion into the epicenter of percolating mental instability is not easily dismissed or forgotten .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "No worse a film than Breaking Out , and Breaking Out was utterly charming .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Humorous , artsy , and even cute , in an off-kilter , dark , vaguely disturbing way .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Starts out ballsy and stylish but fails to keep it up and settles into clich\u00e9s .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Like a comedian who starts off promisingly but then proceeds to flop , Comedian runs out of steam after a half hour .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Scherfig 's light-hearted profile of emotional desperation is achingly honest and delightfully cheeky .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "... a powerful sequel and one of the best films of the year .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Zhuangzhuang creates delicate balance of style , text , and subtext that 's so simple and precise that anything discordant would topple the balance , but against all odds , nothing does .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Nothing short of wonderful with its ten-year-old female protagonist and its steadfast refusal to set up a dualistic battle between good and evil .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "If you can push on through the slow spots , you 'll be rewarded with some fine acting .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "It is there to give them a good time .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "For all its brilliant touches , Dragon loses its fire midway , nearly flickering out by its perfunctory conclusion .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "No amount of good acting is enough to save Oleander 's uninspired story .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "But how it washed out despite all of that is the project 's prime mystery .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Wow , a jump cut !",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "A witty , whimsical feature debut .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "I do n't feel the least bit ashamed in admitting that my enjoyment came at the expense of seeing justice served , even if it 's a dish that 's best served cold .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "A sentimental hybrid that could benefit from the spice of specificity .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Basically , it 's pretty but dumb .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Prepare to marvel again .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Merci pour le movie .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "As a science fiction movie , `` Minority Report '' astounds .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "The film is a masterpiece of nuance and characterization , marred only by an inexplicable , utterly distracting blunder at the very end .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Poor Ben Bratt could n't find stardom if MapQuest emailed him point-to-point driving directions .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Predictably soulless techno-tripe .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "It is so earnest , so overwrought and so wildly implausible that it begs to be parodied .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "The director explores all three sides of his story with a sensitivity and an inquisitiveness reminiscent of Truffaut .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "A late-night cable sexploitation romp masquerading as a thriller about the ruthless social order that governs college cliques .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Funny , somber , absurd , and , finally , achingly sad , Bartleby is a fine , understated piece of filmmaking .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Such a premise is ripe for all manner of lunacy , but Kaufman and Gondry rarely seem sure of where it should go .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "I 'm not sure which is worse : the poor acting by the ensemble cast , the flat dialogue by Vincent R. Nebrida or the gutless direction by Laurice Guillen .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "One of the most important and exhilarating forms of animated filmmaking since old Walt doodled Steamboat Willie .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Nicely combines the enigmatic features of ` Memento ' with the hallucinatory drug culture of ` Requiem for a Dream . '",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Boy oh boy , it 's a howler .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "There is only so much baked cardboard I need to chew .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "The movie 's vision of a white American zealously spreading a Puritanical brand of Christianity to South Seas islanders is one only a true believer could relish .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "The problem with The Bread , My Sweet is that it 's far too sentimental .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "The film truly does rescue ( the Funk Brothers ) from Motown 's shadows .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Time stands still in more ways that one in Clockstoppers , a sci-fi thriller as lazy as it is interminable .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Go .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "The film delivers what it promises : A look at the `` wild ride '' that ensues when brash young men set out to conquer the online world with laptops , cell phones and sketchy business plans .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Roman Polanski 's autobiographical gesture at redemption is better than ` Shindler 's List ' - it is more than merely a Holocaust movie .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "It 's the movie equivalent of a sweaty old guy in a rain coat shopping for cheap porn .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "It works well enough , since the thrills pop up frequently , and the dispatching of the cast is as often imaginative as it is gory .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Looks and feels like a low-budget hybrid of Scarface or Carlito 's Way .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "An engaging criminal romp that will have viewers guessing just who 's being conned right up to the finale .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "They crush each other under cars , throw each other out windows , electrocute and dismember their victims in full consciousness .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "A timid , soggy near miss .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "The whole mildly pleasant outing -- the R rating is for brief nudity and a grisly corpse -- remains aloft not on its own self-referential hot air , but on the inspired performance of Tim Allen .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "I walked away from this new version of E.T. just as I hoped I would -- with moist eyes .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "That 's fun for kids of any age .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "It challenges , this nervy oddity , like modern art should .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Seems based on ugly ideas instead of ugly behavior , as Happiness was ... Hence , Storytelling is far more appealing .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "You Should Pay Nine Bucks for This : Because you can hear about suffering Afghan refugees on the news and still be unaffected .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "A Rumor of Angels does n't just slip -- it avalanches into forced fuzziness .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "It 's as if Solondz had two ideas for two movies , could n't really figure out how to flesh either out , so he just slopped ` em together here .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Sadly , ` Garth ' has n't progressed as nicely as ` Wayne . '",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "A must for fans of British cinema , if only because so many titans of the industry are along for the ride .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Essentially a collection of bits -- and they 're all naughty .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Slow , dry , poorly cast , but beautifully shot .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Mandel Holland 's direction is uninspired , and his scripting unsurprising , but the performances by Phifer and Black are ultimately winning .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "The pretensions -- and disposable story -- sink the movie .",
+    "targets": "NEG"
+  }
+]

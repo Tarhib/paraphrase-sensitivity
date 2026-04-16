@@ -1,0 +1,602 @@
+[
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What type of creature is a scallop?",
+    "targets": "mollusk"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "Mollusks, annelids, and arthropods are considered what?",
+    "targets": "protostomes"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What does increased temperature do to a substance's kinetic energy?",
+    "targets": "increases"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "Emphysema is a chronic disease caused by the breakdown of the what tissue?",
+    "targets": "lung"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What is formed when humid air near the ground cools below its dew point?",
+    "targets": "fog"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "Velocity is a vector that has both direction and what?",
+    "targets": "magnitude"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What is made and stored primarily in the cells of the liver and muscles?",
+    "targets": "glycogen"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What celestial body in the solar system makes up most of its total mass?",
+    "targets": "sun"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What combines with rain to form acid rain?",
+    "targets": "nitrogen and sulfur oxides"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "There are about 50,000 vertebrate species, and they are placed in how many different classes?",
+    "targets": "nine"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What are the primary causes of bone fractures?",
+    "targets": "sideways impact or bending"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "Radon (rn) is a radioactive gas formed by the decay of naturally occurring uranium in rocks such as granite. it tends to collect in the basements of houses and poses a significant health risk if present in indoor air. many states now require that houses be tested for radon before they are what?",
+    "targets": "sold"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "Neutron stars are the corpses of left over what?",
+    "targets": "supernova explosions"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What type of young do scorpions produce?",
+    "targets": "live"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "Weight is a measure of what force pulling down on an object?",
+    "targets": "gravity"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "In vertebrates, a system of what structures attached to the endoskeleton enables movement?",
+    "targets": "muscles"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What gland secretes its products directly into the urethra through several small ducts",
+    "targets": "prostate"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What sort of digestion do animals engage in?",
+    "targets": "internal"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "In science, what process produces evidence that helps answer questions and solve problems?",
+    "targets": "investigation"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What is the term for a mutually beneficial relationship in which one organism lives inside the other?",
+    "targets": "endosymbiosis"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "Hydroelectric power harnesses the energy of what?",
+    "targets": "water"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What is the term for a dynamic equilibrium that is maintained in body tissues and organs?",
+    "targets": "homeostasis"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What type of diseases in humans are caused by protozoa?",
+    "targets": "protist diseases"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "This knocks electrons from atoms and turns them into ions?",
+    "targets": "radiation"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "At what time of the year can tornadoes occur?",
+    "targets": "any"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "In physics, _______ is defined as the average kinetic energy of the particles in an object?",
+    "targets": "temperature"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What is a small, relatively simple single-celled organism called?",
+    "targets": "prokaryote"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What occurs if oxygen cannot be obtained at a sufficient rate?",
+    "targets": "anaerobic respiration"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What substance do the leaves of plants take in from the environment?",
+    "targets": "carbon dioxide"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "Oils are liquid lipids that plants use to store what?",
+    "targets": "energy"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What type of seeds come from plants that were traditionally grown in human populations, as opposed to the seeds used for large-scale agricultural production?",
+    "targets": "heirloom seeds"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What kind of lakes form when volcanic eruptions create massive holes that fill with water?",
+    "targets": "crater lakes"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "The marsupial embryo is nourished inside the uterus with food from a yolk sac instead of through a what?",
+    "targets": "placenta"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "At equilibrium reactants and what are equally abundant?",
+    "targets": "products"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What is the smallest particle of an element that still has the element\u2019s properties?",
+    "targets": "an atom"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "Sexual reproduction involves the production of haploid gametes by what?",
+    "targets": "meiosis"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What is an electrically neutral compound with positive and negative ions?",
+    "targets": "ionic compound"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "About how full is the outer energy level in metalloids?",
+    "targets": "half full"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "The two main types of phagocytic cells in the mammalian body are neutrophils and what other?",
+    "targets": "macrophages"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "Many ceramics are composed of what, which are salts containing anions composed of silicon and oxygen?",
+    "targets": "silicates"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What occurs when the immune system makes an inflammatory response to a harmless antigen?",
+    "targets": "allergies"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "Potassium is a soft, silvery metal that ignites explosively in what?",
+    "targets": "water"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What kind of system do echinoderms possess?",
+    "targets": "water-based circulatory"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What happens to a tectonic plate when it subducts?",
+    "targets": "it melts"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "Animals that molt their exoskeletons belong to which clade?",
+    "targets": "ecdysozoa"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "Newly formed what aggregates into threads that form the framework of the clot?",
+    "targets": "fibrin"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What is the final stage of aerobic respiration, when energy from the krebs cycle is transferred to atp?",
+    "targets": "electron transport"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "Osteoporosis, osteoarthritis, fractures, and sprains are problems affecting what system?",
+    "targets": "skeletal system"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "Fission is a method of what type of reproduction exhibited by some planarians?",
+    "targets": "asexual"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "Which part of the earth is made of the rigid, brittle, solid crust and uppermost mantle?",
+    "targets": "lithosphere"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "Innate behaviors occur in all animals. however, they are less common in species with higher levels of what?",
+    "targets": "intelligence"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What is a hydrocarbon in which there are only single covalent bonds?",
+    "targets": "alkane"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What of most species are resistant cells that can survive harsh conditions?",
+    "targets": "zygotes"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What is the upper-most atmosphere known as?",
+    "targets": "thermosphere"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "Which carbohydrates can be classified in terms of chain length?",
+    "targets": "simple"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What is the name of the outer part of the adrenal gland located above the kidneys?",
+    "targets": "cortex"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What type of bonds do alkanes only contain?",
+    "targets": "carbon-carbon single bonds"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What is released into the atmosphere when fossil fuels are burned?",
+    "targets": "carbon dioxide"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "Which type of double bond has a sigma bond and a pi bond?",
+    "targets": "carbon-oxygen bond"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "A redox reaction rearranges what subatomic particles?",
+    "targets": "electrons"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What type of tissue transports water and minerals in a vascular plant?",
+    "targets": "xylem"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "Where are most of the organs contained in insects?",
+    "targets": "the abdomen"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What is the comparison of two factors within a population?",
+    "targets": "correlation"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What is the source of precipitation?",
+    "targets": "the atmosphere"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What is a force that opposes motion?",
+    "targets": "friction"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "In which organs does gas exchange take place between blood and air?",
+    "targets": "lungs"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "All of the planets rotate on their axes in the same direction that they move around the sun, except for which one?",
+    "targets": "uranus"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "Most body fluids that you release from your body contain chemicals that kill pathogens. for example, mucus, sweat, tears, and saliva contain enzymes called?",
+    "targets": "lysozymes"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "When the monocilia are defective, what is disrupted?",
+    "targets": "signaling"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "When pumping blood, the hearts of animals with very long necks must overcome what force?",
+    "targets": "gravity"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What shapes, supports, and protects the cell?",
+    "targets": "the cell wall"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "After spermatids form, they move where to mature into sperm?",
+    "targets": "into the epididymis"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "Energy often changes between potential and what other kind of energy?",
+    "targets": "kinetic"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What can radioactive strontium replace in the human body making it dangerous?",
+    "targets": "calcium"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What organelles are known as the energy \"powerhouses\" of the cells?",
+    "targets": "mitochondria"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "Different colors of light differ in terms of which important attribute?",
+    "targets": "wavelengths"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "Where does an object gain or lose it's energy to during travel through a potential difference?",
+    "targets": "electric field"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "Mutualism is a symbiotic relationship that has what effect on both species involved?",
+    "targets": "beneficial"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What organism is at the top of the energy pyramid?",
+    "targets": "carnivore"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "The earliest cells were called what?",
+    "targets": "prokaryotes"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What kind of rock forms when material such as gravel, sand, silt or clay is compacted and cemented together?",
+    "targets": "sedimentary"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "Plants, fungi, bacteria and archaea cells all have what feature that keeps them rigid that animal cells do not have?",
+    "targets": "cell walls"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "Light from a distant galaxy can travel different paths to the earth because it is bent around an intermediary galaxy by what?",
+    "targets": "gravity"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "Alkenes react with what to form dihalides?",
+    "targets": "halogens"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What leads to the buildup of electric charges on objects?",
+    "targets": "polarization"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "The three layers of protective coverings of the spinal cord is called what?",
+    "targets": "meninges"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "The hydration of what is what makes many alcohols?",
+    "targets": "alkenes"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "Hundreds of organelles called myofibrils, made up of two types of protein filaments, are contained in each fiber of what?",
+    "targets": "muscle"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "The energy a chemical reaction needs to get started is called what kind of energy?",
+    "targets": "activation"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What was the early study of chemistry called?",
+    "targets": "alchemy"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "Which two gases make up the bulk of earth's atmosphere?",
+    "targets": "nitrogen and oxygen"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What are the devices placed in electric circuits where charge can build up, which store energy when charged and release it when they discharge?",
+    "targets": "capacitors"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What specific part of the brain regulates the endocrine system?",
+    "targets": "hypothalamus"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "Mammals generally lack a cloaca and have a separate opening for the what?",
+    "targets": "digestive tract"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What occurs when hot magma transforms rock that it contacts?",
+    "targets": "contact metamorphism"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "Ions are formed when atoms gain or lose what?",
+    "targets": "electrons"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "Renal plasma flow equals the blood flow per minute times the what?",
+    "targets": "hematocrit"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "What is the color of mercury(ii) oxide?",
+    "targets": "red"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "The process of photosynthesis ultimately gets powered by what kind of energy?",
+    "targets": "light"
+  },
+  {
+    "task_name": "task591_sciq_answer_generation",
+    "task_definition": "",
+    "inputs": "Elements with magic numbers of what tend to have more stable isotopes?",
+    "targets": "protons"
+  }
+]

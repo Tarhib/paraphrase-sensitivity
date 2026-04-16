@@ -1,0 +1,602 @@
+[
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Riley wanted to view the paper b ut on in terms. \n Answer: Wanted to \n Question: Why did Riley do this?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Remy asked Kendall to go with Aubrey to go to the zoo to help watch the kids and get some exercise since Remy couldn't be there to help. \n Answer: be thankful \n Question: What will happen to Remy if Kendall goes?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Quinn was just learning how to play chess for the first time. Quinn always beat his friend at chess. \n Answer: like a smart person \n Question: How would Quinn feel after?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Ash used a model to represent it in his effort to make sure all of the others understood. \n Answer: educated as a result \n Question: What will Austin want to do next?",
+    "targets": "False"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Riley brought Carson food because he had to work through lunch and could not leave. \n Answer: eat \n Question: What will happen to Carson?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Quinn stared angrily at Addison for a moment because they lost against them. \n Answer: resent Addison \n Question: How would Others feel as a result?",
+    "targets": "False"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Alex bought Carson's old phone because Carson just bought a new one. \n Answer: have a new phone \n Question: What will happen to Carson?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Cameron was applying to nursing school and asked Lee for a recommendation letter. \n Answer: finish the nursing prerequisites \n Question: What did Cameron need to do before this?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Riley watched sports on TV with her boyfriend even though she didn't like sports. \n Answer: be supportive \n Question: Why did Riley do this?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Tracy was hesitant but she finally agreed to lend money with interest. \n Answer: repay Tracy \n Question: What will Others want to do next?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: When Sydney needed an extra voice for harmonies at her friends wedding she asked her mother and Sydney and her mom sang together. \n Answer: ask her mother to do another song \n Question: How would you describe Sydney?",
+    "targets": "False"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Jan got her first haircut at the mall on the weekend. \n Answer: get hair cut \n Question: Why did Jan do this?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Remy brought together enemies and convinced them to work out their differences. \n Answer: someone who keeps the peace \n Question: How would you describe Remy?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Jan gave her husband Kai some money to get groceries. \n Answer: buy groceries \n Question: What will Kai want to do next?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Looking to improve the group, Kai separated the wheat from the chaff. \n Answer: judged \n Question: How would you describe Bailey?",
+    "targets": "False"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Taylor told Alex he was going on a camping trip to the National park. \n Answer: prepare for the trip \n Question: What will Alex want to do next?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Sydney changed horses in midstream to a more durable and reliable horse. \n Answer: ride the horse \n Question: What will Sydney want to do next?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Riley is an EMT worker, and just rescued Jan from a flipped car. \n Answer: make sure Jan gets the medical care they need \n Question: How would you describe Robin?",
+    "targets": "False"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Lee saw Tracy standing in a doorway looking dejected so Lee made his way over to Tracy. \n Answer: ask Tracy what was wrong with her \n Question: Why did Lee do this?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Kai defined Casey's clothing line in short terms for the people to understand. \n Answer: happy for the simplicity \n Question: How would you describe Kendall?",
+    "targets": "False"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Sydney persuaded Tracy to go to the store so they could stay home and play games. \n Answer: be lazy \n Question: Why did Sydney do this?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Cameron, knowing how much the dog meant to him, turned Jesse's eyes away from the accident and the injured dog. \n Answer: thinking about the well-being of his friend \n Question: What will her friend want to do next?",
+    "targets": "False"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Alex went to the circus and the lion escaped and chased him around the tent for awhile. \n Answer: quite alarmed \n Question: How would Others feel as a result?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Jordan spent more time on housework so that the house could be cleaned up. \n Answer: get cleaning materials \n Question: What does Jordan need to do before this?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Ash tapped on their friend's shoulder and told them the test answer. \n Answer: get in trouble \n Question: What will happen to Ash?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Sydney read Austin the riot act after he broke his phone on purpose. \n Answer: get angry next \n Question: How would Jan feel as a result?",
+    "targets": "False"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Austin studied for weeks for an exam but then discovered that they were not eligible to sit it as they were 2 years to young. \n Answer: upset at wasting so much time \n Question: What will Jesse want to do next?",
+    "targets": "False"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Skylar finally got a job with the federal government. \n Answer: make money \n Question: How would Riley feel as a result?",
+    "targets": "False"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Jesse ignored her colleagues and asked a stranger off the street for suggestions to improve the project. \n Answer: complain \n Question: The others will want to do what next?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Aubrey thought Quinn was cute and winked at them in passing. \n Answer: happy \n Question: How would Quinn feel as a result?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Robin brought Remy to trial because Remy needed a car ride to get to the trial. \n Answer: loved \n Question: What will happen to Bailey?",
+    "targets": "False"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Sasha asked for Sydney's advice on how to build a fence in her back yard. \n Answer: be taken to the hardware store \n Question: How would Kai feel afterwards?",
+    "targets": "False"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Jordan paid Jan's share and it was the best share that year. \n Answer: rich \n Question: What will happen to Jan?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Aubrey saw Kai's friend robbing a bank. \n Answer: be held hostage \n Question: What will happen to Aubrey?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Jordan created consumer awareness and positive feelings about his struggling brand. \n Answer: hopeful \n Question: What does Jordan need to do before this?",
+    "targets": "False"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Austin bucked down and decided to spend all afternoon working. \n Answer: take a break \n Question: What will Austin want to do next?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Remy's kids were lonely playing by themselves, so Remy wanted Carson's kids to come play too. \n Answer: invited over the Carson's kids \n Question: What does Remy need to do before this?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Alex fell out of the tall tree and heard a loud crack when they hit the ground. \n Answer: needed to lose their grip \n Question: What will Riley want to do next?",
+    "targets": "False"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: austin wanted a new job badly so he accepted every offer he got. \n Answer: support austin \n Question: Why did Kai do this?",
+    "targets": "False"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Cameron had used Sydney's money well. They had everything they needed to start refinishing the kitchen. \n Answer: begin moving the furniture and appliances into storage \n Question: What will Sydney want to do next?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Austin brought the cup to Quinn's lips and help them slowly drink. \n Answer: help Quinn recover \n Question: Why did Austin do this?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Lee paid Robin back the money to buy a game last week. \n Answer: smart \n Question: How would Jordan feel afterwards?",
+    "targets": "False"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Robin was jailed for a long time. Aubrey gained Robin's independence after an appeal. \n Answer: gain respect \n Question: What will happen to Aubrey?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Ash examined the paperwork closely before deciding whether she wanted to sign it. \n Answer: a careful consumer \n Question: How would you describe Ash?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Austin was still in the band and he still played the guitar. \n Answer: Impressed \n Question: How would others feel afterwards?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Addison was trying to pick up extra hours. Before Addison could pick up another shift, Austin took the hours. \n Answer: resentful \n Question: Why did Skylar do this?",
+    "targets": "False"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Jan decided to be forgiving and gave Bailey another chance. \n Answer: prove themselves to Jan \n Question: What will happen to Bailey?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Aubrey made sure their daughters birthday wish of going to the zoo came true. \n Answer: make their daughter happy \n Question: Why did Aubrey do this?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: ash never missed the dentist and they even missed the anniversary to go to the dentist. \n Answer: upset with ash \n Question: How would Others feel as a result?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Austin had never kissed a girl before. Austin bit Skylar's lower lip. \n Answer: shocked about this \n Question: What will happen to Skylar?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Tracy was babysitting and made ash do what they were told. \n Answer: learn to listen \n Question: What will happen to Ash?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Quinn saw his friend turn at the red light so he also turned. \n Answer: follow his friend \n Question: What does Kendall need to do before this?",
+    "targets": "False"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Taylor also put in money for the pizza and drinks. \n Answer: like a good friend \n Question: Why did Ash do this?",
+    "targets": "False"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Jordan's class were starting to get out of control so Jordan held the class in check. \n Answer: listen to Jason \n Question: How would Ash feel afterwards?",
+    "targets": "False"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Bailey asked Olivia to come to their party. Bailey knew they would come. \n Answer: come to the party \n Question: What will Jan want to do next?",
+    "targets": "False"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Bailey was coming home from work and stopped at a store. \n Answer: buy ice cream \n Question: Why did Bailey do this?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: jesse finally remembered who killed the homeless man but it was too late. \n Answer: as forgetful \n Question: How would you describe Jesse?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Alex kept the fire under control while it raged around him on the mountain. \n Answer: suffer from smoke inhalation \n Question: What will happen to Alex?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Remy didn't brood over the messy breakup and started their new life instead. \n Answer: put the past behind them \n Question: How would Kendall feel afterwards?",
+    "targets": "False"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Lee cooked food at home to save money on going out to restaurants. \n Answer: spent too much eating out \n Question: Why did Lee do this?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Addison found Carson a new place to live in the city. \n Answer: drive to the city \n Question: What does Addison need to do before this?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Alex was going to visit his cousins in another state. Alex drove all the way from Florida. \n Answer: get gas \n Question: What will Alex want to do next?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Aubrey always thought things through before taking decisive action on matters. \n Answer: have a stable life \n Question: What will Addison want to do next?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Skylar sailed close to the edge of the cliff in the wind. \n Answer: worried \n Question: How would Skylar feel afterwards?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Cameron showed Quinn how to play soccer so Quinn would make the team. \n Answer: practice their skill \n Question: What will Quinn want to do next?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: The managers had a meeting to discuss Lee's tardiness and attitude problems. Lee was going to be fired. \n Answer: not punctual \n Question: How would you describe Lee?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Addison paid cash for her first car. Addison drove the car away that day. \n Answer: drive around \n Question: What will Addison want to do next?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Robin let loose a scream at the cinema while watching a film called Halloween. \n Answer: was frightened \n Question: Why did Robin do this?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Austin loaned the money when the others where in desperate need of cash. \n Answer: happy and relieved, they need it \n Question: How would Others feel as a result?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Riley's husband was asking Riley to go to a swinger party together. Jan made Riley object to the idea due to the concern about HIV infection. \n Answer: tell their husband about HIV risk \n Question: What will Riley want to do next?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: As manager of the team, Sasha determined who played and who did not. \n Answer: Others thought Sasha was unfair \n Question: What did others feel about Sasha?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Robin stopped eating the food to save room for dessert. \n Answer: have dessert \n Question: What will Robin want to do next?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Robin was awaken by the dogs and was not able to sleep. She sent the dogs outside in the rain. \n Answer: sleep soundly through the night \n Question: What will happen to Robin?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Austin was on a fast to lose weight and ate nothing for a week. \n Answer: hungry \n Question: How would you describe Austin?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Sydney was holding a platter of cupcakes and 5 fell, so Sydney put the rest of it down. \n Answer: cautious \n Question: How would you describe Sydney?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: jordan held the class in check because not everyone was behaving well enough to go. \n Answer: annoyed by the situation \n Question: What will Sasha want to do next?",
+    "targets": "False"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Sydney lost Robin the opportunity for a new job because he was late. \n Answer: apply elsewhere \n Question: What will Robin want to do next?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Sydney bought a replacement puppy for her daughter. The puppy she had was hit by a car. \n Answer: a loving mom \n Question: How would Robin feel as a result?",
+    "targets": "False"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Quinn planned to move his furniture but needed Alex's help to complete the task. \n Answer: asks if Alex can help \n Question: What will Remy want to do next?",
+    "targets": "False"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Kai won the talent contest at school and earned a trophy and a $20 giftcard to pizza shack. \n Answer: eager to treat his family to dinner \n Question: What does Lee need to do before this?",
+    "targets": "False"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Cameron returned home with a bag of candy to eat all night long. \n Answer: buy the candy to eat \n Question: What will Others want to do next?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Robin rode motorcycles to work and got in an accident one morning. \n Answer: recover next \n Question: What will Skylar want to do next?",
+    "targets": "False"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: After it fell to the ground and didn't break, Austin placed the glass piece back. \n Answer: double check to make sure no damages were incurred \n Question: How would Carson feel afterwards?",
+    "targets": "False"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Tracy protected Austin's body from the sun with a thick layer of sunscreen. \n Answer: help Austin be safe \n Question: What will happen to Tracy?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Casey was with her friends and was trying to impress them, so she tossed her drink back. \n Answer: show her friends how cool she was \n Question: Why did Casey do this?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Sydney separated the toe from the body to examine it carefully. \n Answer: uncover a body \n Question: What does Sydney need to do before this?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: To celebrate their birthday, Cameron was out with friends for a while at a local bar. While they were out Sydney's mother found Sydney unresponsive. \n Answer: Sad \n Question: How would Cameron feel afterwards?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Jordan continued to walk home and then arrived at home to play on the computer. \n Answer: play their computer \n Question: Why did Jordan do this?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Aubrey wanted to organise a surprise party for a friend so Aubrey sent text messages to everybody telling details of the party. \n Answer: praised \n Question: What will Others want to do next?",
+    "targets": "False"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: There was a fire burning in the yard with a bunch of debris. The ashes smelt so bad from it burning. \n Answer: sick \n Question: How would Others feel as a result?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Taylor impressed upon you the standards that needed to be followed with fevor. \n Answer: tell you \n Question: Why did Lee do this?",
+    "targets": "False"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Tracy is a person who can't help but be constantly found trying new food. \n Answer: a foodie \n Question: How would Others feel as a result?",
+    "targets": "False"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Kai wore a hat to the school event because it was outdoors. \n Answer: Fashionable \n Question: What will happen to Taylor?",
+    "targets": "False"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Jordan followed behind Alex when they were on the way to the party. \n Answer: know the way to the party \n Question: Why did Jordan do this?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Sydney was buying a cake for Jordan's birthday so Sydney picked Jordan's favorite. \n Answer: Shop for the cake \n Question: Why did Riley do this?",
+    "targets": "False"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Cameron took the money to work after his house was robbed. \n Answer: aware \n Question: How would Cameron feel afterwards?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Janice won a trophy at the karate tournament. Bailey also got a trophy. \n Answer: collect the trophy \n Question: What will Bailey want to do next?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Aubrey made Kendall's bed because Kendall was in a rush to go to the airport. \n Answer: clear the bed \n Question: What does Aubrey need to do before this?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Robin wanted to make his classmates laugh so they let loose a huge fart. \n Answer: immature \n Question: How would you describe Robin?",
+    "targets": "True"
+  },
+  {
+    "task_name": "task384_socialiqa_question_classification",
+    "task_definition": "",
+    "inputs": "Context: Casey robbed the cradle dry and left without a trace. \n Answer: stay free \n Question: What will Casey want to do next?",
+    "targets": "True"
+  }
+]

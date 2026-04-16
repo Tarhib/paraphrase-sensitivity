@@ -1,0 +1,122 @@
+[
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Jackass is a vulgar and cheap-looking version of Candid Camera staged for the Marquis de Sade set .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "( A ) mess .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "It 's Quaid who anchors the film with his effortless performance and that trademark grin of his -- so perfect for a ballplayer .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "It appears to have been made by people to whom the idea of narrative logic or cohesion is an entirely foreign concept .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "If you answered yes , by all means enjoy The New Guy .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Trailer trash cinema so uncool the only thing missing is the `` Gadzooks ! ''",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "An awkwardly contrived exercise in magic realism .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Eight Legged Freaks ?",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "The leads we are given here are simply too bland to be interesting .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Demme gets a lot of flavor and spice into his Charade remake , but he ca n't disguise that he 's spiffing up leftovers that are n't so substantial or fresh .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "A bonanza of wacky sight gags , outlandish color schemes , and corny visual puns that can be appreciated equally as an abstract Frank Tashlin comedy and as a playful recapitulation of the artist 's career .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Those of you who do n't believe in Santa Claus probably also think that sequels can never capture the magic of the original .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "The film boasts at least a few good ideas and features some decent performances , but the result is disappointing .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Everything -- even life on an aircraft carrier -- is sentimentalized .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Gangster No. 1 is solid , satisfying fare for adults .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "K-19 will not go down in the annals of cinema as one of the great submarine stories , but it is an engaging and exciting narrative of Man confronting the Demons of his own fear and paranoia .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "A clich\u00e9d and shallow cautionary tale about the hard-partying lives of gay men .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "The movie is well crafted , and well executed .",
+    "targets": "POS"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "Each story is built on a potentially interesting idea , but the first two are ruined by amateurish writing and acting , while the third feels limited by its short running time .",
+    "targets": "NEG"
+  },
+  {
+    "task_name": "task363_sst2_polarity_classification",
+    "task_definition": "",
+    "inputs": "A deeply felt and vividly detailed story about newcomers in a strange new world .",
+    "targets": "POS"
+  }
+]
